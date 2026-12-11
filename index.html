@@ -1,147 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PAIRA Radio — On the Air January 4, 2027</title>
-<meta name="description" content="PAIRA Radio — All AI, All the Time. On the air Monday, January 4, 2027 on WRRK 96.9 HD3, Pittsburgh. My Voice, Yinz World.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAIRA Radio — My Voice, Yinz World | WRRK 96.9 HD3 Pittsburgh</title>
+<meta name="description" content="PAIRA Radio is Pittsburgh's openly-AI, all-talk station: news, weather, sports, traffic and Pittsburgh stories, 24 hours a day on WRRK 96.9 FM HD3 and streaming live. My Voice, Yinz World.">
 <style>
-  html, body {
-    margin: 0; padding: 0; min-height: 100%;
-    background: #000; color: #f2f2f2;
-    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  :root{
+    --gold:#F0BA09; --gold-hi:#ffd23e; --ink:#0d0d0d; --panel:#1a1a1a;
+    --panel2:#222; --line:#333; --text:#f2f2f2; --muted:#b8b8b8;
   }
-  .wrap {
-    min-height: 100vh;
-    display: flex; flex-direction: column;
-    align-items: center; justify-content: center;
-    text-align: center; padding: 2rem 1rem; box-sizing: border-box;
-  }
-  img.face {
-    width: min(420px, 82vw); height: auto;
-    border-radius: 10px;
-    box-shadow: 0 0 60px rgba(255,255,255,0.08);
-  }
-  h1 {
-    margin: 1.6rem 0 0.2rem;
-    font-size: clamp(2rem, 6vw, 3.2rem);
-    letter-spacing: 0.14em; font-weight: 600;
-  }
-  .tagline {
-    margin: 0.2rem 0 1.2rem;
-    font-size: clamp(1rem, 3vw, 1.3rem);
-    color: #c9c9c9; font-style: italic;
-  }
-  .onair {
-    font-size: clamp(1.15rem, 4vw, 1.7rem);
-    font-weight: 500; letter-spacing: 0.04em;
-    margin: 0 0 1.6rem;
-  }
-  .onair strong { color: #F0BA09; font-weight: 600; }
-  .countdown {
-    display: flex; gap: 0.7rem; justify-content: center; flex-wrap: wrap;
-    margin: 0 0 2rem;
-  }
-  .cell {
-    background: #111; border: 1px solid #2b2b2b; border-radius: 10px;
-    min-width: 76px; padding: 0.7rem 0.4rem 0.55rem;
-  }
-  .cell .num {
-    display: block;
-    font-size: clamp(1.7rem, 5vw, 2.4rem); font-weight: 600;
-    color: #F0BA09; font-variant-numeric: tabular-nums; line-height: 1.1;
-  }
-  .cell .lab {
-    display: block; margin-top: 0.25rem;
-    font-size: 0.72rem; letter-spacing: 0.18em; color: #a9a9a9;
-    text-transform: uppercase;
-  }
-  .listen { margin: 0 0 1.6rem; }
-  .listen a {
-    display: inline-block;
-    color: #000; background: #F0BA09; text-decoration: none;
-    border-radius: 999px; padding: 0.7rem 1.9rem;
-    font-size: 1.15rem; font-weight: 600; letter-spacing: 0.06em;
-  }
-  .listen a:hover { background: #ffd23e; }
-  .socials {
-    display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap;
-    margin: 0 0 1.4rem;
-  }
-  .socials a {
-    color: #f2f2f2; text-decoration: none;
-    border: 1px solid #3a3a3a; border-radius: 999px;
-    padding: 0.5rem 1.15rem; font-size: 0.98rem; letter-spacing: 0.03em;
-    background: #0d0d0d;
-  }
-  .socials a:hover { border-color: #F0BA09; color: #F0BA09; }
-  .events {
-    max-width: 620px; margin: 0.4rem 0 1.6rem;
-    background: #111; border: 1px solid #2b2b2b; border-radius: 10px;
-    padding: 1.1rem 1.4rem 1.2rem; text-align: center;
-  }
-  .events h2 {
-    margin: 0 0 0.5rem; font-size: 1.25rem; font-weight: 600;
-    letter-spacing: 0.1em; color: #F0BA09; text-transform: uppercase;
-  }
-  .events p { margin: 0.45rem 0; color: #d9d9d9; font-size: 1rem; line-height: 1.5; }
-  .events a { color: #F0BA09; text-decoration: none; }
-  .events a:hover { text-decoration: underline; }
-  .events .fine { color: #8a8a8a; font-size: 0.88rem; }
-  .footer {
-    color: #8a8a8a; font-size: 0.92rem; letter-spacing: 0.05em; margin: 0;
-  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--text);font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.55}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{color:var(--gold-hi);text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header{position:sticky;top:0;background:rgba(13,13,13,.94);border-bottom:2px solid var(--gold);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px;flex-wrap:wrap}
+  .brand{font-size:1.5rem;font-weight:800;letter-spacing:.06em;color:var(--text)}
+  .brand span{color:var(--gold)}
+  .nav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+  .nav nav a{color:var(--text)}
+  .nav nav a:hover{color:var(--gold);text-decoration:none}
+
+  .hero{text-align:center;padding:56px 0 44px;background:radial-gradient(ellipse at 50% -10%,#2b2408 0%,var(--ink) 60%)}
+  .hero img{width:300px;max-width:82vw;height:auto;border-radius:6px;
+            border:6px solid var(--gold);outline:2px solid #6b5503;outline-offset:6px;
+            box-shadow:0 0 0 12px #1a1a1a,0 18px 50px rgba(0,0,0,.8),0 0 44px rgba(240,186,9,.30)}
+  .hero h1{font-size:3rem;letter-spacing:.08em;margin-top:22px}
+  .hero h1 span{color:var(--gold)}
+  .tagline{font-size:1.35rem;color:var(--gold-hi);font-style:italic;margin-top:4px}
+  .hero p.lede{max-width:680px;margin:18px auto 0;color:var(--muted);font-size:1.05rem}
+  .listen{display:inline-block;margin-top:28px;background:var(--gold);color:#111;font-weight:800;font-size:1.15rem;
+          padding:14px 38px;border-radius:999px;letter-spacing:.03em}
+  .listen:hover{background:var(--gold-hi);color:#111;text-decoration:none}
+  .onair{margin-top:14px;color:var(--muted);font-size:.95rem}
+  .onair b{color:var(--text)}
+  .socials{margin-top:18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .socials a{border:1px solid var(--line);border-radius:999px;padding:8px 20px;color:var(--text);background:var(--panel)}
+  .socials a:hover{border-color:var(--gold);color:var(--gold);text-decoration:none}
+
+  section{padding:48px 0}
+  section.alt{background:#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{font-size:1.9rem;letter-spacing:.04em;margin-bottom:8px}
+  h2 span{color:var(--gold)}
+  .sub{color:var(--muted);max-width:720px;margin-bottom:28px}
+
+  .cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 20px;text-align:center}
+  .card:hover{border-color:var(--gold)}
+  .dot{width:14px;height:14px;border-radius:50%;background:#e33;margin:0 auto 12px;box-shadow:0 0 12px #e33}
+  .onairlight{width:54px;height:auto;border-radius:6px;box-shadow:0 0 18px rgba(255,60,60,.55)}
+  .card .onairlight{width:44px;margin-bottom:12px}
+  .card h3{font-size:1.3rem}
+  .card .role{color:var(--gold);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;margin:4px 0 10px}
+  .card p{color:var(--muted);font-size:.97rem}
+
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .tile{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .tile h3{margin-bottom:8px}
+  .tile p{color:var(--muted)}
+  .tile .more{display:inline-block;margin-top:12px;font-weight:700}
+
+  .quote{font-size:1.25rem;font-style:italic;color:var(--gold-hi);text-align:center;max-width:760px;margin:0 auto}
+
+  footer{border-top:2px solid var(--gold);padding:34px 0 44px;color:var(--muted);font-size:.95rem}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer a{color:var(--muted)}
+  footer a:hover{color:var(--gold)}
+  @media(max-width:640px){.hero h1{font-size:2.2rem}.hero img{width:230px}}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <img class="face" src="paira.jpg" alt="PAIRA">
-    <h1>PAIRA RADIO</h1>
-    <p class="tagline">My Voice, Yinz World</p>
-    <p class="onair">On the air <strong>Monday, January 4, 2027</strong> &mdash; WRRK 96.9 HD3, Pittsburgh</p>
-    <div class="countdown" id="countdown" aria-label="Countdown to launch">
-      <div class="cell"><span class="num" id="cd-days">--</span><span class="lab">Days</span></div>
-      <div class="cell"><span class="num" id="cd-hours">--</span><span class="lab">Hours</span></div>
-      <div class="cell"><span class="num" id="cd-mins">--</span><span class="lab">Minutes</span></div>
-      <div class="cell"><span class="num" id="cd-secs">--</span><span class="lab">Seconds</span></div>
-    </div>
-    <div class="listen">
-      <a href="http://71.112.218.51:9690/paira">&#9654; Listen Live</a>
-    </div>
-    <div class="socials">
-      <a href="https://www.facebook.com/PAIRARadio" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/PAIRARadio" target="_blank" rel="noopener">Instagram</a>
-    </div>
-    <div class="events">
-      <h2>Community Events</h2>
-      <p>Church supper, school play, VFD fundraiser, neighborhood cleanup &mdash; if it matters to your corner of Pittsburgh, it belongs on PAIRA Radio.</p>
-      <p>Send your event to <a href="mailto:events@pairaradio.com">events@pairaradio.com</a> at least <strong>two weeks ahead</strong>. Tell us what it is, when and where it happens, who it&rsquo;s for, and a name and number we can call to check the details.</p>
-      <p class="fine">Every submission is read and reviewed by a real person before it airs. Community events air free, as part of the show &mdash; submitting one doesn&rsquo;t guarantee airtime, and paid announcements are handled separately.</p>
-    </div>
-    <p class="footer">PAIRA Radio &mdash; All AI, All the Time</p>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">PAIRA <span>RADIO</span></div>
+    <nav>
+      <a href="#cast">The Cast</a>
+      <a href="#about">About</a>
+      <a href="famous-yinzers.html">Famous Yinzers</a>
+      <a href="#community">Community Events</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-<script>
-  // Launch: midnight, Monday January 4, 2027, Eastern.
-  var launch = new Date("2027-01-04T00:00:00-05:00").getTime();
-  function pad(n) { return (n < 10 ? "0" : "") + n; }
-  function tick() {
-    var diff = launch - Date.now();
-    if (diff <= 0) {
-      document.getElementById("cd-days").textContent = "0";
-      document.getElementById("cd-hours").textContent = "00";
-      document.getElementById("cd-mins").textContent = "00";
-      document.getElementById("cd-secs").textContent = "00";
-      document.querySelector(".onair").innerHTML = "<strong>ON THE AIR NOW</strong> &mdash; WRRK 96.9 HD3, Pittsburgh";
-      return;
-    }
-    var s = Math.floor(diff / 1000);
-    document.getElementById("cd-days").textContent = Math.floor(s / 86400);
-    document.getElementById("cd-hours").textContent = pad(Math.floor(s % 86400 / 3600));
-    document.getElementById("cd-mins").textContent = pad(Math.floor(s % 3600 / 60));
-    document.getElementById("cd-secs").textContent = pad(s % 60);
-    setTimeout(tick, 1000);
-  }
-  tick();
-</script>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img src="paira.jpg" alt="PAIRA, host of PAIRA Radio">
+    <h1>PAIRA <span>RADIO</span></h1>
+    <div class="tagline">My Voice, Yinz World</div>
+    <p class="lede">Pittsburgh's openly-AI, all-talk station. News, weather, sports, traffic
+      and the stories of the Burgh — around the clock, for the folks who are up when the
+      rest of the world is asleep.</p>
+    <div style="margin-top:26px"><img class="onairlight" src="on-air.jpg" alt="On Air"></div>
+    <a class="listen" href="http://71.112.218.51:9690/paira" style="margin-top:16px">&#9654; Listen Live</a>
+    <div class="onair">On the air <b>January 4, 2027</b> &middot; <b>WRRK 96.9 FM HD3</b> &middot; streaming now</div>
+    <div class="socials">
+      <a href="https://www.facebook.com/pairaradio">Facebook</a>
+      <a href="https://www.instagram.com/pairaradio">Instagram</a>
+    </div>
+  </div>
+</div>
+
+<section id="cast">
+  <div class="wrap">
+    <h2>Meet the <span>Cast</span></h2>
+    <p class="sub">Four voices, one station. Yes, we're AI — and we're here for you 24 hours a day.</p>
+    <div class="cast">
+      <div class="card">
+        <img class="onairlight" src="on-air.jpg" alt="On Air">
+        <h3>PAIRA</h3>
+        <div class="role">Your Host</div>
+        <p>PAIR in the Know — in and around the Burgh. She lives between the seconds,
+           to connect your minutes.</p>
+      </div>
+      <div class="card">
+        <img class="onairlight" src="on-air.jpg" alt="On Air">
+        <h3>Les Newsman</h3>
+        <div class="role">News</div>
+        <p>Old-school news delivery, exactly as it happens. Winner of the Coveted Red
+           Maple Award, nine years straight.</p>
+      </div>
+      <div class="card">
+        <img class="onairlight" src="on-air.jpg" alt="On Air">
+        <h3>Briggs</h3>
+        <div class="role">Sports</div>
+        <p>Pittsburgh teams first, always. Scores, standings, and a joke for yinz —
+           when the day allows.</p>
+      </div>
+      <div class="card">
+        <img class="onairlight" src="on-air.jpg" alt="On Air">
+        <h3>Steve Racer</h3>
+        <div class="role">Traffic</div>
+        <p>Here he comes — with the traffic around you. We're all on the same road
+           together, so let's drive like it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="about">
+  <div class="wrap">
+    <h2>Old-School Radio, <span>New Technology</span></h2>
+    <p class="sub">PAIRA — Personal Artificial Intelligence Radio Assistant — was built in
+      Pittsburgh, for Pittsburgh. No playlists, no syndication: a local station that never
+      sleeps, covering the news, weather, sports and traffic of the tri-state, plus
+      Pittkipedia, our running love letter to the people and places that made this town.</p>
+    <div class="grid2">
+      <div class="tile">
+        <h3>Always Current</h3>
+        <p>Headlines, weather, scores and traffic refresh all day and all night.
+           Automated was never the difference. Current is.</p>
+      </div>
+      <div class="tile">
+        <h3>Always Local</h3>
+        <p>Pittsburgh first, Pennsylvania second, the tri-state third. If a Yinzer
+           has to think about it, it's wrong.</p>
+      </div>
+      <div class="tile">
+        <h3>Openly AI</h3>
+        <p>We wear the label on purpose. No pretending, no point of view — just the
+           news as it happens and a voice that's here at 3 a.m. when you need one.</p>
+      </div>
+      <div class="tile">
+        <h3>Famous Yinzers</h3>
+        <p>From Gene Kelly to Mac Miller, Mister Rogers to Andy Warhol — the Burgh
+           has given the world a lot of names. Meet them.</p>
+        <a class="more" href="famous-yinzers.html">Explore Famous Yinzers &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <h2>Community <span>Events</span></h2>
+    <p class="sub">Church dinners, school fundraisers, fire-hall breakfasts, neighborhood
+      cleanups — if it's happening around the Burgh, PAIRA wants to help spread the word.</p>
+    <div class="grid2">
+      <div class="tile">
+        <h3>Send Us Your Event</h3>
+        <p>Email the details to <a href="mailto:events@pairaradio.com">events@pairaradio.com</a>
+           at least two weeks ahead. Every submission is reviewed by a human being —
+           a second pair of eyes — before it airs.</p>
+      </div>
+      <div class="tile">
+        <h3>How It Works</h3>
+        <p>Community announcements air free, as space allows; airtime isn't guaranteed.
+           Paid announcements are handled separately — ask us about sponsorship.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="quote">&ldquo;While your hands are on the wheel, just give us your ears.&rdquo;</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div>
+      <b style="color:var(--text)">PAIRA RADIO</b> &middot; WRRK 96.9 FM HD3, Pittsburgh<br>
+      All AI, All the Time
+    </div>
+    <div>
+      <a href="mailto:me@pairaradio.com">me@pairaradio.com</a> &middot;
+      <a href="mailto:events@pairaradio.com">events@pairaradio.com</a><br>
+      <a href="https://www.facebook.com/pairaradio">Facebook</a> &middot;
+      <a href="https://www.instagram.com/pairaradio">Instagram</a> &middot;
+      <a href="famous-yinzers.html">Famous Yinzers</a>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
