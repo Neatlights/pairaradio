@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAIRA Wire — Read PAIRA Radio | WRRK 96.9 HD3 Pittsburgh</title>
+<meta name="description" content="The PAIRA Wire: read PAIRA Radio's news, weather, sports, traffic and lottery as text, updated all day from Pittsburgh's openly-AI all-talk station.">
+<style>
+  :root{--gold:#F0BA09;--gold-hi:#ffd23e;--ink:#0d0d0d;--panel:#1a1a1a;--line:#333;--text:#f2f2f2;--muted:#b8b8b8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--text);font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.55}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{color:var(--gold-hi);text-decoration:underline}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(13,13,13,.94);border-bottom:2px solid var(--gold);z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px;flex-wrap:wrap}
+  .brand{font-size:1.5rem;font-weight:800;letter-spacing:.06em;color:var(--text)}
+  .brand span{color:var(--gold)}
+  .nav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+  .nav nav a{color:var(--text)}
+  .nav nav a:hover{color:var(--gold);text-decoration:none}
+  .head{text-align:center;padding:40px 0 10px}
+  .head h1{font-size:2.4rem;letter-spacing:.06em}
+  .head h1 span{color:var(--gold)}
+  .head p{color:var(--muted);max-width:620px;margin:10px auto 0}
+  .listen{display:inline-block;margin-top:20px;background:var(--gold);color:#111;font-weight:800;font-size:1.05rem;padding:12px 32px;border-radius:999px}
+  .listen:hover{background:var(--gold-hi);color:#111;text-decoration:none}
+  #stamp{text-align:center;color:var(--muted);font-size:.92rem;padding:18px 0 6px}
+  #stamp b{color:var(--gold-hi)}
+  .item{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 20px;margin:14px 0}
+  .item .who{color:var(--gold);font-weight:700;letter-spacing:.04em;font-size:.95rem;text-transform:uppercase}
+  .item .when{color:var(--muted);font-size:.88rem;margin-left:8px;text-transform:none;letter-spacing:0}
+  .item p{margin-top:8px;color:var(--text)}
+  .banner{border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted);margin:22px 0;font-size:.92rem}
+  footer{border-top:2px solid var(--gold);padding:30px 0 40px;color:var(--muted);font-size:.95rem;margin-top:36px;text-align:center}
+  footer a{color:var(--muted)}
+  footer a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">PAIRA <span>RADIO</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wire.html">PAIRA Wire</a>
+      <a href="famous-yinzers.html">Famous Yinzers</a>
+      <a href="index.html#community">Community Events</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="head">
+    <h1>PAIRA <span>WIRE</span></h1>
+    <p>The station, in text — like the old AP wire machines. News, weather, sports,
+       traffic and the lottery, as PAIRA says them, newest on top. Keep it open at
+       work or on your phone; it refreshes itself.</p>
+    <a class="listen" href="http://71.112.218.51:9690/paira">&#9654; Listen Live</a>
+  </div>
+  <div id="stamp">Loading the wire&hellip;</div>
+  <div id="items"></div>
+  <!-- Static client banner slot (Paul's sales law, Dec 16, 2026):
+       banners sit around the editorial text, never inside it.
+       No popups. Ever. -->
+  <div class="banner">Your business here — sponsor the PAIRA Wire.<br>
+    <a href="mailto:me@pairaradio.com">me@pairaradio.com</a></div>
+</div>
+
+<footer>
+  <b style="color:var(--text)">PAIRA RADIO</b> &middot; WRRK 96.9 FM HD3, Pittsburgh<br>
+  All AI, All the Time &middot; My Voice, Yinz World
+</footer>
+
+<script>
+// PAIRA Wire feed. wire.json lives on the repo's wire branch,
+// pushed by the plant each cycle. Set WIRE_URL to the raw file.
+var WIRE_URL = "https://raw.githubusercontent.com/Neatlights/pairaradio/wire/wire.json";
+function fmt(ts){
+  var d = new Date(ts*1000);
+  return d.toLocaleTimeString([], {hour:'numeric', minute:'2-digit'});
+}
+function esc(s){
+  return s.replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function load(){
+  fetch(WIRE_URL + "?t=" + Date.now())
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data){
+      var ageMin = Math.round((Date.now()/1000 - data.updated)/60);
+      var stamp = document.getElementById('stamp');
+      if (ageMin > 90) {
+        stamp.innerHTML = "Last update <b>" + fmt(data.updated) +
+          "</b> — the wire is quiet right now. PAIRA is still on the air.";
+      } else {
+        stamp.innerHTML = "Updated <b>" + fmt(data.updated) + "</b> &middot; Pittsburgh";
+      }
+      document.getElementById('items').innerHTML =
+        data.items.map(function(it){
+          return '<div class="item"><span class="who">' + esc(it.voice) +
+            '</span><span class="when">' + fmt(it.ts) + '</span><p>' +
+            esc(it.text) + '</p></div>';
+        }).join('');
+    })
+    .catch(function(){
+      document.getElementById('stamp').textContent =
+        "The wire is quiet right now — PAIRA is still on the air. Try Listen Live above.";
+    });
+}
+load();
+setInterval(load, 3*60*1000);
+</script>
+</body>
+</html>

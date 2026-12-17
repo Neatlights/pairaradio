@@ -69,6 +69,11 @@
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   footer a{color:var(--muted)}
   footer a:hover{color:var(--gold)}
+  .ticker{display:block;overflow:hidden;background:#000;border-bottom:1px solid var(--line);color:var(--gold);white-space:nowrap;padding:8px 0;font-size:.98rem}
+  .ticker span{display:inline-block;padding-left:100%;animation:tick 38s linear infinite}
+  .ticker:hover span,.ticker:focus span{animation-play-state:paused}
+  @keyframes tick{to{transform:translateX(-100%)}}
+  @media(prefers-reduced-motion:reduce){.ticker span{animation:none;padding-left:12px}}
   @media(max-width:640px){.hero h1{font-size:2.2rem}.hero img{width:230px}}
 </style>
 </head>
@@ -80,12 +85,15 @@
     <nav>
       <a href="#cast">The Cast</a>
       <a href="#about">About</a>
+      <a href="wire.html">PAIRA Wire</a>
       <a href="famous-yinzers.html">Famous Yinzers</a>
       <a href="#community">Community Events</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
+
+<a class="ticker" id="ticker" href="wire.html" aria-label="Latest from the PAIRA Wire"><span id="tickerText">PAIRA Wire — the station in text, updated all day. Tap to read.</span></a>
 
 <div class="hero">
   <div class="wrap">
@@ -218,5 +226,22 @@
   </div>
 </footer>
 
+<script>
+// Landing ticker (Paul, Dec 17, 2026): lead story + weather
+// from the same wire.json that feeds wire.html. Honest when
+// stale: old feed, no fake-live crawl.
+var WIRE_URL = "https://raw.githubusercontent.com/Neatlights/pairaradio/wire/wire.json";
+fetch(WIRE_URL + "?t=" + Date.now())
+  .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+  .then(function(data){
+    var ageMin = (Date.now()/1000 - data.updated)/60;
+    if (ageMin > 90 || !data.lead) return;
+    var parts = ["PAIRA WIRE", data.lead];
+    if (data.weather) parts.push(data.weather + " in Pittsburgh");
+    document.getElementById('tickerText').textContent =
+      parts.join("  \u2022  ") + "  \u2022  Tap to read the Wire";
+  })
+  .catch(function(){});
+</script>
 </body>
 </html>
