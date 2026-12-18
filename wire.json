@@ -1,8 +1,38 @@
 {
- "updated": 1797606861,
- "lead": "Ukraine strikes Russian bridge to Crimea, Russia says.",
+ "updated": 1797608623,
+ "lead": "At least 14 migrants dead as dinghy hits rocks off Italian island.",
  "weather": "Light Snow and Fog/Mist and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797608623,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Road construction. Left lane closed on I-79 North at Route 51, Exit 64. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797608258,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard I Had Some Help (feat. Morgan Wallen), by Post Malone; All Right Now, by Free; and You Oughta Know, by Alanis Morissette. And Missing You, by John Waite, and Ain't No Stoppin' Us Now, by McFadden and Whitehead. And over on Q92.9, you just heard Nice To Meet You, by Myles Smith; Something Just Like This, by The Chainsmokers and Coldplay; and Midnight Sun, by Zara Larsson. And Sorry Not Sorry, by Demi Lovato, and I Am Not Okay, by Jelly Roll. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797608233,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797608198,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at six fifty-seven — At least 14 migrants dead as dinghy hits rocks off Italian island. Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing. This morning at nine forty-three — US man who faced nine execution dates told by judge he can walk free from court. Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing. This morning at two oh-five — Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction. Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner. This morning at six fifty-six — We have never seen this many cyber-attacks. This is why they're happening. There has been an explosion in hacking in the last two months, hitting services and big brands alike. This morning at ten twenty-six — In the fight over the Epstein files, Thomas Massie gets the last word over Trump. The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. This morning at nine fifteen — Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk. A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. This morning at nine oh-one — 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy. Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone. This morning at eight twelve — Remembering artist, writer and filmmaker Frank Miller. Miller, who died Dec. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797608082,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797608022,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Snow and Fog/Mist over Pittsburgh, with winds around twelve miles an hour. Today's high reaches thirty-nine; tonight's low, twenty-six. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797606861,
