@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Listen Live — PAIRA Radio, All AI, Your Pittformation Station</title>
+<meta name="description" content="Listen live to PAIRA Radio — Pittsburgh's openly-AI, all-talk station. All AI, your Pittformation Station. News, weather, sports, traffic and Pittsburgh stories, 24 hours a day.">
+<style>
+  :root{
+    --gold:#F0BA09; --gold-hi:#ffd23e; --ink:#0d0d0d; --panel:#1a1a1a;
+    --panel2:#222; --line:#333; --text:#f2f2f2; --muted:#b8b8b8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--text);font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.55;
+       min-height:100vh;display:flex;flex-direction:column}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{color:var(--gold-hi);text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px;width:100%}
+
+  header{background:rgba(13,13,13,.94);border-bottom:2px solid var(--gold)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px;flex-wrap:wrap}
+  .brand{font-size:1.5rem;font-weight:800;letter-spacing:.06em;color:var(--text)}
+  .brand span{color:var(--gold)}
+  .nav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+  .nav nav a{color:var(--text)}
+  .nav nav a:hover{color:var(--gold);text-decoration:none}
+
+  .player{text-align:center;padding:44px 0 30px;
+          background:radial-gradient(ellipse at 50% -10%,#2b2408 0%,var(--ink) 62%)}
+  .player img{width:260px;max-width:74vw;height:auto;border-radius:6px;
+            border:6px solid var(--gold);outline:2px solid #6b5503;outline-offset:6px;
+            box-shadow:0 0 0 12px #1a1a1a,0 18px 50px rgba(0,0,0,.8),0 0 44px rgba(240,186,9,.30)}
+  .player h1{font-size:2.4rem;letter-spacing:.08em;margin-top:20px}
+  .player h1 span{color:var(--gold)}
+  .tagline{font-size:1.2rem;color:var(--gold-hi);font-style:italic;margin-top:2px}
+  .onair{margin-top:10px;color:var(--muted);font-size:.95rem}
+  .onair b{color:var(--text)}
+
+  .controls{margin:26px auto 0;max-width:520px;background:var(--panel);
+            border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px}
+  .playbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;
+           background:var(--gold);color:#111;font-weight:800;font-size:1.2rem;
+           padding:16px 20px;border:none;border-radius:999px;letter-spacing:.03em;cursor:pointer;
+           font-family:inherit}
+  .playbtn:hover{background:var(--gold-hi)}
+  .playbtn .tri{width:0;height:0;border-top:11px solid transparent;
+                border-bottom:11px solid transparent;border-left:18px solid #111}
+  .playbtn.playing .tri{border:none;width:18px;height:22px;
+                border-left:6px solid #111;border-right:6px solid #111}
+  .status{margin-top:12px;color:var(--muted);font-size:.95rem;min-height:1.4em}
+  .status b{color:var(--gold-hi)}
+  .volrow{display:flex;align-items:center;gap:12px;margin-top:14px;color:var(--muted);font-size:.9rem}
+  .volrow input[type=range]{flex:1;accent-color:var(--gold)}
+  .hint{margin-top:12px;color:var(--muted);font-size:.88rem}
+
+  .sponsor{margin:26px auto 0;max-width:520px;border:1px dashed var(--line);
+           border-radius:12px;padding:16px 18px;color:var(--muted);font-size:.95rem;text-align:center}
+  .sponsor b{color:var(--text)}
+
+  .tickerbar{margin-top:34px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);
+             background:#000;overflow:hidden;white-space:nowrap}
+  .ticker{display:inline-block;padding:9px 0;color:var(--gold-hi);font-weight:700;
+          letter-spacing:.02em;animation:scroll 40s linear infinite}
+  .tickerbar:hover .ticker,.tickerbar:focus-within .ticker{animation-play-state:paused}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.ticker{animation:none}}
+  .ticker a{color:var(--gold-hi)}
+  .ticker a:hover{text-decoration:underline}
+
+  .wirelink{text-align:center;padding:22px 0 6px;color:var(--muted)}
+  footer{margin-top:auto;border-top:1px solid var(--line);padding:20px 0;
+         color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">PAIRA <span>Radio</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wire.html">PAIRA Wire</a>
+      <a href="famous-yinzers.html">Famous Yinzers</a>
+    </nav>
+  </div>
+</header>
+
+<main class="player">
+  <div class="wrap">
+    <img src="paira.jpg" alt="PAIRA, your AI host">
+    <h1>PAIRA <span>Radio</span></h1>
+    <p class="tagline">All AI, your Pittformation Station</p>
+    <p class="onair">Streaming live now &middot; <b>WRRK 96.9 FM HD3</b> Pittsburgh, from January 4, 2027</p>
+
+    <div class="controls">
+      <button class="playbtn" id="playBtn" type="button" aria-label="Play PAIRA Radio live">
+        <span class="tri" aria-hidden="true"></span><span id="playLabel">Listen Live</span>
+      </button>
+      <p class="status" id="status">Press play — she's on the air 24 hours a day.</p>
+      <div class="volrow">
+        <span>Volume</span>
+        <input type="range" id="vol" min="0" max="100" value="90" aria-label="Volume">
+      </div>
+      <p class="hint">Leave this tab open and browse the rest of pairaradio.com in another — the audio keeps playing.</p>
+      <p class="hint">Player won't start? <a href="http://listen.pairaradio.com:9690/paira" target="_blank" rel="noopener">Open the stream directly</a> — same audio, plain page.</p>
+    </div>
+
+    <!-- Sponsor seat: static banner only, no popups, ever.
+         Replace this block with the sponsor's name/link when sold:
+         <div class="sponsor">Streaming audio brought to you by <b>SPONSOR</b></div> -->
+    <div class="sponsor">Streaming audio brought to you by <b>Steel City Media</b></div>
+  </div>
+
+  <div class="tickerbar" aria-label="PAIRA Wire ticker">
+    <div class="ticker" id="ticker"><a href="wire.html">PAIRA Wire — the station in text, updated all day. Tap to read.</a></div>
+  </div>
+
+  <p class="wirelink">Reading along? The <a href="wire.html">PAIRA Wire</a> carries every break in text.</p>
+</main>
+
+<footer>
+  <div class="wrap">PAIRA Radio &middot; My Voice, Yinz World &middot; <a href="index.html">pairaradio.com</a></div>
+</footer>
+
+<audio id="stream" preload="none"></audio>
+<script>
+(function(){
+  /* NOTE Dec 18, 2026: this page is HTTPS, the stream is plain HTTP.
+     Browsers auto-upgrade/block insecure audio on a secure page
+     (mixed content), so embedded play fails until the stream has an
+     HTTPS endpoint. Direct-link fallback below works meanwhile.
+     When HTTPS stream exists, point STREAM at it and drop fallback. */
+  var STREAM = "http://listen.pairaradio.com:9690/paira";
+  var audio = document.getElementById("stream");
+  var btn = document.getElementById("playBtn");
+  var label = document.getElementById("playLabel");
+  var status = document.getElementById("status");
+  var vol = document.getElementById("vol");
+  audio.volume = vol.value / 100;
+
+  function setPlaying(on){
+    btn.classList.toggle("playing", on);
+    label.textContent = on ? "Pause" : "Listen Live";
+    btn.setAttribute("aria-label", on ? "Pause PAIRA Radio" : "Play PAIRA Radio live");
+  }
+  btn.addEventListener("click", function(){
+    if (audio.paused) {
+      status.innerHTML = "Connecting to the stream&hellip;";
+      audio.src = STREAM + "?t=" + Date.now(); /* fresh edge, no stale buffer */
+      audio.play().then(function(){
+        setPlaying(true);
+        status.innerHTML = "<b>On the air.</b> All AI, your Pittformation Station.";
+      }).catch(function(){
+        setPlaying(false);
+        status.innerHTML = "The embedded player was blocked — use <b>Open the stream directly</b> below, she's on the air there.";
+      });
+    } else {
+      audio.pause();
+      audio.removeAttribute("src");
+      audio.load();
+      setPlaying(false);
+      status.textContent = "Paused. She's still on the air whenever you're back.";
+    }
+  });
+  audio.addEventListener("error", function(){
+    if (!audio.paused) return;
+    setPlaying(false);
+  });
+  vol.addEventListener("input", function(){ audio.volume = vol.value / 100; });
+
+  /* Ticker: lead story + weather from the Wire, same feed as the home page.
+     Stale or missing feed keeps the honest fallback line — never fake-live. */
+  var ticker = document.getElementById("ticker");
+  function loadTicker(){
+    fetch("https://raw.githubusercontent.com/Neatlights/pairaradio/wire/wire.json?t=" + Date.now())
+      .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+      .then(function(d){
+        var fresh = d && d.updated && (Date.now()/1000 - d.updated) < 5400;
+        if (fresh && d.lead) {
+          var line = d.lead + (d.weather ? "   •   " + d.weather : "") +
+                     "   •   PAIRA Wire — tap to read the full day.";
+          ticker.innerHTML = "";
+          for (var i = 0; i < 2; i++) {
+            var a = document.createElement("a");
+            a.href = "wire.html";
+            a.textContent = line + "      ";
+            ticker.appendChild(a);
+          }
+        }
+      })
+      .catch(function(){ /* fallback line stays */ });
+  }
+  loadTicker();
+  setInterval(loadTicker, 180000);
+})();
+</script>
+</body>
+</html>
