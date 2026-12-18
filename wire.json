@@ -1,8 +1,38 @@
 {
- "updated": 1797633844,
- "lead": "At least 15 migrants dead as dinghy hits rocks off Italian island.",
- "weather": "Light Snow and 34 degrees",
+ "updated": 1797635661,
+ "lead": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO.",
+ "weather": "Cloudy and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797635661,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. An accident on Parkway West westbound at Route 121, Exit 67, backed up to I-279, Exit 70C. Right lane blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797635284,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Tush, by ZZ Top; Let's Dance, by David Bowie; and I Could Not Ask for More, by Edwin McCain. And Only the Young (Re-Recorded), by Journey, and She's A Bad Mama Jama (She's Built, She's Stacked), by Carl Carlton. And over on Q92.9, you just heard The Middle, by Jimmy Eat World; Cruel Summer, by Taylor Swift; and Beautiful Mistakes, by Maroon 5 and Megan Thee Stallion. And Dancing With A Stranger, by Sam Smith and Normani, and Team, by Lorde. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797635259,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797635223,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This evening at five forty-one — Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing. This afternoon at four eighteen — Chile firefighters and forestry workers get long jail terms for starting deadly blazes. Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024. This afternoon at two oh-nine — Black man stopped by police nearly a dozen times wins landmark Canada court case. Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling. This morning at nine forty-three — US man who faced nine execution dates told by judge he can walk free from court. Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing. This morning at eight twelve — Remembering artist, writer and filmmaker Frank Miller. Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005. This morning at ten fifty-three — Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts. The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. This morning at ten twenty-six — In the fight over the Epstein files, Thomas Massie gets the last word over Trump. The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. This morning at nine fifteen — Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk. A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797635085,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797635022,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Today's high reaches thirty-nine; tonight's low, twenty-seven. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797633844,
