@@ -1,8 +1,38 @@
 {
- "updated": 1797635661,
- "lead": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO.",
+ "updated": 1797637452,
+ "lead": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster.",
  "weather": "Cloudy and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797637452,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. An accident on Parkway West westbound at Route 121, Exit 67, backed up to I-279, Exit 70C. Right lane blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797637077,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Bad to the Bone, by George Thorogood and The Destroyers; My Girl (Gone, Gone, Gone), by Chilliwack; and Style, by Taylor Swift. And Movin' On, by Bad Company, and Wild, Wild West, by The Escape Club. And over on Q92.9, you just heard I Gotta Feeling, by Black Eyed Peas; Ordinary, by Alex Warren; and What Do You Mean?, by Justin Bieber. And drop dead, by Olivia Rodrigo, and Take Me to Church, by Hozier. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797637053,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797637017,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This evening at six seventeen — US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster. Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture. This afternoon at two fifty-seven — UN peacekeepers to phase out Lebanon withdrawal over next year. The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate. This evening at six oh-one — Our activist friend got 10 more years in jail and now he's scared we'll forget him. The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped. This evening at five forty-one — Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing. This morning at eight oh-three — The organization Charlie Kirk founded looks to a post-Trump future. An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington. This morning at ten fifty-three — Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts. The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. This morning at ten twenty-six — In the fight over the Epstein files, Thomas Massie gets the last word over Trump. The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. This morning at nine fifteen — Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk. A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797636886,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797636822,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Today's high reaches thirty-nine; tonight's low, twenty-seven. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797635661,
@@ -1367,31 +1397,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1797551160,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797550727,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Jet Airliner, by Steve Miller Band; If I Ever Lose My Faith In You, by Sting; and Coming Up (Live), by Paul McCartney [+] Wings. And Rubberband Man, by The Spinners, and Venus (Boys Noize Rework), by Bananarama and Boys Noize. And over on Q92.9, you just heard Housewife, by Tate McRae; Never Be the Same, by Camila Cabello; and I Like You (A Happier Song) [feat. Doja Cat], by Post Malone. And Hanging By a Moment, by Lifehouse, and Gone Gone Gone, by David Guetta, Teddy Swims and Tones And I. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797550696,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for Saturday night's drawing is an estimated sixty million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797550653,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at seven fifty-five — Teacher fined for taping children's mouths in Swedish preschool class. The teacher was also found to have placed sticky notes on two of the children’s foreheads. This afternoon at twelve forty-six — Nigeria hit by nationwide blackouts after power grid collapse. Two collapses in as many days expose long-standing challenges in the country's electricity sector. This evening at five twenty-one — New Epstein files bill becomes law after US Congress overrides Trump veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\". This morning at ten fifty-five — Israel's new government condemned for advancing plans for 3,000 settler homes. Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”. This morning at eleven o'clock — After taking abortion pills, most who go to the doctor want to know the drugs worked. A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access. This morning at seven o'clock — Forget the resolutions. 5 shifts to unlock joy. This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest. This evening at five oh-nine — The EU fines TikTok $2 billion over its 'addictive' design. European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay. This afternoon at two oh-four — Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law. After the president's late night veto on Wednesday, lawmakers vowed to override his decision. Here at home. This afternoon at twelve thirty — Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation. A week after being sworn in, Israel’s new government has already reversed some of former Prime Minister Benjamin Netanyahu ‘s most divisive policies, hoping to heal the country’s bitter divides and restore its international standing after three years of war. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797550497,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Tampa Bay, six to two, The Penguins host Los Angeles tonight, at seven. Carolina beat Columbus, eight to two, Carolina is on the road against Utah tonight, at nine. New Jersey fell to the New York Rangers, two to three, New Jersey hosts Toronto tonight, at seven thirty. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville Friday evening, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas Friday night, at ten. Washington beat Dallas, three to one, Washington hosts Detroit tonight, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit Friday evening, at seven. Columbus hosts Seattle tonight, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Pittsburgh thirty, Columbus twenty-nine. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State Friday evening, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797550427,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around two miles an hour. Today's high reaches forty-one; tonight's low, thirty-two. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
