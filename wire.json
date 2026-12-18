@@ -1,8 +1,33 @@
 {
- "updated": 1797596009,
- "lead": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed.",
+ "updated": 1797597818,
+ "lead": "At least 14 migrants dead as dinghy hits rocks off Italian island.",
  "weather": "Fog/Mist and 36 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797597818,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797597447,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797597411,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at six fifty-seven — At least 14 migrants dead as dinghy hits rocks off Italian island. Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing. This morning at two oh-five — Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction. Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner. This morning at six fifty-six — We have never seen this many cyber-attacks. This is why they're happening. There has been an explosion in hacking in the last two months, hitting services and big brands alike. This morning at five forty-four — Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\". This morning at seven twenty-four — Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing. Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson. This morning at six o'clock — Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'. António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. This morning at five o'clock — Measles, AI and robots, unspent HIV money: Our top global health stories of 2026. Our readers are curious about all kinds of topics — take a look at the list of most viewed stories. This morning at five o'clock — Washington ditched a plan to teach kids to read. New research suggests it was working. The program, Reading First, was abandoned by Congress over concerns about its effectiveness. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797597284,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797597224,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Fog/Mist over Pittsburgh, with winds around eight miles an hour. Today's high reaches thirty-nine; tonight's low, twenty-six. There's a forty-three percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797596009,
