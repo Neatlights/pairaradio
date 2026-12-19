@@ -1,8 +1,38 @@
 {
- "updated": 1797709423,
- "lead": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel.",
- "weather": "Cloudy and 34 degrees",
+ "updated": 1797711239,
+ "lead": "Romania accuses Russia of attacking three cargo ships in Nato country's waters.",
+ "weather": "Mostly Cloudy and 32 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797711239,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797710882,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Express Yourself, by Madonna; Savin' Me, by Nickelback; and Check It Out, by John Mellencamp. And Poor, Poor Pitiful Me, by Linda Ronstadt, and Life Is a Highway, by Tom Cochrane. And over on Q92.9, you just heard Dracula, by Tame Impala; Nice to Meet Ya, by Niall Horan; and drop dead, by Olivia Rodrigo. And Dirty Little Secret, by The All-American Rejects, and DAISIES, by Justin Bieber. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797710858,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tonight's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797710812,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This afternoon at twelve twenty-two — Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine. This afternoon at two twelve — Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel. The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies. This morning at ten fifty-nine — Ukraine says it has identified suspect in Kyiv car bomb that killed senior general. Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences. This afternoon at two oh-seven — Anglo American copper mine in Chile ordered to suspend operations after spill. Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days. This morning at six fifty-eight — As in-laws take their property, these widows have no time to mourn. In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows. This morning at six o'clock — High fuel costs are eating into city budgets, which has a domino effect. Gas prices are down, but cities are blowing through their fuel budgets. This morning at five o'clock — Former employees say OpenAI and Anthropic prioritized winning over safety. In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797710688,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. Baltimore hosts Cleveland Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Boston, five to two, New Jersey hosts Nashville Sunday evening, at seven. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers Sunday evening, at seven. The New York Rangers fell to Nashville, one to five, The New York Rangers host New Jersey Tuesday evening, at seven. Washington fell to Detroit, one to four, Washington hosts St. Louis tonight, at seven. Philadelphia beat Detroit, five to two, Philadelphia is on the road against Boston Sunday afternoon, at one. Columbus beat Seattle, four to three, Columbus hosts Los Angeles tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-four, Pittsburgh thirty-three, Columbus thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest today, at three forty-five. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797710623,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around six miles an hour. Today's high reaches thirty-seven; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797709423,
@@ -1417,36 +1447,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1797624857,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797624485,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Hanging By a Moment, by Lifehouse; Never, by Heart; and Year of the Cat, by Al Stewart. And Little Red Corvette, by Prince, and Plush, by Stone Temple Pilots. And over on Q92.9, you just heard In da Club, by 50 Cent; Eyes Closed, by Ed Sheeran; and I Just Might, by Bruno Mars. And CAN'T STOP THE FEELING!, by Justin Timberlake, and Opalite, by Taylor Swift. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797624463,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797624427,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This afternoon at two fifty-seven — UN peacekeepers to stay longer than year-end in Lebanon in compromise. The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate. This afternoon at two oh-nine — Black man stopped by police nearly a dozen times wins landmark Canada court case. Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling. This morning at nine forty-three — US man who faced nine execution dates told by judge he can walk free from court. Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing. This morning at eleven twenty-five — We have never seen this many cyber-attacks. This is why they're happening. There has been an explosion in hacking in the last two months, hitting services and big brands alike. This morning at eight twelve — Remembering artist, writer and filmmaker Frank Miller. Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005. This morning at ten fifty-three — Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts. The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. This morning at ten twenty-six — In the fight over the Epstein files, Thomas Massie gets the last word over Trump. The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. This morning at nine fifteen — Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk. A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797624284,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797624222,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches thirty-nine; tonight's low, twenty-seven. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797623037,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway West westbound at Campbells Run Road, Ridge Road, Exit 61. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
