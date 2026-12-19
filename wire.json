@@ -1,8 +1,38 @@
 {
- "updated": 1797644653,
- "lead": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony.",
+ "updated": 1797646443,
+ "lead": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes.",
  "weather": "Cloudy and 32 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797646443,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797646075,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard The Way You Make Me Feel, by Michael Jackson; Sara, by Starship; and Time After Time, by Cyndi Lauper. And Wonderful, by Everclear, and 9 to 5, by Dolly Parton. And over on Q92.9, you just heard Housewife, by Tate McRae; Without Me, by Halsey; and I Had Some Help (feat. Morgan Wallen), by Post Malone. And You Belong With Me, by Taylor Swift, and Loser, by Tame Impala. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797646053,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797646016,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This afternoon at four eighteen — Chile firefighters and forestry workers get long jail terms for starting deadly blazes. Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024. This afternoon at two oh-nine — Black man stopped by police nearly a dozen times wins landmark Canada court case. Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling. This morning at nine forty-three — US man who faced nine execution dates told by judge he can walk free from court. Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing. This evening at seven twenty-eight — 'I feel like a beggar' - the financial burden cancer patients face in Kenya. A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough. This evening at six forty-seven — Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct. The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. This morning at ten fifty-three — Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts. The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. This morning at ten twenty-six — In the fight over the Epstein files, Thomas Massie gets the last word over Trump. The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. This morning at nine fifteen — Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk. A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797645885,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Buffalo Tuesday evening, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers are on the road against the New York Islanders Sunday evening, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia is on the road against Boston Sunday afternoon, at one. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797645822,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around five miles an hour. Tonight's low, twenty-seven; tomorrow's high reaches thirty-seven. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797644653,
@@ -1341,41 +1371,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797560120,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797559714,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Green-Eyed Lady, by Sugarloaf; Fast Car, by Luke Combs; and Down Under, by Men At Work. And Rhiannon, by Fleetwood Mac, and What It Takes (CHR Single Edit), by Aerosmith. And over on Q92.9, you just heard My Ex's Best Friend, by Machine Gun Kelly F/blackbear; Somebody Told Me, by The Killers; and EMERALD EYES, by Alex Warren. And Opalite, by Taylor Swift, and Better Now, by Post Malone. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1797559688,
-   "text": "One that could touch your week. Divided Westmoreland commissioners approve $453M budget with no tax hike. Westmoreland County’s Republican commissioners, Sean Kertes and Doug Chew, approved a $453 million budget for 2027 on Thursday that keeps property taxes at current levels and trims more than $10 million from the proposed spending plan unveiled last month."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797559671,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for Saturday night's drawing is an estimated sixty million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797559635,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This morning at ten fifty-five — Israel's new government condemned for advancing plans for 3,000 settler homes. Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”. This afternoon at twelve forty-six — Nigeria hit by nationwide blackouts after power grid collapse. Two collapses in as many days expose long-standing challenges in the country's electricity sector. This evening at six fifty-seven — New Epstein files bill becomes law after US Congress overrides Trump veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\". This evening at seven thirty-two — 'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking. There has been an explosion in hacking in the last two months, hitting services and big brands alike. This morning at eleven o'clock — After taking abortion pills, most who go to the doctor want to know the drugs worked. A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access. This evening at five oh-nine — The EU fines TikTok $2 billion over its 'addictive' design. European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay. This afternoon at two oh-four — Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law. After the president's late night veto on Wednesday, lawmakers vowed to override his decision. This afternoon at one twenty-five — In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia. Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls. Here at home. This evening at five forty-six — Pittsburgh International Airport receives $75M in bonds for utility plant upgrades. The Allegheny County Industrial Development Authority has approved up to $75 million in tax-exempt facility bonds for Pittsburgh International to modernize the heating, cooling and electrical systems at its central utility plant. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797559485,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Tampa Bay, six to two, The Penguins host Seattle Friday evening, at seven. Carolina beat Columbus, eight to two, Carolina is on the road against Utah tonight, at nine. New Jersey fell to the New York Rangers, two to three, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville Friday evening, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas Friday night, at ten. Washington beat Dallas, three to one, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit Friday evening, at seven. Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Pittsburgh thirty, Columbus twenty-nine. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State Friday evening, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797559424,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, thirty-two; tomorrow's high reaches thirty-nine. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797558318,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
