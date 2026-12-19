@@ -1,8 +1,38 @@
 {
- "updated": 1797669856,
- "lead": "Chinese premiere of Dune: Part Three cancelled.",
+ "updated": 1797671585,
+ "lead": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony.",
  "weather": "Cloudy and 30 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797671585,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797671254,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Every Little Kiss, by Bruce Hornsby and The Range; If I Could Turn Back Time, by Cher; and If You Only Knew, by Shinedown. And Edge of Seventeen, by Stevie Nicks, and This Is It, by Kenny Loggins. And over on Q92.9, you just heard Golden, by Hunter X, Ejay, Audrey Nuna; It's Gonna Be Me, by *NSYNC; and I Just Might, by Bruno Mars. And What Do You Mean?, by Justin Bieber, and Heat Waves, by Glass Animals. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797671230,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tonight's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797671191,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at seven thirty-three — 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony. The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack. Yesterday at six fifty-four — Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO. Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing. This morning at three oh-four — Chinese premiere of Dune: Part Three cancelled. Cinemas in several Chinese cities have also pulled advance screenings. This morning at two twenty-seven — US says thousands of Somali refugees could be deported. The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US. This morning at two twenty-nine — MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed. Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press. Yesterday at six forty-seven — House ethics panel refers Rep. Cory Mills for criminal investigation. The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797671086,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Toronto, two to one, New Jersey hosts Boston today, at twelve. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers Sunday evening, at seven. The New York Rangers fell to Nashville, one to five, The New York Rangers host New Jersey Tuesday evening, at seven. Washington fell to Detroit, one to four, Washington hosts St. Louis tonight, at seven. Philadelphia beat Detroit, five to two, Philadelphia is on the road against Boston Sunday afternoon, at one. Columbus beat Seattle, four to three, Columbus hosts Los Angeles tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-two, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-four, Pittsburgh thirty-three, Columbus thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest today, at three forty-five. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797671021,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Tonight's low, twenty-seven; tomorrow's high reaches thirty-seven. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797669856,
@@ -1357,31 +1387,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797586423,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around six miles an hour. Tonight's low, thirty-three; tomorrow's high reaches thirty-nine. There's a thirty-eight percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797585130,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797584807,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797584772,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at nine thirty-eight — Analysis: Trump faces onslaught from Congress in preview of what's to come. Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher. This morning at twelve forty-four — Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\". This morning at three twenty-two — Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says. The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December. This morning at three oh-seven — Ukraine strikes Russian bridge to Crimea, Moscow-installed official says. The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene. Yesterday at five oh-nine — The EU fines TikTok $2 billion over its 'addictive' design. European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797584683,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797584622,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Snow and Fog/Mist over Pittsburgh, with winds around six miles an hour. Tonight's low, thirty-three; tomorrow's high reaches thirty-nine. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
