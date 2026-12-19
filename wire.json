@@ -1,8 +1,38 @@
 {
- "updated": 1797682429,
- "lead": "Dune apologises for costume designer's comments after China premiere cancelled.",
+ "updated": 1797684246,
+ "lead": "Fiji extends state of disaster as El Niño fuels severe drought.",
  "weather": "Cloudy and 30 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797684246,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797683877,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Mony Mony, by Billy Idol; Mr. Jones, by Counting Crows; and You Keep Me Hangin On, by Kim Wilde. And Feelin' Satisfied, by Boston, and Just Between You and Me, by Lou Gramm. And over on Q92.9, you just heard Kings & Queens, by Ava Max; Just Give Me a Reason, by Pink With Nate Ruess; and I Just Might, by Bruno Mars. And Love Me Like You Do (From \"Fifty Shades of Grey\"), by Ellie Goulding, and A Bar Song (Tipsy), by Shaboozey. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797683852,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tonight's drawing is an estimated sixty million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797683810,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. Yesterday at eleven forty-seven — Fiji extends state of disaster as El Niño fuels severe drought. Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels. Yesterday at eight fifty-eight — How Tulum's 'barefoot-luxury' tourism boom went bust. Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots. This morning at six fifty-five — Dune apologises for costume designer's comments after China premiere cancelled. Cinemas in several Chinese cities have also pulled advance screenings. This morning at two twenty-seven — US says thousands of Somali refugees could be deported. The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US. This morning at six fifty-eight — These widows lost nearly everything. They want to ensure that never happens to others. In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows. This morning at six o'clock — High fuel costs are eating into city budgets, which has a domino effect. Gas prices are down, but cities are blowing through their fuel budgets. This morning at five o'clock — Former employees say OpenAI and Anthropic prioritized winning over safety. In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face. This morning at two twenty-nine — MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed. Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797683680,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Toronto, two to one, New Jersey hosts Boston today, at twelve. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers Sunday evening, at seven. The New York Rangers fell to Nashville, one to five, The New York Rangers host New Jersey Tuesday evening, at seven. Washington fell to Detroit, one to four, Washington hosts St. Louis tonight, at seven. Philadelphia beat Detroit, five to two, Philadelphia is on the road against Boston Sunday afternoon, at one. Columbus beat Seattle, four to three, Columbus hosts Los Angeles tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-two, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-four, Pittsburgh thirty-three, Columbus thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest today, at three forty-five. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797683620,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh. Today's high reaches thirty-seven; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797682429,
@@ -1391,31 +1421,6 @@
   {
    "voice": "PAIRA — Weather",
    "ts": 1797599024,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Fog/Mist over Pittsburgh, with winds around eight miles an hour. Today's high reaches thirty-nine; tonight's low, twenty-six. There's a forty-three percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797597818,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797597447,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were ten, twenty-two, twenty-four, fifty-eight, and sixty. The Mega Ball was six. The jackpot for tonight's drawing is an estimated seventy million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tomorrow night's drawing is an estimated sixty million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797597411,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at six fifty-seven — At least 14 migrants dead as dinghy hits rocks off Italian island. Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing. This morning at two oh-five — Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction. Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner. This morning at six fifty-six — We have never seen this many cyber-attacks. This is why they're happening. There has been an explosion in hacking in the last two months, hitting services and big brands alike. This morning at five forty-four — Trump says he has 'nothing to hide' after Congress overrides Epstein files veto. The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\". This morning at seven twenty-four — Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing. Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson. This morning at six o'clock — Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'. António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. This morning at five o'clock — Measles, AI and robots, unspent HIV money: Our top global health stories of 2026. Our readers are curious about all kinds of topics — take a look at the list of most viewed stories. This morning at five o'clock — Washington ditched a plan to teach kids to read. New research suggests it was working. The program, Reading First, was abandoned by Congress over concerns about its effectiveness. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797597284,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Jacksonville, nine to twenty-seven, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins fell to Los Angeles, two to three, The Penguins host Seattle tonight, at seven. Carolina fell to Utah, zero to one, Carolina is on the road against Colorado tonight, at nine. New Jersey beat Toronto, two to one, New Jersey hosts Boston Saturday afternoon, at twelve. The New York Rangers fell to Philadelphia, two to four, The New York Rangers host Nashville tonight, at seven. The New York Islanders fell to Colorado, three to five, The New York Islanders are on the road against Vegas tonight, at ten. Washington fell to Detroit, one to four, Washington hosts St. Louis Saturday evening, at seven. Philadelphia beat Florida, four to three, Philadelphia hosts Detroit tonight, at seven. Columbus beat Seattle, four to three, Columbus hosts Los Angeles Saturday evening, at seven. In the Metropolitan Division: Carolina fifty-five points, New Jersey fifty-two, New York Rangers thirty-eight, New York Islanders thirty-seven, Washington thirty-six, Philadelphia thirty-two, Columbus thirty-one, Pittsburgh thirty-one. Pitt basketball beat Drexel, ninety-three to sixty-seven, Pitt basketball hosts Georgia State tonight, at seven. WVU basketball beat Northern Arizona, eighty-two to sixty-five, WVU basketball is on the road against Wake Forest Saturday afternoon, at three thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797597224,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Fog/Mist over Pittsburgh, with winds around eight miles an hour. Today's high reaches thirty-nine; tonight's low, twenty-six. There's a forty-three percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
