@@ -1,8 +1,43 @@
 {
- "updated": 1797884134,
- "lead": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge.",
+ "updated": 1797885910,
+ "lead": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic.",
  "weather": "Clear and 48 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797885910,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797885505,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Eye of the Tiger, by Survivor; Domino, by Van Morrison; and Hemorrhage (In My Hands), by Fuel. And Big Love, by Fleetwood Mac, and Gettin' Jiggy Wit It, by Will Smith. And over on Q92.9, you just heard Love You Like A Love Song, by Selena Gomez and The Scene; Dance With Me, by Bruno Mars; and Don't Let Me Down (feat. Daya), by The Chainsmokers. And A Bar Song (Tipsy), by Shaboozey, and Larger Than Life, by Backstreet Boys. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1797885480,
+   "text": "A neighbor worth knowing. Leechburg library plans move into former Masonic Hall on Market Street. A new year is bringing a new home for the the Leechburg Public Library."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797885470,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tomorrow night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tonight's drawing is an estimated seventy-two million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797885431,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at four forty-one — Ukraine says strikes on Putin's Crimean Bridge halted rail traffic. Services across the bridge have been suspended as officials inspect the structure for damage. This morning at seven forty-seven — Five children among 19 dead after flash flood engulfs Ecuadorean coastal town. San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow. This morning at seven fifteen — One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027. The \"big three\" of Japanese comics and animation lead announcements at the fan convention. This morning at seven thirty-one — When Frankie Valli was awarded a star on Hollywood Walk of Fame. In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons. This morning at five o'clock — A new generation of conservatives face an uncertain future after Trump. Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future. This morning at nine oh-two — U.S. Soccer names Roberto Martínez as head coach of the men's national team. U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. This morning at seven ten — GOP-led Congress tackles its last priorities. And, Israel's protests turn violent. Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. This morning at seven o'clock — Trump calls Taiwan chips 'made in China,' raising U.S. policy questions. Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Here at home. This morning at five fifty-five — Morning Roundup: Pittsburgh to open 11 Christmas tree recycling drop-off spots next weekend. Here are some of the latest news items from this morning, Monday, Dec. 21: That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797885294,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas tonight, at ten. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers Tuesday evening, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston Tuesday evening, at seven. Washington fell to St. Louis, two to five, Washington hosts Columbus Saturday evening, at eight. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus tonight, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State tonight, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State tonight, at seven. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797885224,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Today's high reaches fifty-one; tonight's low, thirty. Currently in downtown Pittsburgh, it's forty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797884134,
@@ -1467,36 +1502,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797800623,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-four; tonight's low, thirty-seven. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797799498,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797799097,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Everyday Is a Winding Road, by Sheryl Crow; Stuck With You, by Huey Lewis and The News; and La Grange, by ZZ Top. And What's Love Got to Do with It (2015 Remaster), by Tina Turner, and The Hustle, by Van McCoy. And over on Q92.9, you just heard Dance With Me, by Bruno Mars; Sucker, by Jonas Brothers; and good 4 u, by Olivia Rodrigo. And What Makes You Beautiful, by One Direction, and Dracula, by Tame Impala. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797799071,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tomorrow night's drawing is an estimated seventy-two million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797799033,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at ten twenty-nine — Vance calls out hecklers as he's booed at conservative conference. The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war. This afternoon at twelve fifty-seven — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut. The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades. This morning at ten fifty — Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says. Services across the bridge have been suspended as officials inspect the structure for damage. This morning at six fourteen — Israeli PM Eisenkot says government 'will not surrender' after protests turn violent. Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu. This morning at ten twenty-three — Senate burns the midnight oil in last gasp of 119th Congress. The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill. This morning at nine twelve — Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine. Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week. This morning at eight forty-one — Hezbollah supporters stream into Beirut for anti-government protest. Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies. This morning at five o'clock — What to know about Trump Accounts — and their $1,000 gift. Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns. Here at home. This morning at five fifteen — Barking Slopes: The Alle-Kiski Valley’s ‘best kept secret’. Editor’s note: This is part of an occasional series detailing notable parks and public spaces throughout the region. The first in the series was a look at the history of Agan Park in Springdale Township. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797798885,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Boston, five to two, New Jersey hosts Nashville tonight, at seven. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers tonight, at seven. The New York Rangers fell to Nashville, one to five, Washington fell to St. Louis, two to five, Washington is on the road against Toronto Monday afternoon, at two. Philadelphia beat Detroit, five to two, Philadelphia hosts Columbus Monday evening, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-four, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State Monday evening, at seven. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797798823,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Partly Cloudy over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-four; tonight's low, thirty-seven. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
