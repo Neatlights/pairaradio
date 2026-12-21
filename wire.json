@@ -1,8 +1,38 @@
 {
- "updated": 1797819281,
- "lead": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
- "weather": "Cloudy and 43 degrees",
+ "updated": 1797821038,
+ "lead": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government.",
+ "weather": "Mostly Clear and 43 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797821038,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797820678,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Revolution (2023 Mix), by Beatles; Daylight, by Maroon 5; and Keep Your Hands to Yourself, by The Georgia Satellites. And Falling In Love (Uh-Oh), by Miami Sound Machine, and Immigrant Song, by Led Zeppelin. And over on Q92.9, you just heard Titanium (feat. Sia), by David Guetta; back to friends, by sombr; and Cake By the Ocean, by DNCE. And Ocean, by The Goo Goo Dolls, and Earrings, by Malcolm Todd. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797820651,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tomorrow night's drawing is an estimated seventy-two million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797820610,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This morning at eleven twenty-three — Hezbollah supporters protest in Beirut amid stand-off with Lebanese government. More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source. This afternoon at twelve fifty-seven — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut. The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades. This evening at five nineteen — Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says. Services across the bridge have been suspended as officials inspect the structure for damage. This morning at ten twenty-nine — Vance calls out hecklers as he's booed at conservative conference. The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war. This evening at seven oh-eight — Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them. The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event. This morning at ten twenty-three — Senate burns the midnight oil in last gasp of 119th Congress. The Senate wrapped up work for the year in the early hours of Sunday morning. Here at home. This morning at five twenty-eight — Track deliveries, use secure drop-off sites to help prevent holiday package theft, police say. Earlier this year, Chris Olesinski’s Ring doorbell camera alerted her that someone was at the front door of her Penn Hills home. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797820490,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Boston, five to two, New Jersey is on the road against the New York Rangers Tuesday evening, at seven. The New York Islanders beat Vegas, three to two, The New York Islanders host Boston Tuesday evening, at seven. The New York Rangers fell to Nashville, one to five, Washington fell to St. Louis, two to five, Washington is on the road against Toronto Monday afternoon, at two. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus Monday evening, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State Monday evening, at seven. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797820423,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, thirty-seven; tomorrow's high reaches forty-eight. Currently in downtown Pittsburgh, it's forty-three degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797819281,
@@ -1456,36 +1486,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797734665,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797734288,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Turn Me Loose, by Loverboy; Welcome Back, by John Sebastian; and All You Wanted, by Michelle Branch. And Rosanna, by Toto, and Cold as Ice, by Foreigner. And over on Q92.9, you just heard Don't Start Now, by Dua Lipa; Coming Up Roses, by Harry Styles; and Burn, by Ellie Goulding. And back to friends, by sombr, and Sunflower (Spider-Man: Into the Spider-Verse), by Post Malone and Swae Lee. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797734263,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Wednesday night's Powerball drawing, the winning numbers were one, twelve, fifteen, twenty-eight, and sixty-seven. The Powerball was sixteen. The jackpot for tonight's drawing is an estimated sixty million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797734221,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This evening at six oh-five — His stunning exam results sparked suspicions of AI cheating - then he was found dead. Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures. This evening at seven forty-nine — This family share a home with young offenders - and say it's tougher than regular prison. Can some young men be stopped from reoffending if they experience family life rather than prison life? This afternoon at twelve twenty-two — Romania accuses Russia of attacking three cargo ships in Nato country's waters. Concern has been growing across Europe over Russian moves against countries backing Ukraine. This afternoon at two twelve — Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel. The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies. This evening at seven thirty-eight — A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know. Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform. This evening at five thirty-one — 'Pack your patience,' DOT says, as storms threaten holiday travel. Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday. This afternoon at four o'clock — Rubio says Somali refugees are a 'threat,' moves to deport thousands. Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. Here at home. This morning at eleven oh-two — Ross man charged in stabbing at Alder Ridge apartment complex. A 24-year-old man is accused of stabbing another man at the Alder Ridge apartment complex in Ross on Friday night. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797734091,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Baltimore Sunday afternoon, at one. Cincinnati is on the road against Carolina Sunday afternoon, at one. Cleveland is on the road against the New York Giants Sunday afternoon, at one. Baltimore hosts Cleveland Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Boston, five to two, New Jersey hosts Nashville Sunday evening, at seven. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers Sunday evening, at seven. The New York Rangers fell to Nashville, one to five, The New York Rangers host New Jersey Tuesday evening, at seven. Washington fell to Detroit, one to four, Washington is on the road against Toronto Monday afternoon, at two. Philadelphia beat Detroit, five to two, Philadelphia is on the road against Boston Sunday afternoon, at one. Columbus beat Seattle, four to three, Columbus is on the road against Philadelphia Monday evening, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-four, Pittsburgh thirty-three, Columbus thirty-one. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State Monday evening, at seven. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797734023,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around five miles an hour. Tonight's low, twenty-eight; tomorrow's high reaches forty-four. Currently in downtown Pittsburgh, it's twenty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797732886,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
