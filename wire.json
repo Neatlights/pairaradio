@@ -1,8 +1,43 @@
 {
- "updated": 1797855348,
- "lead": "US braces for storm that could bring Christmas travel disruption.",
- "weather": "Cloudy and 45 degrees",
+ "updated": 1797857156,
+ "lead": "Four Seasons singer Frankie Valli dies aged 92.",
+ "weather": "Cloudy and 43 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797857156,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797856739,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Hey Jealousy, by Gin Blossoms; Black Velvet, by Alannah Myles; and Hold the Line, by Toto. And Set Adrift On Memory Bliss, by P.M. Dawn, and Girl Can't Help It, by Journey. And over on Q92.9, you just heard The Middle, by Jimmy Eat World; I Had Some Help (feat. Morgan Wallen), by Post Malone; and Please Come Home for Christmas (Live from Washington, D.C., December 1998), by Jon Bon Jovi. And Nice to Meet Ya, by Niall Horan, and I'm Good (Blue), by David Guetta and Bebe Rexha. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1797856710,
+   "text": "One that could touch your week. Gilpin Supervisors seek to cap cost of regional police force. Gilpin Supervisors are looking to implement an annual contribution cap for Southern Armstrong Regional Police Department after being hit with a cost increase of more than $60,000 for 2027."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797856696,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tomorrow night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tonight's drawing is an estimated seventy-two million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797856653,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at twelve thirty-five — Four Seasons singer Frankie Valli dies aged 92. The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You. This morning at seven twenty-seven — European investigators to help Serbia establish cause of deadly explosion. A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe. Yesterday at nine forty-eight — Many at Stanford want to know why a student charged with rape returned to class. It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault. This morning at five forty-three — Twelve killed after lorry hits bus on highway in UAE's Sharjah. It is the third road accident resulting in multiple casualties in the UAE in six weeks. This morning at seven ten — GOP-led Congress tackles its last priorities. And, Israel's protests turn violent. Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent. This morning at four forty-five — Morning news brief. President Trump's party broke from him on major issues as congressional term wrapped up, Senate wraps up work for the year, far-right protests challenge Israel's new government. This morning at seven o'clock — Trump calls Taiwan chips 'made in China,' raising U.S. policy questions. Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. This morning at five o'clock — How Trump administration visa policy has led to a new wave of family separations. There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Here at home. This morning at five thirty — Empty New Kensington hospital apparently had no takers during private auction sale. A former New Kensington hospital, marred by years of vacancy, saw a glimmer of hope for a new life when it was listed for sale at a private auction earlier this year. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797856488,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas tonight, at ten. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers Tuesday evening, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston Tuesday evening, at seven. Washington fell to St. Louis, two to five, Washington is on the road against Toronto today, at two. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus tonight, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State tonight, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State tonight, at seven. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797856423,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Today's high reaches forty-nine; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's forty-three degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797855348,
@@ -1447,46 +1482,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797771823,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-five; tonight's low, thirty-five. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797770738,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797770337,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Learning to Fly, by Tom Petty and The Heartbreakers; My Life, by Billy Joel; and Down Under, by Men At Work. And My Sharona, by Knack, and Nothing's Gonna Stop Us Now, by Starship. And over on Q92.9, you just heard Happy (From \"Despicable Me 2\"), by Pharrell Williams; Ordinary, by Alex Warren; and Attention, by Charlie Puth. And Please Please Please, by Sabrina Carpenter and Dolly Parton, and Genie in a Bottle, by Christina Aguilera. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1797770313,
-   "text": "Something for the community calendar. The Stroller, Dec. 20, 2026: Events in the Alle-Kiski Valley. Publicize your non-profit’s community events, fundraisers and club meetings for free in The Stroller. Send information at least two weeks in advance to vndnews@triblive.com or The Stroller, 210 Wood St., Tarentum PA 15084 . Please include a daytime telephone number."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797770294,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tomorrow night's drawing is an estimated seventy-two million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797770252,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at four thirty-seven — Iran bans sale of GTA 6 over violence and nudity. The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children. This morning at six fourteen — Eisenkot says government 'will not surrender' as Israel protests turn violent. Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu. Yesterday at nine o'clock — Serbia seeks international help to investigate factory explosion. Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies. This morning at six thirty-two — Jordan executes three men over deadly church shooting. They were executed alongside six others in what is the country's biggest mass execution in nearly a decade. This morning at five o'clock — What to know about Trump Accounts — and its $1,000 gift. Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns. This morning at three twenty-seven — Congress approves sweeping overhaul of college sports, sending it to Trump. The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. This morning at one twenty-seven — Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office. Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens. Yesterday at seven thirty-eight — A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know. Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform. Here at home. Yesterday at eleven oh-eight — Dive Bar and Grille in Regent Square to close. Dive Bar and Grille, an eatery known for its elevated bar food, will close its Regent Square location on Dec. 28 after seven years in business. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797770092,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Baltimore today, at one. Cincinnati is on the road against Carolina today, at one. Cleveland is on the road against the New York Giants today, at one. Baltimore hosts Cleveland Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and five, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Boston, five to two, New Jersey hosts Nashville tonight, at seven. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers tonight, at seven. The New York Rangers fell to Nashville, one to five, The New York Rangers host New Jersey Tuesday evening, at seven. Washington fell to St. Louis, two to five, Washington is on the road against Toronto Monday afternoon, at two. Philadelphia beat Detroit, five to two, Philadelphia is on the road against Boston today, at one. Columbus beat Los Angeles, six to five, Columbus is on the road against Philadelphia Monday evening, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-four, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State Monday evening, at seven. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797770024,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-five; tonight's low, thirty-five. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797768957,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
