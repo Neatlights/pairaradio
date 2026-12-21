@@ -1,8 +1,38 @@
 {
- "updated": 1797885910,
- "lead": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic.",
+ "updated": 1797887688,
+ "lead": "European investigators to help Serbia establish cause of deadly explosion.",
  "weather": "Clear and 48 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797887688,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. And a reminder, folks — when you approach a school bus with its lights flashing and stop sign out, think of it as your kids getting off that bus. Come to a stop, and you'll be back on your way as soon as the children reach a safe sidewalk. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797887299,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Straight On, by Heart; Moneytalks, by AC/DC; and Cool Change (Remastered 2022), by Little River Band. And I Melt with You, by Modern English, and Give Me Just a Little More Time, by Chairmen of the Board. And over on Q92.9, you just heard Payphone (feat. Wiz Khalifa), by Maroon 5; Babydoll, by Dominic Fike; and Love Me Like You Do (From \"Fifty Shades of Grey\"), by Ellie Goulding. And Anti-Hero, by Taylor Swift, and Home, by Daughtry. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797887272,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tomorrow night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tonight's drawing is an estimated seventy-two million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797887233,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at eight oh-eight — European investigators to help Serbia establish cause of deadly explosion. A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe. This afternoon at two twelve — Thousands without power in northwest US as winter storm threatens Christmas travel. More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas. This afternoon at one thirty-five — Ukrainians in 'tormented city' see life upended by Russian strikes. Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks. This morning at ten fifty-four — China vows measures against US laws to restrict AI chip exports. It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China. This afternoon at three thirty-six — 2026: The images that stayed with us. From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them. This morning at five o'clock — Doomsday prepping is having a mainstream moment. Here's why. When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. This morning at five o'clock — Social media loves facial estrogen cream. Dermatologists are more cautious. Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. This morning at nine oh-two — U.S. Soccer names Roberto Martínez as head coach of the men's national team. U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. Here at home. This morning at ten thirty-five — Sharpsburg Parks and Recreation Commission welcomes new member. The Sharpsburg Parks and Recreation Commission is at full strength since welcoming its ninth member Dec. 17. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797887088,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas tonight, at ten. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers Tuesday evening, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston Tuesday evening, at seven. Washington fell to St. Louis, two to five, Washington hosts Columbus Saturday evening, at eight. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus tonight, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State tonight, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State tonight, at seven. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797887023,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Today's high reaches fifty-one; tonight's low, thirty. Currently in downtown Pittsburgh, it's forty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797885910,
@@ -1477,31 +1507,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1797801317,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797800904,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Kids in America (feat. Charlotte Hatherley), by Kim Wilde; Just a Song Before I Go, by Crosby, Stills and Nash; and Magic, by The Cars. And A Sky Full of Stars, by Coldplay, and Born to Run, by Bruce Springsteen. And over on Q92.9, you just heard Just Dance (feat. Colby O'Donis), by Lady Gaga; Cruel Summer, by Taylor Swift; and Sorry, by Justin Bieber. And My Ex's Best Friend, by Machine Gun Kelly F/blackbear, and California Gurls (feat. Snoop Dogg), by Katy Perry. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797800875,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for Tuesday night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tomorrow night's drawing is an estimated seventy-two million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797800836,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at six thirty-two — Jordan executes three men over deadly church shooting. They were executed alongside six others in what is the country's biggest mass execution in nearly a decade. This afternoon at twelve fifty-seven — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut. The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades. This morning at ten fifty — Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says. Services across the bridge have been suspended as officials inspect the structure for damage. This morning at six fourteen — Israeli PM Eisenkot says government 'will not surrender' after protests turn violent. Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu. This morning at ten twenty-three — Senate burns the midnight oil in last gasp of 119th Congress. The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill. This morning at nine twelve — Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine. Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week. This morning at eight forty-one — Hezbollah supporters stream into Beirut for anti-government protest. Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies. This morning at five o'clock — What to know about Trump Accounts — and their $1,000 gift. Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns. Here at home. This morning at seven oh-one — Lab-grown diamonds are getting cheaper, but Western Pennsylvania jewelers question their long-term value. Huge and high-quality diamonds grown in labs — much cheaper and all but identical to their natural counterparts — are increasingly gracing bands and chains in the U.S. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797800687,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and four, Pittsburgh eight and five, Cleveland eight and six, Baltimore four and nine. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas Monday night, at ten. New Jersey beat Boston, five to two, New Jersey hosts Nashville tonight, at seven. The New York Islanders beat Vegas, three to two, The New York Islanders host the New York Rangers tonight, at seven. The New York Rangers fell to Nashville, one to five, Washington fell to St. Louis, two to five, Washington is on the road against Toronto Monday afternoon, at two. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus Monday evening, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders thirty-nine, New York Rangers thirty-eight, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State Monday evening, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State Monday evening, at seven. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797800623,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-four; tonight's low, thirty-seven. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
