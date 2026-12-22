@@ -1,8 +1,43 @@
 {
- "updated": 1797954312,
- "lead": "Judges to deliver verdict in trial over Maradona's death.",
- "weather": "Clear and 39 degrees",
+ "updated": 1797956131,
+ "lead": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire.",
+ "weather": "Clear and 43 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797956131,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797955715,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Fresh, by Kool and The Gang; My Own Worst Enemy, by Lit; and Gold Dust Woman, by Fleetwood Mac. And I Could Never Take The Place Of Your Man (2020 Remaster), by Prince, and Wake Me Up When September Ends, by Green Day. And over on Q92.9, you just heard Angel (feat. Rayvon), by Shaggy; Dracula, by Tame Impala; and Bad Habits, by Ed Sheeran. And DAISIES, by Justin Bieber, and Never Be the Same, by Camila Cabello. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1797955689,
+   "text": "One that could touch your week. Western Pa. food banks receive portion of $1B gift to Feeding America’s network. When Jennifer Miller learned there was going to be an emergency meeting for Feeding America’s national council one day last week, she braced for bad news."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797955676,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797955639,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at ten eighteen — Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire. The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile. This morning at ten fifty-one — Six members of Maradona's medical team guilty of contributing to his death. The court has found six members of Maradona's medical team criminally responsible for his death in 2020. This morning at two forty-six — India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest. This morning at four eleven — Singapore jails man who punched passenger for reclining seat on flight. Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright. This morning at ten forty-eight — Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation. Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. This morning at six o'clock — How 'compute' went from a verb to the tech industry's favorite noun. The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies. This morning at nine forty-three — As famine looms, the people of the world's youngest nation are losing hope. Facing drought, conflict and aid cuts, the people of South Sudan need food. This morning at eight thirty — Stalled rule at secretive export control office highlights U.S. AI chips dysfunction. Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief. Here at home. Yesterday at six oh-six — Judge OKs no-contact deal between Pittsburgh restaurateur Richard DeShantz and woman who accused him of assault. A judge Monday signed off on a no-contact agreement between a woman and the prominent Pittsburgh restaurateur she accused of assaulting her as a way to resolve their requests for restraining orders against each other. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797955488,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797955423,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around five miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's forty-three degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797954312,
@@ -1527,36 +1562,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797870823,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Sunny over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-nine; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's forty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797869721,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797869314,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Round and Round, by Ratt; St Elmo's Fire (Unplugged), by John Parr; and Cradle of Love, by Billy Idol. And I've Done Everything for You, by Rick Springfield, and You Are the Woman, by Firefall. And over on Q92.9, you just heard Gone Gone Gone, by David Guetta, Teddy Swims and Tones And I; Talk (feat. Disclosure), by Khalid; and Dance The Night, by Dua Lipa. And I Knew You Were Trouble, by Taylor Swift, and I Just Might, by Bruno Mars. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797869286,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tomorrow night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tonight's drawing is an estimated seventy-two million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797869246,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at ten fifty — Thousands without power in northwest US as winter storm snarls travel before Christmas. More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas. Yesterday at eleven fifty-six — Thai police launch trafficking probe as 240 foreigners found on islands. The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say. This morning at twelve twenty-nine — Burundi dismisses rebel claims over drone attacks in eastern DR Congo. Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi. This morning at two twenty-five — Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules. William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014. This morning at five o'clock — Doomsday prepping is having a mainstream moment. Here's why. When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement. This morning at five o'clock — Social media loves facial estrogen cream. Dermatologists are more cautious. Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. This morning at nine oh-two — U.S. Soccer names Roberto Martínez as head coach of the men's national team. U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. This morning at seven ten — GOP-led Congress tackles its last priorities. And, Israel's protests turn violent. Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. Here at home. This morning at five oh-one — Housing authority gets zoning OKs for 10 cottages in Irwin, 20 in North Huntingdon. The Westmoreland County Housing Authority has moved a step closer to getting the necessary approvals to build 30 single-family cottage homes for low-income senior citizens near Grand View Senior Residences in Irwin. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797869088,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas tonight, at ten. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers Tuesday evening, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston Tuesday evening, at seven. Washington fell to St. Louis, two to five, Washington is on the road against Toronto today, at two. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus tonight, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State tonight, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State tonight, at seven. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797869023,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-nine; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
