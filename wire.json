@@ -1,8 +1,38 @@
 {
- "updated": 1797932684,
- "lead": "Singapore jails man who punched passenger for reclining seat on flight.",
+ "updated": 1797934531,
+ "lead": "Nigeria shuts border crossings after influx of Arabs expelled from Niger.",
  "weather": "Clear and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1797934531,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1797934110,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Feelin' Stronger Every Day, by Chicago; The House Is Rockin', by Stevie Ray Vaughan and Double Trouble; and Somebody That I Used to Know (feat. Kimbra), by Gotye. And Nothin' At All, by Heart, and Help Is On Its Way, by Little River Band. And over on Q92.9, you just heard Leave (Get Out), by Jojo; Babydoll, by Dominic Fike; and Shivers, by Ed Sheeran. And Ride, by twenty one pilots, and Dance With Me, by Bruno Mars. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1797934081,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1797934038,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at four thirteen — Nigeria shuts border crossings after influx of Arabs expelled from Niger. Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say. This morning at one fifty-four — US Congress passes AI chip export restrictions in wake of Nvidia scandal. China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead. This morning at one o'clock — 'They want to traumatise a generation': Iranians tell of escalating torture and executions. Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. This morning at two forty-six — India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest. This morning at four forty-six — Morning news brief. Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare. This morning at four eighteen — AI agents organize 'wedding,' write poetry in the latest instance of misbehavior. OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves. This morning at two nineteen — 2 SpaceX shares arrive in millions of Trump Accounts for children. President Donald Trump made the announcement Monday in Mar-a-Lago. Yesterday at five twenty-nine — Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill. The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment. Here at home. Yesterday at six thirty-one — Limited edition Pitt Panthers ROC volleyball bobblehead released after championship win. In the wake of the Pitt Panthers women’s volleyball team clinching its first-ever national championship, a limited edition bobblehead has been unveiled. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1797933885,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1797933823,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, thirty; tomorrow's high reaches fifty-nine. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797932684,
@@ -1522,41 +1552,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797849223,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Tonight's low, forty; tomorrow's high reaches forty-nine. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797848098,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797847692,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Tonight, Tonight, Tonight (2007 Remaster), by Genesis; How Can We Be Lovers, by Michael Bolton; and Better Be Good to Me (2015 Remaster), by Tina Turner. And Love Is the Answer, by England Dan and John Ford Coley and John Ford Coley, and Stand, by r.e.m.. And over on Q92.9, you just heard Drift Away, by Daya; bad guy, by Billie Eilish; and Hold Me Closer, by Elton John and Britney Spears. And Ocean, by The Goo Goo Dolls, and Firework, by Katy Perry. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1797847665,
-   "text": "Something for the community calendar. Sharky’s Cafe seeks donations, volunteers for 7th annual holiday meal drive. Sharky’s Cafe in Unity is seeking donations and volunteers for its seventh annual holiday meal distribution, slated for Dec. 23."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797847652,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tomorrow night's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tonight's drawing is an estimated seventy-two million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797847613,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at twelve thirty-five — Four Seasons singer Frankie Valli dies aged 92. The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You. This morning at four forty-one — Ukraine says strikes on Putin's Crimean Bridge halted rail traffic. Services across the bridge have been suspended as officials inspect the structure for damage. Yesterday at nine forty-eight — Many at Stanford want to know why a student charged with rape returned to class. It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault. Yesterday at ten twenty — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut. The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades. This morning at four forty-five — Morning news brief. President Trump's party broke from him on major issues as congressional term wrapped up, Senate wraps up work for the year, far-right protests challenge Israel's new government. This morning at twelve twenty-five — Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92. Newark native Frankie Valli has died at the age of 92. Yesterday at seven oh-eight — Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them. The actor pleaded for AI guardrails on Saturday Night Live. Here at home. Yesterday at five twenty-eight — Track deliveries, use secure drop-off sites to help prevent holiday package theft, police say. Earlier this year, Chris Olesinski’s Ring doorbell camera alerted her that someone was at the front door of her Penn Hills home. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797847491,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo Tuesday evening, at seven. Carolina beat Colorado, four to three, Carolina is on the road against Vegas tonight, at ten. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers Tuesday evening, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston Tuesday evening, at seven. Washington fell to St. Louis, two to five, Washington is on the road against Toronto today, at two. Philadelphia beat Boston, four to one, Philadelphia hosts Columbus tonight, at seven. Columbus beat Los Angeles, six to five, In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-six, Philadelphia thirty-six, Columbus thirty-three, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Georgia State, seventy-seven to seventy, Pitt basketball hosts Cleveland State tonight, at seven. WVU basketball beat Wake Forest, eighty-three to sixty-nine, WVU basketball hosts South Carolina State tonight, at seven. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797847425,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Tonight's low, thirty-eight; tomorrow's high reaches forty-nine. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
