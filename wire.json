@@ -1,8 +1,38 @@
 {
- "updated": 1798033412,
- "lead": "Traceback (most recent call last):",
+ "updated": 1798034932,
+ "lead": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire.",
  "weather": "Light Rain and 52 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798034932,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798034905,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Never Surrender, by Corey Hart; Cuts Like a Knife, by Bryan Adams; and So Easy (To Fall In Love), by Olivia Dean. And Sweet Emotion, by Aerosmith, and Kiss Me, by Sixpence None the Richer. And over on Q92.9, you just heard Ordinary, by Alex Warren; good 4 u, by Olivia Rodrigo; and Yeah! (feat. Lil Jon & Ludacris), by USHER. And we can't be friends (wait for your love), by Ariana Grande, and Adore You, by Harry Styles. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798034878,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798034841,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at eight thirty-seven — Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. This morning at five eighteen — Dozens killed in second deadly mudslide in Peru in a week. The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon. This morning at three oh-four — UK renews calls for release of Jimmy Lai following reports he is in hospital. Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars. This morning at five fifty-four — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law. This morning at four forty-one — Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump. NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago. This morning at seven fourteen — Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel. Trump and Eisenkot say they don't plan to strike Iran any time soon. This morning at five o'clock — Before patients can get psychedelics, the DEA has to relax its regulations. Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain. This morning at five o'clock — Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump. Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys. Here at home. Yesterday at nine twenty-eight — Thousands of Christmas cookies put on sale in North Huntingdon to support a good cause. Lil Sista’s Sweets held its Second Annual Christmas Cookie Open House on Tuesday at the Hartford Heights Volunteer Fire Department in North Huntingdon. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798034689,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798034624,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Rain over Pittsburgh, with winds around eight miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. Currently in downtown Pittsburgh, it's fifty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798033412,
@@ -1506,36 +1536,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797948911,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on I-376 West at McClaren Road, Exit 56. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797948508,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Family Affair, by Mary J. Blige; Crazy Love, by Poco; and You Ain't Seen Nothing Yet, by Bachman-Turner Overdrive. And Rock the Casbah, by The Clash, and Choosin' Texas, by Ella Langley. And over on Q92.9, you just heard I Am Not Okay, by Jelly Roll; Give Me Everything (feat. Ne-Yo, Afrojack & Nayer), by Pitbull; and My Body Isn't Ready, by sombr. And Midnight Sun, by Zara Larsson, and Sucker, by Jonas Brothers. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797948481,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797948444,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at seven fifty-seven — Serbia blast death toll rises to 20 as Russia continues to deny involvement. Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\". Yesterday at nine fifty-five — US passes bill to ban prediction market bets on death and war. Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets. This morning at seven forty-seven — US Congress passes AI chip export restrictions in wake of Nvidia scandal. China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead. This morning at one o'clock — 'They want to traumatise a generation': Iranians tell of escalating torture and executions. Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. This morning at eight thirty — Stalled rule at secretive export control office highlights U.S. AI chips dysfunction. Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief. This morning at eight nineteen — China warns of countermeasures if U.S. enacts Congress' AI export controls. Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls. This morning at eight thirteen — North Korean leader Kim calls for further expansion of nuclear forces in 2027. The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan. This morning at eight ten — Australia says criminal groups, not state actors, are behind a wave of cyberattacks. Officials believe the hackers seek financial gain, not widespread disruption. Here at home. This morning at five oh-one — Regional food banks receive portion of $1B gift to Feeding America’s network. When Jennifer Miller learned there was going to be an emergency meeting for Feeding America’s national council one day last week, she braced for bad news. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797948285,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797948223,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's thirty-three degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797947125,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on I-376 West at McClaren Road, Exit 56. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
