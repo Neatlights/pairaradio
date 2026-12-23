@@ -1,8 +1,33 @@
 {
- "updated": 1798019053,
- "lead": "Inside Trump's $25m deal to buy American Red Cross building.",
- "weather": "Clear and 44 degrees",
+ "updated": 1798020809,
+ "lead": "Kenya declares itself free of Ebola after 42 days with no new cases.",
+ "weather": "Mostly Clear and 45 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798020809,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Left lane closed on Parkway East westbound between Grant Street, Exit 71A and Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798020448,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798020411,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at four thirty-four — Kenya declares itself free of Ebola after 42 days with no new cases. Kenya has had a total of nine cases and two deaths, all linked to the first infection. Yesterday at eight eighteen — India-Bangladesh tensions simmer as Hasina signals bid to return. The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days. This morning at three oh-four — UK renews calls for release of Jimmy Lai following reports of hospitalisation. Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars. Yesterday at eight oh-eight — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law. This morning at four forty-two — Morning news brief. Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel. This morning at one eleven — Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran. Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. Here at home. Yesterday at five seventeen — Report: More students are completing college within 6 years. About 64% of students who started college in fall 2020 successfully earned an undergraduate degree or certificate within six years — a new high — according to data released this month from the National Student Clearinghouse Research Center. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798020290,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798020224,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Clear over Pittsburgh, with winds around five miles an hour. Tonight's low, forty-one; tomorrow's high reaches sixty-three. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798019053,
@@ -1516,36 +1541,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797934531,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797934110,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Feelin' Stronger Every Day, by Chicago; The House Is Rockin', by Stevie Ray Vaughan and Double Trouble; and Somebody That I Used to Know (feat. Kimbra), by Gotye. And Nothin' At All, by Heart, and Help Is On Its Way, by Little River Band. And over on Q92.9, you just heard Leave (Get Out), by Jojo; Babydoll, by Dominic Fike; and Shivers, by Ed Sheeran. And Ride, by twenty one pilots, and Dance With Me, by Bruno Mars. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797934081,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797934038,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at four thirteen — Nigeria shuts border crossings after influx of Arabs expelled from Niger. Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say. This morning at one fifty-four — US Congress passes AI chip export restrictions in wake of Nvidia scandal. China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead. This morning at one o'clock — 'They want to traumatise a generation': Iranians tell of escalating torture and executions. Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. This morning at two forty-six — India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest. This morning at four forty-six — Morning news brief. Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare. This morning at four eighteen — AI agents organize 'wedding,' write poetry in the latest instance of misbehavior. OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves. This morning at two nineteen — 2 SpaceX shares arrive in millions of Trump Accounts for children. President Donald Trump made the announcement Monday in Mar-a-Lago. Yesterday at five twenty-nine — Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill. The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment. Here at home. Yesterday at six thirty-one — Limited edition Pitt Panthers ROC volleyball bobblehead released after championship win. In the wake of the Pitt Panthers women’s volleyball team clinching its first-ever national championship, a limited edition bobblehead has been unveiled. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797933885,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797933823,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, thirty; tomorrow's high reaches fifty-nine. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797932684,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
