@@ -1,8 +1,38 @@
 {
- "updated": 1798049745,
+ "updated": 1798051389,
  "lead": "Anthropic's internal AI agents could cheat safety controls, report says.",
- "weather": "Cloudy and 59 degrees",
+ "weather": "Chance Light Rain and 59 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798051389,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798050971,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Policy of Truth, by Depeche Mode; Jet, by Paul McCartney and Wings; and With Every Beat of My Heart (Mental Dub), by Taylor Dayne. And How You Remind Me, by Nickelback, and When Doves Cry (2015 Paisley Park Remaster), by Prince and The Revolution. And over on Q92.9, you just heard The Reason, by Hoobastank; Earrings, by Malcolm Todd; and Break Free (feat. Zedd), by Ariana Grande. And Late Night Talking, by Harry Styles, and Safe and Sound, by Capital Cities. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798050943,
+   "text": "One that could touch your week. Researchers discover white-tailed deer glow, sort of like Rudolph. Rudolph may have a singular claim to a fire-engine red, blinking nose — but he’s not the only deer that glows."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798050932,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798050894,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798050828,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Chance Light Rain over Pittsburgh, with winds around fourteen miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. There's a thirty-eight percent chance of rain today. Currently in downtown Pittsburgh, it's fifty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798049745,
@@ -1512,31 +1542,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1797965102,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797964715,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Summer Of '69, by Bryan Adams; So Easy (To Fall In Love), by Olivia Dean; and Long Cool Woman (In a Black Dress) [1999 Remaster], by The Hollies. And Name, by The Goo Goo Dolls, and You Better You Bet, by The Who. And over on Q92.9, you just heard Stargazing, by Myles Smith; Use Somebody, by Kings of Leon; and Ordinary, by Alex Warren. And Eastside, by Benny Blanco, Halsey, and Khalid, and Levitating, by Dua Lipa. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797964683,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797964645,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This afternoon at twelve fifty-eight — Six members of Maradona's medical team guilty of contributing to his death. Maradona died while recovering at home from brain surgery to remove a blood clot. This morning at two forty-six — India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest. This morning at four eleven — Singapore jails man who punched passenger for reclining seat on flight. Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright. This morning at ten eighteen — Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire. The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile. This morning at ten forty-eight — Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation. Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. This morning at eight ten — Australia says criminal groups, not state actors, are behind a wave of cyberattacks. Officials believe the hackers seek financial gain, not widespread disruption. This afternoon at twelve fifty-one — CDC releases a measles-response plan, but it's short on specifics. The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. This morning at eleven twelve — OpenAI agents wrote poetry and organized a 'wedding'. Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\" Here at home. This morning at eleven twenty — Salem man jailed after police find methampetamine during search of home. A Salem man was arrested Friday after state police reported seizing methamphetamine and other drugs during a search warrant at his home. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797964491,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797964426,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around five miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's fifty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
