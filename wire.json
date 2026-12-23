@@ -1,8 +1,43 @@
 {
- "updated": 1798045739,
- "lead": "Finland says unmanned object shot down after crossing eastern border with Russia.",
- "weather": "Cloudy and 57 degrees",
+ "updated": 1798047936,
+ "lead": "Kenya declares itself free of Ebola after 42 days with no new cases.",
+ "weather": "Cloudy and 54 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798047936,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798047520,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Feels Like Tonight, by Daughtry; Sky High, by Jigsaw; and I Won't Back Down, by Tom Petty. And Philadelphia Freedom, by Elton John, and Is This Love, by Survivor. And over on Q92.9, you just heard back to friends, by sombr; I Like Me Better, by LAUV; and I Am Not Okay, by Jelly Roll. And Hips Don't Lie - Bamboo (feat. Wyclef Jean), by Shakira featuring Wyclef Jean, and drop dead, by Olivia Rodrigo. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798047494,
+   "text": "One that could touch your week. Plum’s Make-A-Wish Telethon raises over $150,000. The dozens of Plum High School students and the adults who lent a hand in producing the 26th annual Make-A-Wish Telethon have good reason for celebrate, as it raised over $150,000."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798047480,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798047443,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at six oh-nine — Kenya declares itself free of Ebola after 42 days with no new cases. Kenya has had a total of nine cases and two deaths, all linked to the first infection. This morning at eight thirty-seven — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. This morning at eleven oh-two — Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96. Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director. This morning at eleven fifty-six — Hezbollah supporters disrupt Beirut airport access as protests intensify. Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify. This afternoon at twelve nineteen — Snow and heavy rains are making a mess of Christmas holiday travel. Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast. This morning at six forty-one — Why the ACA marketplace seems to have fewer sign-ups during open enrollment. High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. This morning at ten fifteen — Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II. Julie K. This morning at ten oh-six — Novelist William Kennedy, who made Albany his muse, dies at 98. In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. Here at home. This afternoon at twelve oh-one — Long-time Gilpin secretary-treasurer cuts ties with township, accepts job in Harmar. With the new year, a long-time Gilpin secretary will be starting a new job. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798047295,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798047227,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around thirteen miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. There's a fifty-five percent chance of rain today. Currently in downtown Pittsburgh, it's fifty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798045739,
@@ -1502,41 +1537,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797962623,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around five miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's fifty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797961526,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797961131,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard You're so Vain, by Carly Simon; To Be with You, by Mr. Big; and Juke Box Hero, by Foreigner. And Solid as a Rock, by Ashford and Simpson, and Jet Airliner, by Steve Miller Band. And over on Q92.9, you just heard Housewife, by Tate McRae; Stressed Out, by twenty one pilots; and Risk It All, by Bruno Mars. And The Middle, by Jimmy Eat World, and My Body Isn't Ready, by sombr. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797961106,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797961069,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This afternoon at twelve eleven — Houthis and Yemen government trade blame after strike kills 17. The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area. This morning at six forty — Nigeria shuts border crossings after influx of Arabs expelled from Niger. Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say. This morning at two thirty-five — Inside the fight to stop Ebola spreading in DR Congo. Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus. This morning at seven twenty-five — Hydropower project threatens one of India's richest biodiversity hotspots. A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats. This morning at seven sixteen — 119th Congress comes to a close. And, Trump aims to expand federal childcare program. The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families. This morning at eleven twelve — OpenAI agents wrote poetry and organized a 'wedding'. Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\" This morning at ten forty-eight — Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation. Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. This morning at nine forty-three — As famine looms, the people of the world's youngest nation are losing hope. Facing drought, conflict and aid cuts, the people of South Sudan need food. Here at home. This morning at six o'clock — The Stroller, Dec. 22, 2026: Events in the Alle-Kiski Valley. Publicize your non-profit’s community events, fundraisers and club meetings for free in The Stroller. Send information at least two weeks in advance to vndnews@triblive.com or The Stroller, 210 Wood St., Tarentum PA 15084 . Please include a daytime telephone number. Follow the Stroller on X at @VNDStroller. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797960895,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797960826,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around three miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's forty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797959701,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
