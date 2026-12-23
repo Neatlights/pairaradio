@@ -1,8 +1,38 @@
 {
- "updated": 1798022188,
- "lead": "Traceback (most recent call last):",
- "weather": "Cloudy and 48 degrees",
+ "updated": 1798024573,
+ "lead": "Inside Trump's $25m deal to buy American Red Cross building.",
+ "weather": "Mostly Cloudy and 48 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798024573,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Left lane closed on Parkway East westbound between Grant Street, Exit 71A and Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798024132,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard I Don't Want to Live Without You, by Foreigner; Cool, by Gwen Stefani; and When You're in Love With a Beautiful Woman, by Dr. Hook. And Eternal Flame, by The Bangles, and Old Time Rock & Roll, by Bob Seger and The Silver Bullet Band. And over on Q92.9, you just heard (You Drive Me) Crazy, by Britney Spears; back to friends, by sombr; and Without Me, by Halsey. And Don't Start Now, by Dua Lipa, and I Gotta Feeling, by Black Eyed Peas. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798024105,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798024068,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. Yesterday at six seventeen — Inside Trump's $25m deal to buy American Red Cross building. The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving. Yesterday at seven twenty-four — Surrogacy ban in Georgia leaves couples racing to save their embryos. As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison. This morning at five fifty-four — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law. This morning at five fifty-nine — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\". This morning at five o'clock — Women are becoming grandmothers later. What that means for families. New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare. This morning at five o'clock — Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump. Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys. This morning at five o'clock — Trump has transformed government's oversight offices. Watchdog groups sound the alarm. Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government. This morning at five o'clock — Before patients can get psychedelics, the DEA has to relax its regulations. Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain. Here at home. Yesterday at six oh-one — Hearing postponed in Alex Hribal’s bid for shorter Franklin Regional stabbing sentence. A Murrysville man serving up to 60 years in prison for a 2014 stabbing rampage at Franklin Regional High School will have to wait until later next year for a hearing on his bid for a reduced sentence. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798023891,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798023824,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around five miles an hour. Tonight's low, forty-one; tomorrow's high reaches sixty-three. Currently in downtown Pittsburgh, it's forty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798022188,
@@ -1507,56 +1537,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797939223,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around one mile an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797938123,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797937711,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Adventure of a Lifetime, by Coldplay; Dancing In the Dark, by Bruce Springsteen; and Hard To Handle, by The Black Crowes. And Hurts So Good, by John Mellencamp, and Freedom! '90 (Back to Reality Mix), by George Michael. And over on Q92.9, you just heard Stitches, by Shawn Mendes; Cruel Summer, by Taylor Swift; and My Body Isn't Ready, by sombr. And Havana (feat. Young Thug), by Camila Cabello, and The Game Of Love, by Michelle Branch and New Radicals. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797937683,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797937647,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. Yesterday at six oh-six — Hydropower project threatens one of India's richest biodiversity hotspots. A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats. This morning at one fifty-four — US Congress passes AI chip export restrictions in wake of Nvidia scandal. China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead. This morning at one o'clock — 'They want to traumatise a generation': Iranians tell of escalating torture and executions. Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. This morning at two forty-six — India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest. This morning at six o'clock — AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder. AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked. This morning at six o'clock — How 'compute' went from a verb to the tech industry's favorite noun. The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies. This morning at five o'clock — 2028's presidential swing states could be larger after Democrats won big this year. There have been seven swing states for a few presidential elections. This morning at four forty-six — Morning news brief. Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare. Here at home. This morning at five oh-one — Regional food banks receive portion of $1B gift to Feeding America’s network. When Jennifer Miller learned there was going to be an emergency meeting for Feeding America’s national council one day last week, she braced for bad news. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797937489,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797937424,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, thirty-one; tomorrow's high reaches fifty-nine. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797936310,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797935900,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Crazy, by Seal; Peg, by Steely Dan; and Pour Some Sugar On Me, by Def Leppard. And A Bar Song (Tipsy), by Shaboozey, and Windy, by The Association. And over on Q92.9, you just heard Espresso, by Sabrina Carpenter; Watermelon Sugar, by Harry Styles; and I Like You (A Happier Song) [feat. Doja Cat], by Post Malone. And Last Friday Night (T.G.I.F.), by Katy Perry, and Midnight Sun, by Zara Larsson. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797935874,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797935834,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. Yesterday at five forty-six — OpenAI shuts down AI model after it created virtual world for 'wedding'. The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals. Yesterday at six oh-two — Why Canada is asking citizens to keep cash on hand. New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks. This morning at one fifty-four — US Congress passes AI chip export restrictions in wake of Nvidia scandal. China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead. This morning at one o'clock — 'They want to traumatise a generation': Iranians tell of escalating torture and executions. Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. This morning at five o'clock — 2028's presidential swing states could be larger after Democrats won big this year. There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map. This morning at four forty-six — Morning news brief. Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare. This morning at four eighteen — AI agents organize 'wedding,' write poetry in the latest instance of misbehavior. OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves. This morning at two nineteen — 2 SpaceX shares arrive in millions of Trump Accounts for children. President Donald Trump made the announcement Monday in Mar-a-Lago. Here at home. Yesterday at six oh-one — Penguins make annual visit to Children’s Hospital. The Pittsburgh Penguins returned Monday for their annual visit with patients at UPMC Children’s Hospital of Pittsburgh. That's the latest."
   }
  ]
 }
