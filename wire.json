@@ -1,8 +1,43 @@
 {
- "updated": 1798042423,
- "lead": "Trump confirms deal to sell historic property near White House to his library foundation.",
- "weather": "Cloudy and 54 degrees",
+ "updated": 1798044476,
+ "lead": "Dozens killed in second deadly mudslide in Peru in a week.",
+ "weather": "Mostly Cloudy and 57 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798044476,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798044042,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard It Ain't Over 'Til It's Over, by Lenny Kravitz; I'm a Believer, by The Monkees; and One Good Woman, by Peter Cetera. And Legs, by ZZ Top, and Grease, by Frankie Valli. And over on Q92.9, you just heard 10000 Hours, by Dan + Shay With Justin Bieber; Nice To Meet You, by Myles Smith; and Shut Up and Dance, by WALK THE MOON. And Housewife, by Tate McRae, and Stitches, by Shawn Mendes. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798044012,
+   "text": "One that could touch your week. West Deer Planning Commission recommends denial of latest Manchester Heights development amendment. The West Deer Planning Commission passed a recommendation for township supervisors to deny an amendment to the highly contested Manchester Heights housing development Tuesday evening."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798043989,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798043934,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at five eighteen — Dozens killed in second deadly mudslide in Peru in a week. The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon. This morning at three oh-four — UK renews calls for release of Jimmy Lai following reports he is in hospital. Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars. This morning at eight thirty-seven — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. This morning at eleven oh-two — Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96. Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director. This morning at six forty-one — Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ. Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state. This morning at five o'clock — Women are becoming grandmothers later. What that means for families. New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. This morning at ten fifteen — Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II. Julie K. This morning at ten oh-six — Novelist William Kennedy, who made Albany his muse, dies at 98. In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. Here at home. This morning at five oh-one — EMS Career Academy gives A.W. Beattie students an edge in profession. High school students interested in making emergency medical services a career are getting a valuable step ahead through the EMS Career Academy, a collaboration between the A.W. Beattie Career Center and McCandless-Franklin Park Ambulance Authority. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798043732,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798043629,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around ten miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. There's a forty-one percent chance of rain today. Currently in downtown Pittsburgh, it's fifty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798042423,
@@ -1497,41 +1532,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1797959023,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around three miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's forty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797957903,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797957505,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Sugar, by Maroon 5; Southern Cross, by Crosby, Stills and Nash; and You'll Accomp'ny Me, by Bob Seger and The Silver Bullet Band. And Don't Stop Believin', by Journey, and Every Morning, by Sugar Ray. And over on Q92.9, you just heard Unwritten, by Natasha Bedingfield; Beautiful Things, by Benson Boone; and bad guy, by Billie Eilish. And Anti-Hero, by Taylor Swift, and Sit Still, Look Pretty, by Daya. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797957480,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797957443,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at nine oh-seven — New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda. Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump. This morning at one o'clock — 'They want to traumatise a generation': Iranians tell of escalating torture and executions. Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. This morning at ten eighteen — Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire. The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile. This morning at eleven twenty-two — Six members of Maradona's medical team guilty of contributing to his death. The court has found six members of Maradona's medical team criminally responsible for his death in 2020. This morning at eleven twelve — OpenAI agents wrote poetry and organized a 'wedding'. Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\" This morning at ten forty-eight — Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation. Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. This morning at nine forty-three — As famine looms, the people of the world's youngest nation are losing hope. Facing drought, conflict and aid cuts, the people of South Sudan need food. This morning at eight thirty — Stalled rule at secretive export control office highlights U.S. AI chips dysfunction. Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief. Here at home. Yesterday at six thirty-six — Beaver Valley nuclear plant could see new reactors with backing from Amazon. The owner of the Beaver Valley Nuclear Power Plant says it’s exploring whether to add a dozen small nuclear reactors to the enormous complex along the Ohio River. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797957295,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797957226,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around three miles an hour. Today's high reaches fifty-nine; tonight's low, forty-one. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797956131,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
