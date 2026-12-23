@@ -1,8 +1,43 @@
 {
- "updated": 1798004656,
- "lead": "Six members of Maradona's medical team guilty of contributing to his death.",
- "weather": "Clear and 44 degrees",
+ "updated": 1798006400,
+ "lead": "Surrogacy ban in Georgia leaves couples racing to save their embryos.",
+ "weather": "Clear and 45 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798006400,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798006055,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Get Closer, by Seals and Crofts; Don't Tell Me You Love Me, by Night Ranger; and Rebel Yell, by Billy Idol. And What I Got (Demo), by Sublime, and Doctor My Eyes (Remaster), by Jackson Browne. And over on Q92.9, you just heard Easy On Me, by Adele; Blank Space, by Taylor Swift; and Housewife, by Tate McRae. And Nice to Meet Ya, by Niall Horan, and Lose Control, by Teddy Swims. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798006030,
+   "text": "One that could touch your week. West Deer Planning Commission recommends denial of latest Manchester Heights development amendment. The West Deer Planning Commission passed a recommendation for township supervisors to deny an amendment to the highly contested Manchester Heights housing development Tuesday evening."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798006015,
+   "text": "In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798005979,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at seven twenty-four — Surrogacy ban in Georgia leaves couples racing to save their embryos. As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison. Yesterday at ten oh-three — 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic. The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday. Yesterday at eight oh-eight — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law. Yesterday at nine sixteen — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\". Here at home. Yesterday at five sixteen — Bigelow Boulevard traffic restriction set for Wednesday. PennDOT will induce a single-lane restriction on Bigelow Boulevard during the day on Wednesday. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798005890,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798005824,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around five miles an hour. Tonight's low, forty-one; tomorrow's high reaches sixty-four. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798004656,
@@ -1516,41 +1551,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797920064,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797919689,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Photograph, by Nickelback; Maneater, by Daryl Hall and John Oates; and Shock the Monkey, by Peter Gabriel. And I Just Might, by Bruno Mars, and Gimme Three Steps, by Lynyrd Skynyrd. And over on Q92.9, you just heard Dance With Me, by Bruno Mars; Feather, by Sabrina Carpenter; and All About That Bass, by Meghan Trainor. And Dracula, by Tame Impala, and Coming Up Roses, by Harry Styles. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1797919665,
-   "text": "One that could touch your week. How much longer should Wayne Walters lead the city schools? The school board will decide Wednesday. The Pittsburgh School Board will consider Wednesday a four-year contract extension for Superintendent Wayne N. Walters."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797919652,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Saturday night's Powerball drawing, the winning numbers were six, fifty, fifty-four, fifty-eight, and sixty-six. The Powerball was twenty-five. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797919612,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at eight thirty-five — US Congress passes AI chip export restrictions in wake of Nvidia scandal. The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\". Yesterday at one thirty-five — Ukrainians in 'tormented city' see life upended by Russian strikes. Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks. Yesterday at five forty-four — Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace. Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building. Yesterday at one fifty-eight — Two polar bears killed in Iceland after rare sighting in country. The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said. Yesterday at five twenty-nine — Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill. The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment. Yesterday at three thirty-six — 2026: The images that stayed with us. From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them. Here at home. Yesterday at five oh-one — Former Nicely Elementary aide gets probation, veterans court in classroom assault case. A former teacher’s aide at Nicely Elementary School pleaded guilty Monday to two lesser criminal charges in connection with classroom assaults of two special education students during the 2023-24 school year. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797919484,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins beat Seattle, five to four, The Penguins host Buffalo tonight, at seven. Carolina fell to Vegas, one to four, Carolina hosts Pittsburgh Saturday evening, at seven. New Jersey fell to Nashville, two to three, New Jersey is on the road against the New York Rangers tonight, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders host Boston tonight, at seven. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. Columbus hosts Montreal tonight, at seven. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797919422,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh. Tonight's low, thirty-one; tomorrow's high reaches fifty-eight. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797918264,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
