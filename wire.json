@@ -1,8 +1,43 @@
 {
- "updated": 1798089260,
- "lead": "Fried chicken, strawberry cake and a date: Christmas, Japanese style.",
+ "updated": 1798090986,
+ "lead": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches.",
  "weather": "Mostly Cloudy and 61 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798090986,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798090647,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard The Devil Went Down to Georgia, by The Charlie Daniels Band; Payphone (feat. Wiz Khalifa), by Maroon 5; and Second Chance, by 38 Special. And Roll With the Changes, by REO Speedwagon, and Carnival, by Natalie Merchant. And over on Q92.9, you just heard Ordinary, by Alex Warren; Ocean, by The Goo Goo Dolls; and Talk (feat. Disclosure), by Khalid. And Choosin' Texas, by Ella Langley, and Dirty Little Secret, by The All-American Rejects. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798090619,
+   "text": "One that could touch your week. Police investigate apparent suicide in Vandergrift. Police are investigating after a person appeared to stab themselves Wednesday and then jump from the Rudy Minarcin Memorial Bridge in Vandergrift."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798090607,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798090571,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at one forty-three — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. Yesterday at eleven fifty — US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. Yesterday at six fifty-four — Musk's SpaceX says it restricted Starlink in Ukraine over drone use. In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. Yesterday at eight forty-six — Severe weather sweeps across US on busiest travel day before Christmas. Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south. Here at home. Yesterday at seven fifty — Pittsburgh Public Schools approves 2027 budget. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798090494,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798090426,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around fourteen miles an hour. Tonight's low, fifty-five; tomorrow's high reaches fifty-seven. There's a fifty-five percent chance of rain today. Currently in downtown Pittsburgh, it's sixty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798089260,
@@ -1552,36 +1587,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798004656,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798004297,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Heartbreaker, by Pat Benatar; Burning Down the House, by Talking Heads; and Little Miss Can't Be Wrong, by Spin Doctors. And Free Fallin', by Tom Petty, and A Life of Illusion, by Joe Walsh. And over on Q92.9, you just heard Holy (feat. Chance the Rapper), by Justin Bieber; My Ex's Best Friend, by Machine Gun Kelly F/blackbear; and Make Me Love You, by Nickelback. And Stay With Me, by Sam Smith, and Midnight Sun, by Zara Larsson. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798004271,
-   "text": "A neighbor worth knowing. Downtown Pittsburgh vape shop eviction proceedings put on hold. The owners of a Market Square property shuttered this month following a raid of the vape shop inside are trying to evict their tenants."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798004260,
-   "text": "In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798004223,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at twelve fifty-eight — Six members of Maradona's medical team guilty of contributing to his death. Maradona died while recovering at home from brain surgery to remove a blood clot. Yesterday at eight oh-eight — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law. Yesterday at three thirteen — SpaceX makes historic double catch of Starship rocket. The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered. Yesterday at three oh-four — What we know about Ukraine's new ballistic missile. President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time. Yesterday at twelve fifty-one — CDC releases a measles-response plan, but it's short on specifics. The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission. Here at home. Yesterday at five fifty-five — ‘Bad aim and good luck’ spared DEA agent from injury in Overbrook drive-by shooting. When Drew Gordon opened fire on an Overbrook street two years ago, unleashing 18 shots at an undercover Drug Enforcement Administration agent while driving past, he struck the vehicle repeatedly. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798004105,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798004027,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around five miles an hour. Tonight's low, forty-one; tomorrow's high reaches sixty-four. Currently in downtown Pittsburgh, it's forty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
