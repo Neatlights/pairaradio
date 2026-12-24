@@ -1,8 +1,43 @@
 {
- "updated": 1798125354,
- "lead": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa.",
- "weather": "Cloudy and 48 degrees",
+ "updated": 1798127149,
+ "lead": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans.",
+ "weather": "Cloudy and 45 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798127149,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798126742,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Iris, by The Goo Goo Dolls; Goodbye to You, by Scandal; and She's A Bad Mama Jama (She's Built, She's Stacked), by Carl Carlton. And I Can Dream About You, by Dan Hartman, and Houses of the Holy, by Led Zeppelin. And over on Q92.9, you just heard I Just Might, by Bruno Mars; Before You Go, by Lewis Capaldi; and Earrings, by Malcolm Todd. And Good Life, by OneRepublic, and So Easy (To Fall In Love), by Olivia Dean. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798126716,
+   "text": "One that could touch your week. Pittsburgh Schools superintendent Walters receives 4-year contract extension. Wayne N. Walters will lead Pittsburgh Public Schools for four more years, a school board majority decided Wednesday."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798126704,
+   "text": "In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798126656,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at nine fifty-three — A stormy Christmas Eve and more travel disruption ahead for millions of Americans. The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled. This morning at ten thirty-one — At least 19 people killed in suicide bombing at Pakistan funeral. Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further. This morning at seven twenty-two — 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire. Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding. This morning at seven forty-six — Why Sheikh Hasina's vow to return is dividing Bangladesh. What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence. This morning at nine forty — Russia and Ukraine accuse each other of violating Christmas ceasefire. Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas. This morning at six thirty — Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia. Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. This morning at six thirteen — Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan. A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said. This morning at five oh-one — The night sky will change dramatically if SpaceX launches 1 million AI data centers. With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. Here at home. This morning at five twenty-eight — It pays to shop around for gas as prices vary widely. More than 121 million Americans are expected to travel for the holidays, with the vast majority hitting the road. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798126494,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798126425,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around seven miles an hour. Today's high reaches fifty-five; tonight's low, twenty-six. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798125354,
@@ -1607,36 +1642,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798040816,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on Parkway East eastbound at Edgewood Avenue Overpass, backed up to Squirrel Hill Tunl. Shoulder blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798040307,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard My Kinda Lover, by Billy Squier; Barely Breathing, by Duncan Sheik; and Express Yourself, by Madonna. And Rock 'N' Roll Fantasy, by Bad Company, and The Valley Road, by Bruce Hornsby and The Noisemakers. And over on Q92.9, you just heard STAY, by The Kid LAROI and Justin Bieber; We Are Young (feat. Janelle Monáe), by Fun.; and Babydoll, by Dominic Fike. And Break My Heart, by Dua Lipa, and BIRDS OF A FEATHER, by Billie Eilish. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798040280,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798040243,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at five fifty-four — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law. This morning at ten twenty-six — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\". This morning at eight thirty-seven — Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. This morning at seven thirty-six — Anthropic's internal AI agents could cheat safety controls, report says. Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks. This morning at ten fifteen — Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II. Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny. This morning at five o'clock — Psychedelics are nearing FDA approval, but strict limits could remain. Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain. This morning at four forty-two — Morning news brief. Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel. This morning at ten oh-six — Novelist William Kennedy, who made Albany his muse, dies at 98. In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. Here at home. Yesterday at nine twenty-eight — Thousands of Christmas cookies put on sale in North Huntingdon to support a good cause. Lil Sista’s Sweets held its Second Annual Christmas Cookie Open House on Tuesday at the Hartford Heights Volunteer Fire Department in North Huntingdon. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798040089,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798040024,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. Currently in downtown Pittsburgh, it's fifty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798038965,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on Parkway East eastbound at Braddock Avenue, Exit 77. Shoulder blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
