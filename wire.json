@@ -1,8 +1,43 @@
 {
- "updated": 1798150558,
- "lead": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve.",
- "weather": "Partly Cloudy and 36 degrees",
+ "updated": 1798152321,
+ "lead": "Belgium's king uses Christmas message to call for end to political crisis.",
+ "weather": "Cloudy and 36 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798152321,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798151935,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Party In the U.S.A., by Miley Cyrus; Rag Doll, by Aerosmith; and Stacy's Mom, by Fountains Of Wayne. And Couldn't Get It Right, by Climax Blues Band, and Dr. Feelgood, by Mötley Crüe. And over on Q92.9, you just heard Break Free (feat. Zedd), by Ariana Grande; drop dead, by Olivia Rodrigo; and Ordinary, by Alex Warren. And Perfect, by Ed Sheeran, and Late Night Talking, by Harry Styles. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798151908,
+   "text": "One that could touch your week. Harmar opts for minor bump in taxes next year. Harmar property owners will see a slight increase in taxes next year."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798151899,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798151861,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at eleven fifty-eight — Belgium's king uses Christmas message to call for end to political crisis. King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister. This morning at eleven forty — Sale of Meta smart glasses banned in Netherlands. Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections. This morning at seven thirty-five — Prominent Zimbabwean anti-sanctions activist shot dead in South Africa. The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late. This afternoon at twelve fourteen — Zelensky and Putin say truce largely holding as Ukraine and allies call for extension. The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\". This afternoon at four twenty-seven — Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel. In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\" This afternoon at two thirty-nine — Small fixes helping cities like New York recover faster from heavy rains and floods. Expanding sewer capacity is costly and time consuming. This morning at nine forty — Russia and Ukraine accuse each other of violating Christmas ceasefire. Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. This morning at six thirty — Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia. Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. Here at home. This morning at ten fifty-seven — Pittsburgh Public approves up to $3.42M for new Northview school’s design work. Pittsburgh Public Schools has hired an architectural firm to design the new Northview elementary school, set to open in 2030-31. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798151689,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798151624,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around twelve miles an hour. Today's high reaches fifty-six; tonight's low, twenty-five. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798150558,
@@ -1627,36 +1662,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798065934,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798065537,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Africa, by Toto; I'm So Excited, by The Pointer Sisters; and Lonesome Loser (Remastered 2022), by Little River Band. And I Hate Myself for Loving You, by Joan Jett and The Blackhearts, and Right Here Right Now, by Jesus Jones. And over on Q92.9, you just heard My Body Isn't Ready, by sombr; Cheap Thrills, by Sia With Sean Paul; and Die With A Smile, by Lady Gaga and Bruno Mars. And Take Me to Church, by Hozier, and Midnight Sun, by Zara Larsson. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798065510,
-   "text": "One that could touch your week. Respironics agrees to pay over $335M to resolve investigations into sleep, respiratory devices. Respironics Inc. has agreed to pay more than $335 million to resolve investigations into the company’s sale of sleep and respiratory care devices, officials announced this week."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798065493,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798065456,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This evening at five sixteen — Severe weather sweeps across US on busiest travel day before Christmas. Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south. This morning at six oh-nine — Kenya declares itself free of Ebola after 42 days with no new cases. Kenya has had a total of nine cases and two deaths, all linked to the first infection. This afternoon at one forty-three — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. This morning at eleven oh-two — Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96. Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director. This morning at six forty-one — Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ. Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state. This morning at six forty-one — Why the ACA marketplace seems to have fewer sign-ups during open enrollment. High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. This afternoon at twelve nineteen — Snow and heavy rains are making a mess of Christmas holiday travel. Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast. This morning at ten fifteen — Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II. Julie K. Here at home. This morning at eleven forty-five — Simulation lab, staff training get a boost at McCandless-Franklin Park Ambulance Authority. The McCandless-Franklin Park Ambulance Authority provides a realistic ambulance simulation lab for local high school students studying to work in the industry, thanks in part to an equipment and training grant from the state. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798065297,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798065228,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Rain over Pittsburgh, with winds around seventeen miles an hour. Today's high reaches sixty-two; tonight's low, fifty-five. There's a thirty-four percent chance of rain today. Currently in downtown Pittsburgh, it's fifty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
