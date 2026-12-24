@@ -93,7 +93,7 @@
 <footer>
   <div class="wrap">
     <p>PAIRA Radio — all AI, your Pittformation Station. WRRK 96.9 HD3 Pittsburgh.</p>
-    <p>Radar data: National Weather Service NEXRAD (public domain), tiles via Iowa State University Mesonet. Base map © OpenStreetMap contributors © CARTO. Alerts: api.weather.gov. PAIRA Radio is not affiliated with or endorsed by NOAA or the National Weather Service. For official warnings, see <a href="https://www.weather.gov/pbz/">weather.gov/pbz</a>.</p>
+    <p>Radar data: National Weather Service NEXRAD (public domain), tiles via Iowa State University Mesonet. Base map: Esri, HERE, Garmin, © OpenStreetMap contributors. Alerts: api.weather.gov. PAIRA Radio is not affiliated with or endorsed by NOAA or the National Weather Service. For official warnings, see <a href="https://www.weather.gov/pbz/">weather.gov/pbz</a>.</p>
   </div>
 </footer>
 
@@ -102,8 +102,8 @@
 (function(){
   var PIT=[40.4406,-79.9959];
   var map=L.map('map',{scrollWheelZoom:false}).setView(PIT,8);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
-    attribution:'© OpenStreetMap contributors © CARTO',maxZoom:12
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{
+    attribution:'Esri, HERE, Garmin, © OpenStreetMap contributors',maxZoom:16
   }).addTo(map);
   L.circleMarker(PIT,{radius:5,color:'#F0BA09',weight:2,fillColor:'#F0BA09',fillOpacity:1})
     .addTo(map).bindTooltip('Pittsburgh',{permanent:false});
@@ -116,6 +116,12 @@
       {opacity:0,attribution:'Radar: NWS NEXRAD via IEM'});
   });
   layers.forEach(function(l){l.addTo(map);});
+  // Place labels above the radar so towns stay readable.
+  map.createPane('labels');map.getPane('labels').style.zIndex=450;
+  map.getPane('labels').style.pointerEvents='none';
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{
+    pane:'labels',maxZoom:16
+  }).addTo(map);
   var idx=layers.length-1,playing=true,timer=null;
   var stamp=document.getElementById('stamp');
   function show(i){
