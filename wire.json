@@ -1,8 +1,43 @@
 {
- "updated": 1798071333,
- "lead": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use.",
- "weather": "Mostly Cloudy and 61 degrees",
+ "updated": 1798073105,
+ "lead": "Finland says unmanned object shot down after crossing eastern border with Russia.",
+ "weather": "Light Rain and 61 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798073105,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798072720,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Do You Feel Like We Do, by Peter Frampton; So Emotional, by Whitney Houston; and Sledgehammer, by Peter Gabriel. And Thought I'd Died and Gone to Heaven, by Bryan Adams, and The Chain, by Fleetwood Mac. And over on Q92.9, you just heard The Middle, by Jimmy Eat World; I Had Some Help (feat. Morgan Wallen), by Post Malone; and Just A Kid, by Sara Bareilles. And Youngblood, by 5 Seconds of Summer, and Kings & Queens, by Ava Max. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798072694,
+   "text": "One that could touch your week. Molly O’s Bar shut down for health, fire code violations. Molly O’s Bar and Grill has been shut down because of health and fire code violations. The bar has been operating without a valid health permit since 2012, according to the Allegheny County Health Department."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798072678,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798072640,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at eleven fifty-four — Finland says unmanned object shot down after crossing eastern border with Russia. Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia. This morning at ten twenty-six — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting. In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\". This evening at six o'clock — Fried chicken, strawberry cake and a date: Christmas, Japanese style. Japan has its version of Christmas - with lights, cake and, often, a date This afternoon at one forty-three — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches. Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands. This afternoon at twelve nineteen — Snow and heavy rains are making a mess of Christmas holiday travel. Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast. This morning at ten fifteen — Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II. Julie K. This morning at ten oh-six — Novelist William Kennedy, who made Albany his muse, dies at 98. In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. Here at home. This afternoon at three forty-three — Pa. Turnpike to raise toll rates in January. The Pennsylvania Turnpike Commission is reminding customers that toll rates will increase on Jan. 3 — the same day Open Road Tolling activates in the central and western regions of the state. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798072493,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798072426,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Rain over Pittsburgh, with winds around fifteen miles an hour. Tonight's low, fifty-five; tomorrow's high reaches fifty-seven. There's a forty-nine percent chance of rain today. Currently in downtown Pittsburgh, it's sixty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798071333,
@@ -1551,41 +1586,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1797986744,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1797986333,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Livin' On The Edge (CHR Edit), by Aerosmith; Take It Easy On Me (Remastered 2022), by Little River Band; and Crazy Little Thing Called Love, by Queen. And A Little In Love, by Cliff Richard, and Crazy Train, by Ozzy Osbourne. And over on Q92.9, you just heard Sorry Not Sorry, by Demi Lovato; Pink Pony Club, by Chappell Roan; and Ride Wit Me (feat. City Spud), by Nelly featuring City Spud. And Loser, by Tame Impala, and So Easy (To Fall In Love), by Olivia Dean. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1797986306,
-   "text": "A neighbor worth knowing. Downtown Pittsburgh vape shop eviction proceedings put on hold. The owners of a Market Square property shuttered this month following a raid of the vape shop inside are trying to evict their tenants."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1797986294,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were seventeen, forty-eight, fifty, fifty-five, and seventy. The Mega Ball was thirteen. The jackpot for tonight's drawing is an estimated eighty million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tomorrow night's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1797986258,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at nine thirty-eight — China and EU criticise US move to restrict AI chip exports. Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws. This morning at eleven forty-one — Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss. Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final. This morning at seven forty-seven — Iran blames US for deadly drone strike in Iraq. The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi. This evening at six forty-one — Trump confirms deal to sell historic building near White House to his library foundation. Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law. This morning at eight thirty — Stalled rule at secretive export control office highlights U.S. AI chips dysfunction. Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief. This morning at eight nineteen — China warns of countermeasures if U.S. enacts Congress' AI export controls. Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls. This afternoon at twelve fifty-one — CDC releases a measles-response plan, but it's short on specifics. The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. This morning at eleven twelve — OpenAI agents wrote poetry and organized a 'wedding'. Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\" Here at home. This evening at five sixteen — Bigelow Boulevard traffic restriction set for Wednesday. PennDOT will induce a single-lane restriction on Bigelow Boulevard during the day on Wednesday. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1797986092,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to Nashville, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat the New York Rangers, four to three, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-one, New York Rangers thirty-nine, Washington thirty-eight, Philadelphia thirty-seven, Columbus thirty-five, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1797986026,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around one mile an hour. Tonight's low, forty-one; tomorrow's high reaches sixty-four. Currently in downtown Pittsburgh, it's fifty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1797985082,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
