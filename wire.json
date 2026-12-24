@@ -1,8 +1,43 @@
 {
- "updated": 1798110959,
- "lead": "Ukraine and European allies call for 48-hour truce to be extended.",
- "weather": "Light Rain and 63 degrees",
+ "updated": 1798112772,
+ "lead": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans.",
+ "weather": "Rain and Fog/Mist and 60 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798112772,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on I-79 North at Race Track Road, Exit 41. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798112338,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Lose Control, by Teddy Swims; The Finer Things, by Steve Winwood; and Two Tickets to Paradise, by Eddie Money. And I've Been Thinking About You, by Londonbeat, and When the Going Gets Tough, The Tough Get Going, by Billy Ocean. And over on Q92.9, you just heard What Makes You Beautiful, by One Direction; My Body Isn't Ready, by sombr; and That's What I Like, by Bruno Mars. And BIRDS OF A FEATHER, by Billie Eilish, and Somebody That I Used to Know (feat. Kimbra), by Gotye. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798112310,
+   "text": "One that could touch your week. PNC accuses Canadian company of trademark infringement stemming from its “Brilliantly Boring” campaign. PNC has for two years used its “Brilliantly Boring” advertising campaign to recruit and keep customers. But on Wednesday, the financial services group said in a federal lawsuit filed in Pittsburgh that a Canadian company has usurped its branding."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798112292,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798112256,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at six fifteen — A stormy Christmas Eve and more travel disruption ahead for millions of Americans. The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled. This morning at six twenty-nine — Australian mainland set for first white Christmas in 20 years. Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas. This morning at five fifty-three — Ukraine and European allies call for 48-hour truce to extend into January. Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer. Yesterday at eleven fifty — US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. This morning at six thirty — Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia. Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks. This morning at six thirteen — Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan. A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said. This morning at five o'clock — Listen to NPR's favorite student podcasts from fourth graders. For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. This morning at four forty-eight — Morning news brief. Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia. Here at home. This morning at five oh-one — Jeannette joins schools in social media lawsuit. Jeannette City School District has joined a nationwide lawsuit against social media companies, claiming they harm students’ mental health. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798112101,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798112028,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Rain and Fog/Mist over Pittsburgh, with winds around twelve miles an hour. Tonight's low, fifty-four; tomorrow's high reaches fifty-five. There's a sixty-one percent chance of rain today. Currently in downtown Pittsburgh, it's sixty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798110959,
@@ -1577,41 +1612,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798027424,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around six miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. Currently in downtown Pittsburgh, it's forty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798025951,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Left lane closed on Parkway East westbound between Grant Street, Exit 71A and Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798025923,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Too Shy, by Kajagoogoo; Slide, by The Goo Goo Dolls; and The Breakup Song (They Don't Write 'Em), by Greg Kihn Band. And You're the Only Woman (You & I), by Ambrosia, and She Wants to Dance with Me, by Rick Astley. And over on Q92.9, you just heard EMERALD EYES, by Alex Warren; Man I Need, by Olivia Dean; and Attention, by Charlie Puth. And Good News, by Shaboozey, and Teenage Dream, by Katy Perry. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798025897,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798025860,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at five eighteen — Dozens killed in second deadly mudslide in Peru in a week. The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon. Yesterday at eight eighteen — India-Bangladesh tensions simmer as Hasina signals bid to return. The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days. This morning at three oh-four — UK renews calls for release of Jimmy Lai following reports he is in hospital. Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars. This morning at five fifty-four — Trump confirms deal to sell historic property near White House to his library foundation. Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law. This morning at five o'clock — Before patients can get psychedelics, the DEA has to relax its regulations. Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain. This morning at five o'clock — Trump has transformed government's oversight offices. Watchdog groups sound the alarm. Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government. This morning at five o'clock — Women are becoming grandmothers later. What that means for families. New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. This morning at five o'clock — Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump. Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys. Here at home. This morning at five twenty-eight — Plum’s Make-A-Wish Telethon raises over $150,000. The dozens of Plum High School students and the adults who lent a hand in producing the 26th annual Make-A-Wish Telethon have good reason for celebrate, as it raised over $150,000. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798025697,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798025628,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around five miles an hour. Today's high reaches sixty-three; tonight's low, forty-nine. Currently in downtown Pittsburgh, it's forty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798024573,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Left lane closed on Parkway East westbound between Grant Street, Exit 71A and Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
