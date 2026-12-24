@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pittsburgh Weather Radar — PAIRA Radio | WRRK 96.9 HD3</title>
+<meta name="description" content="Live Pittsburgh weather radar on PAIRA Radio, WRRK 96.9 HD3 — National Weather Service NEXRAD radar for Pittsburgh, Allegheny County and the tri-state area, updated every few minutes.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{--gold:#F0BA09;--gold-hi:#ffd23e;--ink:#0d0d0d;--panel:#1a1a1a;--line:#333;--text:#f2f2f2;--muted:#b8b8b8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--text);font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.55}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{color:var(--gold-hi);text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;background:rgba(13,13,13,.94);border-bottom:2px solid var(--gold);z-index:1000}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px;flex-wrap:wrap}
+  .brand{font-size:1.5rem;font-weight:800;letter-spacing:.06em;color:var(--text)}
+  .brand span{color:var(--gold)}
+  .nav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+  .nav nav a{color:var(--text)}
+  .nav nav a:hover{color:var(--gold);text-decoration:none}
+  .head{text-align:center;padding:36px 0 6px}
+  .head h1{font-size:2.2rem;letter-spacing:.06em}
+  .head h1 span{color:var(--gold)}
+  .head p{color:var(--muted);max-width:640px;margin:10px auto 0}
+  #alerts{margin:18px 0 0}
+  .alert{background:#3a0d0d;border:1px solid #a33;border-left:4px solid #e33;border-radius:10px;padding:14px 18px;margin:10px 0}
+  .alert b{color:#ff9a9a}
+  .allclear{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:12px 18px;color:var(--muted)}
+  #map{height:560px;border:1px solid var(--line);border-radius:12px;margin:18px 0 8px;background:#111}
+  @media(max-width:640px){#map{height:420px}}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+  .controls button{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.95rem;cursor:pointer}
+  .controls button.on{background:var(--gold);color:#111;font-weight:700;border-color:var(--gold)}
+  #stamp{color:var(--muted);font-size:.92rem}
+  #stamp b{color:var(--gold-hi)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin:8px 0}
+  .legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:5px;vertical-align:-2px}
+  .banner{border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted);margin:22px 0;font-size:.92rem}
+  footer{border-top:2px solid var(--gold);padding:30px 0 40px;color:var(--muted);font-size:.95rem;margin-top:36px;text-align:center}
+  footer a{color:var(--muted)}
+  footer a:hover{color:var(--gold)}
+  .leaflet-container{background:#111;font-family:inherit}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">PAIRA <span>RADIO</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wire.html">PAIRA Wire</a>
+      <a href="radar.html">Weather Radar</a>
+      <a href="famous-yinzers.html">Famous Yinzers</a>
+      <a href="index.html#community">Community Events</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="head">
+    <h1>PITTSBURGH <span>WEATHER RADAR</span></h1>
+    <p>Live National Weather Service radar for Pittsburgh and the tri-state area — the same sky PAIRA reports on WRRK 96.9 HD3, all day, every day.</p>
+  </div>
+
+  <div id="alerts"><div class="allclear">Checking National Weather Service alerts for Pittsburgh…</div></div>
+
+  <div id="map" role="img" aria-label="Live weather radar map centered on Pittsburgh"></div>
+
+  <div class="controls">
+    <button id="playBtn" class="on" type="button">Pause loop</button>
+    <button id="nowBtn" type="button">Latest only</button>
+    <span id="stamp">Radar loading…</span>
+  </div>
+
+  <div class="legend">
+    <span><i style="background:#04e9e7"></i>Light</span>
+    <span><i style="background:#019ff4"></i></span>
+    <span><i style="background:#0300f4"></i>Moderate</span>
+    <span><i style="background:#02fd02"></i></span>
+    <span><i style="background:#01c501"></i>Heavy</span>
+    <span><i style="background:#fdf802"></i></span>
+    <span><i style="background:#fd9500"></i>Very heavy</span>
+    <span><i style="background:#fd0000"></i></span>
+    <span><i style="background:#d40000"></i>Extreme / hail</span>
+  </div>
+
+  <div class="banner">This space is reserved for a PAIRA Radio sponsor.</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>PAIRA Radio — all AI, your Pittformation Station. WRRK 96.9 HD3 Pittsburgh.</p>
+    <p>Radar data: National Weather Service NEXRAD (public domain), tiles via Iowa State University Mesonet. Base map © OpenStreetMap contributors © CARTO. Alerts: api.weather.gov. PAIRA Radio is not affiliated with or endorsed by NOAA or the National Weather Service. For official warnings, see <a href="https://www.weather.gov/pbz/">weather.gov/pbz</a>.</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var PIT=[40.4406,-79.9959];
+  var map=L.map('map',{scrollWheelZoom:false}).setView(PIT,8);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+    attribution:'© OpenStreetMap contributors © CARTO',maxZoom:12
+  }).addTo(map);
+  L.circleMarker(PIT,{radius:5,color:'#F0BA09',weight:2,fillColor:'#F0BA09',fillOpacity:1})
+    .addTo(map).bindTooltip('Pittsburgh',{permanent:false});
+
+  // IEM NEXRAD composite tiles: latest + 5-min steps back to -50 min.
+  var steps=[50,45,40,35,30,25,20,15,10,5,0];
+  var layers=steps.map(function(m){
+    var name=m===0?'nexrad-n0q-900913':'nexrad-n0q-900913-m'+String(m).padStart(2,'0')+'m';
+    return L.tileLayer('https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/'+name+'/{z}/{x}/{y}.png',
+      {opacity:0,attribution:'Radar: NWS NEXRAD via IEM'});
+  });
+  layers.forEach(function(l){l.addTo(map);});
+  var idx=layers.length-1,playing=true,timer=null;
+  var stamp=document.getElementById('stamp');
+  function show(i){
+    layers.forEach(function(l,j){l.setOpacity(j===i?0.72:0);});
+    var m=steps[i];
+    stamp.innerHTML=m===0?'Showing <b>latest radar</b> — refreshes automatically.'
+      :'Showing radar from <b>'+m+' minutes ago</b> (looping to latest).';
+  }
+  function tick(){idx=(idx+1)%layers.length;show(idx);}
+  function play(){playing=true;document.getElementById('playBtn').textContent='Pause loop';
+    document.getElementById('playBtn').classList.add('on');
+    clearInterval(timer);timer=setInterval(tick,650);}
+  function pause(){playing=false;document.getElementById('playBtn').textContent='Play loop';
+    document.getElementById('playBtn').classList.remove('on');clearInterval(timer);}
+  document.getElementById('playBtn').addEventListener('click',function(){playing?pause():play();});
+  document.getElementById('nowBtn').addEventListener('click',function(){
+    pause();idx=layers.length-1;show(idx);});
+  show(idx);play();
+  // Fresh tiles every 5 minutes without a page reload.
+  setInterval(function(){layers.forEach(function(l){l.redraw();});},5*60*1000);
+
+  // Active NWS alerts for Pittsburgh point.
+  fetch('https://api.weather.gov/alerts/active?point='+PIT[0]+','+PIT[1])
+    .then(function(r){return r.json();})
+    .then(function(d){
+      var box=document.getElementById('alerts');
+      var f=(d&&d.features)||[];
+      if(!f.length){
+        box.innerHTML='<div class="allclear">No active National Weather Service watches, warnings or advisories for Pittsburgh right now.</div>';
+        return;
+      }
+      box.innerHTML=f.map(function(a){
+        var p=a.properties||{};
+        var until=p.expires?new Date(p.expires).toLocaleString([],{weekday:'short',hour:'numeric',minute:'2-digit'}):'';
+        return '<div class="alert"><b>'+(p.event||'Weather alert')+'</b> — '+
+          (p.headline||'')+(until?' <span>(until '+until+')</span>':'')+'</div>';
+      }).join('');
+    })
+    .catch(function(){
+      document.getElementById('alerts').innerHTML=
+        '<div class="allclear">Alert check unavailable right now — official warnings at weather.gov/pbz.</div>';
+    });
+})();
+</script>
+</body>
+</html>
