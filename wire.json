@@ -1,8 +1,38 @@
 {
- "updated": 1798233379,
- "lead": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it.",
- "weather": "Mostly Clear and 32 degrees",
+ "updated": 1798235146,
+ "lead": "Christmas truce between Russia and Ukraine ends with no reports of major strikes.",
+ "weather": "Clear and 32 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798235146,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798234734,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Never Gonna Give You Up, by Rick Astley; Wonderwall, by Oasis; and Swingtown, by Steve Miller Band. And Der Kommissar (Re-Recorded / Remastered), by After the Fire, and Here Is Gone, by The Goo Goo Dolls. And over on Q92.9, you just heard Ordinary, by Alex Warren; High Hopes, by Panic! At the Disco; and Sure Thing, by Miguel. And A Thousand Miles, by Vanessa Carlton, and Calm Down, by Rema and Selena Gomez. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798234706,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tonight's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798234669,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This afternoon at four fourteen — Christmas truce between Russia and Ukraine ends with no reports of major strikes. The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas. This afternoon at four fifteen — US storms leave thousands without power and travel disrupted on Christmas Day. The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far. This morning at nine oh-one — China warns of global economic chaos over US chip law. Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\". This morning at eleven oh-nine — Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing. The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless. This morning at five fifty-six — Trump says he will sign a bill curbing China's access to advanced U.S. computing chips. President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. This morning at five o'clock — How 'love thy neighbor' became a political rallying cry. The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well. This afternoon at one fifty — Storms continue to disrupt travel as the holidays provide no break from winter's grasp. Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend. This afternoon at twelve thirty-three — Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult. New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. Here at home. This morning at ten fifty-eight — 4-vehicle crash on Route 380 in Murrysville. A four-vehicle crash in Murrysville at 10 a.m Friday has partially closed Route 380 (Fairview Drive) near Saltsburg Road. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798234502,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball beat South Carolina State, eighty-nine to sixty-four, WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798234425,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around eighteen miles an hour. Today's high reaches thirty-three; tonight's low, twenty-nine. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798233379,
@@ -1627,41 +1657,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798149825,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Partly Cloudy over Pittsburgh, with winds around twelve miles an hour. Today's high reaches fifty-six; tonight's low, twenty-five. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798148743,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798148307,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Never, by Heart; Come and Get Your Love, by Redbone; and Hurts So Good, by John Mellencamp. And Complicated, by Avril Lavigne, and Alive and Kicking, by Simple Minds. And over on Q92.9, you just heard Dance The Night, by Dua Lipa; Housewife, by Tate McRae; and Someone You Loved, by Lewis Capaldi. And Earrings, by Malcolm Todd, and Bleeding Love, by Leona Lewis. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798148283,
-   "text": "One that could touch your week. As Super Lyte exploded in popularity, Pa. Liquor Control Board maneuvered to cash in. The Pennsylvania Liquor Control Board had been struggling with three years of decreased sales and increased costs when a Philadelphia distiller last spring debuted Super Lyte, one of the fastest-selling alcoholic drinks in the country."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798148266,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798148230,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at six twenty-nine — Australian mainland set for first white Christmas in 20 years. Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas. This morning at nine twenty-five — US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. This afternoon at twelve thirty-three — 'Absolutely dumping': Australians revel in rare Christmas snowfall. Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts. This afternoon at twelve fourteen — Zelensky and Putin say truce largely holding as Ukraine and allies call for extension. The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\". This morning at five o'clock — Listen to NPR's favorite student podcasts from fourth graders. For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions. This morning at four forty-eight — Morning news brief. Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia. This afternoon at two thirty-nine — Small fixes helping cities like New York recover faster from heavy rains and floods. Expanding sewer capacity is costly and time consuming. This morning at nine forty — Russia and Ukraine accuse each other of violating Christmas ceasefire. Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. Here at home. This morning at eleven forty — Seven Springs, Hidden Valley to open slopes. Seven Springs and Hidden Valley resorts will open their slopes for the season on Saturday, owner Vail Resorts announced Thursday. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798148088,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798148025,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Partly Cloudy over Pittsburgh, with winds around thirteen miles an hour. Today's high reaches fifty-six; tonight's low, twenty-five. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
