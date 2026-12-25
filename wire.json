@@ -1,8 +1,43 @@
 {
- "updated": 1798161299,
- "lead": "Belgium's king uses Christmas message to call for end to political crisis.",
+ "updated": 1798163117,
+ "lead": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins.",
  "weather": "Cloudy and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798163117,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798162722,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Stay With Me, by Faces; Losing My Religion, by r.e.m.; and Walking On Sunshine, by Katrina and the Waves. And Ain't No Stoppin' Us Now, by McFadden and Whitehead, and The Kid Is Hot Tonite, by Loverboy. And over on Q92.9, you just heard Havana (feat. Young Thug), by Camila Cabello; Flowers, by Miley Cyrus; and Make Me Love You, by Nickelback. And Hey Ya!, by Outkast, and A Bar Song (Tipsy), by Shaboozey. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798162695,
+   "text": "One that could touch your week. Christmas Eve rush comes in different forms. Whether shopping or running, Christmas Eve always brings a rush as people prepare for holiday dinners."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798162685,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798162648,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This afternoon at three fifty-six — 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins. Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack. This afternoon at three fifty-four — Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station. Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump. This afternoon at twelve fourteen — Zelensky and Putin say truce largely holding as Ukraine and allies call for extension. The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\". This evening at eight twenty-one — Christmas Eve storm bring flight chaos and flood warnings to US. Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut. This afternoon at four twenty-seven — Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel. In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\" This afternoon at two thirty-nine — Small fixes helping cities like New York recover faster from heavy rains and floods. Expanding sewer capacity is costly and time consuming. This morning at nine forty — Russia and Ukraine accuse each other of violating Christmas ceasefire. Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. Here at home. This afternoon at one thirty-seven — Monessen man indicted in federal child sexual exploitation case. A Monessen man is charged with child rape and producing child sexual abuse material in separate state and federal cases. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798162498,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798162428,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Tonight's low, twenty-five; tomorrow's high reaches thirty-two. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798161299,
@@ -1622,46 +1657,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798077826,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around fifteen miles an hour. Tonight's low, fifty-five; tomorrow's high reaches fifty-seven. There's a sixty-two percent chance of rain today. Currently in downtown Pittsburgh, it's sixty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798076675,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798076284,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Inside Out, by Eve 6; One of These Nights, by Eagles; and Money For Nothing [2022 Remaster], by Dire Straits. And Opalite, by Taylor Swift, and All Day and All of the Night (2014 Remaster), by The Kinks. And over on Q92.9, you just heard Midnight Sun, by Zara Larsson; Girls Like You, by Maroon 5; and EMERALD EYES, by Alex Warren. And Fast Car, by Luke Combs, and Since U Been Gone, by Kelly Clarkson. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798076258,
-   "text": "Something for the community calendar. Shoppers flock to Strip District ahead of Christmas celebrations. Colleen DeFilippo and her friend, Mary Turak, weren’t about to let a long line outside Wholey’s deter them Wednesday morning."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798076247,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Friday night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for tonight's drawing is an estimated eighty-nine million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798076211,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This evening at seven thirty-nine — US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. This morning at nine oh-eight — Deadly strike on Kyiv damages homes and school ahead of ceasefire. The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten. This evening at six o'clock — Why Sheikh Hasina's vow to return is dividing Bangladesh. What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence. This evening at five fifty-four — The doctor taking on India's healthcare giants to save children. An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies. This afternoon at twelve nineteen — Snow and heavy rains are making a mess of Christmas holiday travel. More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season. This morning at ten fifteen — Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II. Julie K. This morning at ten oh-six — Novelist William Kennedy, who made Albany his muse, dies at 98. In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. Here at home. This afternoon at three fifty-two — Gateway senior Abigail Whisner turns artistic talent into a business. Abigail Whisner has quickly turned a talent and hobby into a money-making endeavor. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798076092,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798076026,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around fifteen miles an hour. Tonight's low, fifty-five; tomorrow's high reaches fifty-seven. There's a sixty-two percent chance of rain today. Currently in downtown Pittsburgh, it's sixty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798074911,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
