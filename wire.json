@@ -1,8 +1,43 @@
 {
- "updated": 1798191848,
+ "updated": 1798193717,
  "lead": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds.",
- "weather": "Cloudy and 28 degrees",
+ "weather": "Chance Snow Showers and 26 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798193717,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798193304,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Fast Car, by Luke Combs; The Heart of Rock and Roll, by Huey Lewis and The News; and La Grange, by ZZ Top. And Policy of Truth, by Depeche Mode, and Our House, by Madness. And over on Q92.9, you just heard I Am Not Okay, by Jelly Roll; Roar, by Katy Perry; and Babydoll, by Dominic Fike. And Scars to Your Beautiful, by Alessia Cara, and drop dead, by Olivia Rodrigo. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798193279,
+   "text": "One that could touch your week. Neville Island residents petition to keep bridge lane open. Neville Island residents are pushing back against a plan to reduce outbound traffic to one lane on the Coraopolis Bridge, a major connection point for local residents."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798193266,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tonight's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798193228,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at four fifty-seven — Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds. The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding. Yesterday at eight twenty-one — Christmas Eve storms bring flight chaos and flood warnings to US. Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut. Yesterday at seven twenty-two — As Bangladesh's ousted leader says she'll return any minute, people fear violence. Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity. Yesterday at six forty-five — Australian mainland set for first white Christmas in 20 years. Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas. This morning at five o'clock — How 'love thy neighbor' became a political rallying cry. The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well. This morning at four forty-seven — Morning news brief. Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise. This morning at twelve oh-one — California encourages Colorado River states to follow its lead. California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Here at home. Yesterday at twelve twenty — Murrysville nursery gives away its extra Christmas trees. Families still in need of a Christmas tree this holiday season can pick one up for free at PlumLine Nursery in Murrysville. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798193092,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798193027,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Chance Snow Showers over Pittsburgh, with winds around fourteen miles an hour. Tonight's low, twenty-five; tomorrow's high reaches thirty-two. There's a thirty-two percent chance of rain today. Currently in downtown Pittsburgh, it's twenty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798191848,
@@ -1647,41 +1682,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798108426,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around twelve miles an hour. Tonight's low, fifty-four; tomorrow's high reaches fifty-five. There's a forty-two percent chance of rain today. Currently in downtown Pittsburgh, it's sixty-three degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798107309,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798106907,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Our Lips Are Sealed, by The Go-Go's; What It Takes (CHR Single Edit), by Aerosmith; and Band On The Run, by Paul McCartney and Wings. And We Belong, by Pat Benatar, and The Hustle, by Van McCoy. And over on Q92.9, you just heard DAISIES, by Justin Bieber; Enemy (From Arcane: League of Legends), by Imagine Dragons and JID; and Shivers, by Ed Sheeran. And Coming Up Roses, by Harry Styles, and Pon de Replay, by Rihanna. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798106880,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798106844,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. Yesterday at five fifty-four — The doctor taking on India's healthcare giants to save children. An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies. This morning at three forty-four — Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment. Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war. Yesterday at eleven fifty — US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. Yesterday at six fifty-four — Musk's SpaceX says it restricted Starlink in Ukraine over drone use. In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. This morning at five oh-one — The night sky will change dramatically if SpaceX launches 1 million AI data centers. With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse. This morning at five o'clock — Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons. Valli, who died Dec. This morning at five o'clock — AI threatens security online, but these secret Cold War broadcasts remain uncrackable. Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say. This morning at five o'clock — Listen to NPR's favorite student podcasts from fourth graders. For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here at home. Yesterday at four fifty-nine — Molly O’s Bar shut down for health, fire code violations. Molly O’s Bar and Grill has been shut down because of health and fire code violations. The bar has been operating without a valid health permit since 2012, according to the Allegheny County Health Department. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798106693,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798106626,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Chance Rain Showers over Pittsburgh, with winds around twelve miles an hour. Tonight's low, fifty-four; tomorrow's high reaches fifty-five. There's a forty-two percent chance of rain today. Currently in downtown Pittsburgh, it's sixty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798105463,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
