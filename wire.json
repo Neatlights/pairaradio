@@ -1,8 +1,43 @@
 {
- "updated": 1798184714,
- "lead": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds.",
- "weather": "Chance Snow Showers and 28 degrees",
+ "updated": 1798186499,
+ "lead": "As Bangladesh's ousted leader says she'll return any minute, people fear violence.",
+ "weather": "Chance Snow Showers and 29 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798186499,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798186091,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Pride (In the Name of Love), by U2; Brother Louie, by Stories; and Running Up That Hill (A Deal With God) [2018 Remaster], by Kate Bush. And I Just Might, by Bruno Mars, and Hot Legs, by Rod Stewart. And over on Q92.9, you just heard Golden, by Hunter X, Ejay, Audrey Nuna; Treat You Better, by Shawn Mendes; and Dancing With A Stranger, by Sam Smith and Normani. And Hide Away, by Daya, and I Just Might, by Bruno Mars. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798186062,
+   "text": "One that could touch your week. Avonworth educator named state’s Elementary Principal of the Year. Bill Battistone didn’t get into education for personal successes. The most rewarding part of being Avonworth Elementary School’s principal is seeing its students succeed, he says."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798186048,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tonight's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798186011,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at seven twenty-two — As Bangladesh's ousted leader says she'll return any minute, people fear violence. Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity. Yesterday at six forty-five — Australian mainland set for first white Christmas in 20 years. Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas. This morning at twelve fifty-six — Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds. The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding. Yesterday at three fifty-six — 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins. Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack. This morning at twelve oh-one — California encourages Colorado River states to follow its lead. California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream? Yesterday at four twenty-seven — Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel. In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. Here at home. Yesterday at one seventeen — 1 hospitalized after SUV crashes into Wilkins home on Greensburg Pike. One person was rushed to the hospital Thursday morning after a motorist crashed their SUV into a Wilkins Township home, authorities said. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798185889,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798185826,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Chance Snow Showers over Pittsburgh, with winds around thirteen miles an hour. Tonight's low, twenty-five; tomorrow's high reaches thirty-two. There's a thirty-one percent chance of rain today. Currently in downtown Pittsburgh, it's twenty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798184714,
@@ -1637,36 +1672,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798101225,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around twelve miles an hour. Tonight's low, fifty-four; tomorrow's high reaches fifty-five. Currently in downtown Pittsburgh, it's sixty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798100034,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. Closed due to road construction on Liberty Tunnels North between Route 51, Saw Mill Run Boulevard and PJ McArdle Roadway. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798099672,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard You Dropped A Bomb On Me, by The Gap Band; Don't Forget Me (When I'm Gone), by Glass Tiger; and You Make Loving Fun, by Fleetwood Mac. And Only the Young (Re-Recorded), by Journey, and I Know, by Dionne Farris. And over on Q92.9, you just heard Bad at Love, by Halsey; Earrings, by Malcolm Todd; and Just Dance (feat. Colby O'Donis), by Lady Gaga. And My Body Isn't Ready, by sombr, and The Game Of Love, by Michelle Branch and New Radicals. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798099645,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Monday night's Powerball drawing, the winning numbers were three, six, ten, twenty-eight, and fifty-two. The Powerball was eight. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798099609,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at six o'clock — Why Sheikh Hasina's vow to return is dividing Bangladesh. What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence. This morning at two forty-eight — Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment. Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war. Yesterday at eleven fifty — US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing. Yesterday at six fifty-four — Musk's SpaceX says it restricted Starlink in Ukraine over drone use. In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. This morning at one thirty-three — U.S. and China agree to extend their trade truce for 6 months until July. The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles. Here at home. Yesterday at seven twenty — PNC accuses Canadian company of trademark infringement stemming from its “Brilliantly Boring” campaign. PNC has for two years used its “Brilliantly Boring” advertising campaign to recruit and keep customers. But on Wednesday, the financial services group said in a federal lawsuit filed in Pittsburgh that a Canadian company has usurped its branding. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798099494,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers tied Baltimore, thirteen to thirteen, The Steelers host Carolina Sunday afternoon, at one. Cincinnati fell to Carolina, twenty to forty-five, Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland fell to the New York Giants, thirteen to twenty-one, Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798099426,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around twelve miles an hour. Tonight's low, fifty-four; tomorrow's high reaches fifty-five. Currently in downtown Pittsburgh, it's sixty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
