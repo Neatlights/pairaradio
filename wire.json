@@ -1,8 +1,43 @@
 {
- "updated": 1798303533,
- "lead": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return.",
+ "updated": 1798305366,
+ "lead": "Russia resumes strikes across Ukraine after ceasefire ends.",
  "weather": "Clear and 39 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798305366,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798304932,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard 18 And Life, by Skid Row; I've Been Thinking About You, by Londonbeat; and Around the Way Girl, by LL COOL J. And Love Shack, by The B-52's, and Jealous Again, by The Black Crowes. And over on Q92.9, you just heard Unwritten, by Natasha Bedingfield; I Just Might, by Bruno Mars; and Nice to Meet Ya, by Niall Horan. And vampire, by Olivia Rodrigo, and All About That Bass, by Meghan Trainor. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798304906,
+   "text": "One that could touch your week. National issues hit home in the A-K Valley during 2026. From data centers to the demise of shopping malls and even federal immigration enforcement, national issues made a home in the Alle-Kiski Valley this year, causing controversy and prompting demonstrations as residents protested for and against the issues affecting their lives."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798304889,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tonight's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798304848,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at eight oh-five — Russia resumes strikes across Ukraine after ceasefire ends. One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. This morning at eleven forty-eight — Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched. This morning at ten nineteen — Boko Haram kills 56 Chad soldiers near Niger border, army says. The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. This morning at eleven fourteen — Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return. Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return. This morning at ten ten — The stirring stories behind 12 of our favorite Global South photos from 2026. In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team. This morning at eight o'clock — Perspective: Another year, another chat with the man in the big red suit. Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. This morning at six thirty-two — Boko Haram attack kills dozens of Chadian soldiers. Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks. This morning at five o'clock — How one family went from auto shop owners to environmental campaigners. Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law. Here at home. This morning at four oh-one — A look back at the top Westmoreland County news stories of 2026. From landmark healthcare mergers and major commercial development to long-awaited courtroom justice and the loss — and return — of commercial air service, 2026 was a year of significant transition across Westmoreland County. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798304689,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Cowher was born in Crafton and coached the Steelers to a Super Bowl championship. The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis today, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina tonight, at seven. New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo tonight, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston tonight, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus tonight, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison today, at two. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798304627,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around thirteen miles an hour. Today's high reaches forty-six; tonight's low, thirty. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798303533,
@@ -1561,41 +1596,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798218972,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798218520,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Nothin' At All, by Heart; Tin Man, by America; and All Right (2019 Remaster), by Christopher Cross. And Til I Hear It From You, by Gin Blossoms, and This Is It, by Kenny Loggins. And over on Q92.9, you just heard My Body Isn't Ready, by sombr; 24K Magic, by Bruno Mars; and Style, by Taylor Swift. And Midnight Sun, by Zara Larsson, and Stressed Out, by twenty one pilots. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798218494,
-   "text": "One that could touch your week. No property tax increase for Arnold next year. Arnold Council passed its 2027 budget with no tax increase."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798218485,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tonight's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798218448,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This afternoon at twelve o'clock — South African influencer Sbahle Mpisane, 33, found dead in Johannesburg. Police say Mpisane, a fitness influencer and reality TV star, had been stabbed. This morning at eight oh-three — Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it. Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires. This morning at nine oh-one — China warns of global economic chaos over US chip law. Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\". This morning at eleven nineteen — US storms leave over 200,000 without power and travel disrupted on Christmas Day. The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far. This morning at four forty-six — Woman recalls how she became an organ donor for a child. This Christmas morning, a story about one woman who gave a stranger an extraordinary gift. This morning at seven twenty-one — Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message. Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan. This morning at seven o'clock — How AI companies can avoid paying their fair share. The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. This morning at five fifty-six — Trump says he will sign a bill curbing China's access to advanced U.S. computing chips. President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. Here at home. Yesterday at twelve thirty-five — Avonworth educator named state’s Elementary Principal of the Year. Bill Battistone didn’t get into education for personal successes. The most rewarding part of being Avonworth Elementary School’s principal is seeing its students succeed, he says. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798218289,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798218226,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy and Windy over Pittsburgh, with winds around twenty-two miles an hour. Today's high reaches thirty-two; tonight's low, twenty-nine. There's a thirty-two percent chance of rain today. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798217189,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
