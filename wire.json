@@ -1,8 +1,38 @@
 {
- "updated": 1798244188,
- "lead": "Russia launches missile attack on Kyiv after Christmas ceasefire expires.",
+ "updated": 1798245896,
+ "lead": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg.",
  "weather": "Clear and 30 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798245896,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798245522,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Hungry Heart, by Bruce Springsteen; Last Train to Clarksville, by The Monkees; and Big Yellow Taxi (feat. Vanessa Carlton), by Counting Crows. And Talk to Me, by Stevie Nicks, and C'est La Vie, by Robbie Nevil. And over on Q92.9, you just heard Good Luck, Babe!, by Chappell Roan; Toxic, by Britney Spears; and I Just Might, by Bruno Mars. And Dangerous Woman, by Ariana Grande, and Make Me Love You, by Nickelback. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798245494,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tonight's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred thirteen million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798245455,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at two twenty-six — South African influencer Sbahle Mpisane, 33, found dead in Johannesburg. Police say Mpisane, a fitness influencer and reality TV star, had been stabbed. This evening at six twenty-one — Russia launches missile attack on Kyiv after Christmas ceasefire expires. Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter. This morning at nine oh-one — China warns of global economic chaos over US chip law. Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\". This afternoon at four fifteen — US storms leave thousands without power and travel disrupted on Christmas Day. The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far. This evening at five twenty-three — Faith leaders warn AI personhood would harm society. Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter. This afternoon at one fifty — Storms continue to disrupt travel as the holidays provide no break from winter's grasp. Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend. This afternoon at twelve thirty-three — Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult. New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. Here at home. This morning at nine forty-eight — Morning Roundup: Animals assisted at Mt. Pleasant barn fire. Here are some of the latest news items from Friday, Dec. 25: That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798245300,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798245224,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around thirteen miles an hour. Tonight's low, twenty-nine; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798244188,
@@ -1612,36 +1642,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798159505,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798159110,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Shout It Out Loud, by Kiss; Something to Talk About, by Bonnie Raitt; and West End Girls (Shep Pettibone Mastermix), by Pet Shop Boys. And Doo Wop (That Thing), by Lauryn Hill, and Don't Do Me Like That, by Tom Petty and The Heartbreakers. And over on Q92.9, you just heard Circles, by Post Malone; The Game Of Love, by Michelle Branch and New Radicals; and Golden, by Hunter X, Ejay, Audrey Nuna. And Stay With Me, by Sam Smith, and Midnight Sun, by Zara Larsson. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798159083,
-   "text": "One that could touch your week. Murrysville nursery gives away its extra Christmas trees. Families still in need of a Christmas tree this holiday season can pick one up for free at PlumLine Nursery in Murrysville."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798159072,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for tomorrow night's drawing is an estimated ninety million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for Saturday night's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798159035,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at nine twenty-two — Nasa shares image of 'Christmas Tree' star cluster on holiday eve. The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory. This morning at eight oh-seven — Peru landslide death toll jumps as rescue efforts continue. Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock. This afternoon at two fifty-three — 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians. A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy. This afternoon at twelve fourteen — Zelensky and Putin say truce largely holding as Ukraine and allies call for extension. The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\". This afternoon at four twenty-seven — Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel. In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\" This afternoon at two thirty-nine — Small fixes helping cities like New York recover faster from heavy rains and floods. Expanding sewer capacity is costly and time consuming. This morning at nine forty — Russia and Ukraine accuse each other of violating Christmas ceasefire. Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. Here at home. This afternoon at twelve thirty-five — Avonworth educator named state’s Elementary Principal of the Year. Bill Battistone didn’t get into education for personal successes. The most rewarding part of being Avonworth Elementary School’s principal is seeing its students succeed, he says. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798158896,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. Carolina fell to Vegas, one to four, New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Toronto, three to zero, Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia fell to Columbus, three to four, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball beat Cleveland State, ninety-two to forty-nine, WVU basketball beat South Carolina State, eighty-nine to sixty-four. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798158828,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Tonight's low, twenty-five; tomorrow's high reaches thirty-two. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
