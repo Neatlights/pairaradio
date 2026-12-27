@@ -1,8 +1,38 @@
 {
- "updated": 1798402608,
+ "updated": 1798404259,
  "lead": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say.",
- "weather": "Cloudy and 46 degrees",
+ "weather": "Mostly Cloudy and 46 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798404259,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on I-279 North between Hazlett Street, Exit 9 and Venture Street, Exit 10. Right lane blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798403776,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard You Spin Me Round (Like a Record), by Dead or Alive; Barracuda, by Heart; and Say You'll Be Mine (2019 Remaster), by Christopher Cross. And Closing Time, by Semisonic, and Dance With Me, by Orleans. And over on Q92.9, you just heard Too Sweet, by Hozier; Dangerous Woman, by Ariana Grande; and Dark Horse (feat. Juicy J), by Katy Perry. And I Just Might, by Bruno Mars, and I Like Me Better, by LAUV. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798403749,
+   "text": "One that could touch your week. Pittsburgh Media Partnership series: The Conversation. Editor’s note: TribLive profiles members of the Pittsburgh Media Partnership in this weekly series to spotlight the robust media landscape in Western Pennsylvania."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798403736,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798403692,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Donora, Pennsylvania produced Stan Musial and Ken Griffey Junior, two of the greatest hitters who ever lived. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798403625,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-eight; tonight's low, thirty-four. Currently in downtown Pittsburgh, it's forty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798402608,
@@ -1547,36 +1577,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798317982,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798317535,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Wild Wild Life, by Talking Heads; Crazy Love, by Poco; and The One Thing, by INXS. And 3 am, by Matchbox Twenty, and Bad to the Bone, by George Thorogood and The Destroyers. And over on Q92.9, you just heard Ordinary, by Alex Warren; Love on the Brain, by Rihanna; and Kings & Queens, by Ava Max. And Somebody That I Used to Know (feat. Kimbra), by Gotye, and I Just Might, by Bruno Mars. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798317505,
-   "text": "One that could touch your week. Pittsburgh wine experts offer tips on Champagne and sparkling wine for New Year’s Eve. For many adults, raising a glass of bubbly at midnight is a New Year’s tradition. But choosing the right bottle of sparkling wine — and knowing how to store, open and serve it — can be intimidating."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798317488,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tonight's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798317442,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at ten twelve — US storm continues to disrupt holiday travel. The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning. This morning at eight oh-five — Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire. His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. This morning at eleven forty-eight — Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched. This afternoon at two oh-three — Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC. The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. This morning at four oh-nine — Russia hits Kyiv with missiles after Christmas truce ends. Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city. This afternoon at twelve thirteen — Israeli fire kills at least 4 people in Gaza, and other Mideast news. Health officials say Israeli fire has killed at least four people in Gaza. This morning at ten ten — From flying docs to studious shepherds: 12 of our favorite Global South photos. In this age of video, the still photograph still exerts tremendous power. This morning at eight o'clock — Perspective: Another year, another chat with the man in the big red suit. Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. Here at home. This morning at nine forty-eight — Morning Roundup: Fire in East Liberty, rollover crash in North Fayette. Here are some of the latest news items from Saturday, Dec. 26: That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798317285,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. The Pittsburgh Pirates of hockey joined the NHL in nineteen twenty-five, decades before the Penguins. The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis today, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina tonight, at seven. New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo tonight, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston tonight, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus tonight, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798317224,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Clear over Pittsburgh, with winds around ten miles an hour. Today's high reaches forty-five; tonight's low, thirty. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
