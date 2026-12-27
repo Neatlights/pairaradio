@@ -1,8 +1,43 @@
 {
- "updated": 1798407415,
- "lead": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say.",
- "weather": "Mostly Cloudy and 45 degrees",
+ "updated": 1798409442,
+ "lead": "More than 20 killed in crush at Cameroon stadium before Tiakola concert.",
+ "weather": "Cloudy and 45 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798409442,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on I-79 South at Route 910, Exit 73. Left lane blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798409412,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard You Didn't Have to Be So Nice, by The Lovin' Spoonful; Hanging By a Moment, by Lifehouse; and Time After Time, by Cyndi Lauper. And You're a God (Pop Mix), by Vertical Horizon, and Love Is the Answer, by England Dan and John Ford Coley and John Ford Coley. And over on Q92.9, you just heard Bad at Love, by Halsey; A Bar Song (Tipsy), by Shaboozey; and Stereo Hearts (feat. Adam Levine), by Gym Class Heroes. And Dance With Me, by Bruno Mars, and Circles, by Post Malone. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798409380,
+   "text": "One that could touch your week. Pittsburgh Media Partnership series: The Conversation. Editor’s note: TribLive profiles members of the Pittsburgh Media Partnership in this weekly series to spotlight the robust media landscape in Western Pennsylvania."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798409366,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798409298,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at four fifty-five — More than 20 killed in crush at Cameroon stadium before Tiakola concert. People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say. This afternoon at two oh-seven — Astronauts complete six-hour spacewalk to fix faulty pump on ISS. Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station. This morning at eleven forty — 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession. The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut. This afternoon at twelve fifty-one — Funeral held for Hezbollah commander killed in Israeli strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This afternoon at four twelve — Lawmakers warn Trump not to attack Cuba as US flexes its muscle. The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports. This afternoon at two oh-seven — The number of confirmed Ebola cases in Congo tops 14,000, government says. On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. This morning at nine fifty-six — Israel kills Hezbollah military chief in major attack in Lebanon. The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. This morning at seven o'clock — Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared. Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Here at home. This morning at ten fifty-five — Morning Roundup: Man charged with handgun at Pittsburgh International, Police seek man missing from Upper Hill. Here are some of the latest news items from Sunday, Dec. 27: That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798409096,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Mazeroski's home run won the nineteen sixty World Series for Pittsburgh, still the only walk-off homer in a Game Seven. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798409025,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-eight; tonight's low, thirty-four. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798407415,
@@ -1542,56 +1577,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798323377,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798322922,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Broken Wings, by Mr. Mister; Can't Fight the Moonlight, by LeAnn Rimes; and Rio, by Duran Duran. And Cruel to Be Kind, by Nick Lowe, and Plush, by Stone Temple Pilots. And over on Q92.9, you just heard Fast Car, by Luke Combs; My Ex's Best Friend, by Machine Gun Kelly F/blackbear; and Babydoll, by Dominic Fike. And Pink Pony Club, by Chappell Roan, and Hanging By a Moment, by Lifehouse. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798322895,
-   "text": "One that could touch your week. Pittsburgh wine experts offer tips on Champagne and sparkling wine for New Year’s Eve. For many adults, raising a glass of bubbly at midnight is a New Year’s tradition. But choosing the right bottle of sparkling wine — and knowing how to store, open and serve it — can be intimidating."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798322880,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tonight's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798322838,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at four thirty-eight — Hezbollah's top military commander targeted in air strike, Israel says. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This morning at eleven fourteen — Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return. Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return. This morning at ten nineteen — Boko Haram kills 56 Chad soldiers near Niger border, army says. The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. This morning at eight oh-five — Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire. His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. This afternoon at twelve thirteen — Israeli fire kills at least 4 people in Gaza, and other Mideast news. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. This morning at ten ten — From flying docs to studious shepherds: 12 of our favorite Global South photos. In this age of video, the still photograph still exerts tremendous power. This morning at eight o'clock — Perspective: Another year, another chat with the man in the big red suit. Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. This morning at six thirty-two — Boko Haram attack kills dozens of Chadian soldiers. Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks. Here at home. This morning at nine forty-eight — Morning Roundup: Fire in East Liberty, rollover crash in North Fayette. Here are some of the latest news items from Saturday, Dec. 26: That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798322687,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Duquesne basketball won the nineteen fifty-five NIT championship, back when the NIT crowned a true national power. The Steelers host Carolina Sunday afternoon, at one. Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina tonight, at seven. New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo tonight, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston tonight, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus tonight, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798322625,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Clear over Pittsburgh, with winds around eight miles an hour. Today's high reaches forty-five; tonight's low, thirty. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798321536,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798321108,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard The Way You Make Me Feel, by Michael Jackson; Can't Get Enough, by Bad Company; and Don't Come Around Here No More, by Tom Petty and The Heartbreakers. And Stay (I Missed You), by Lisa Loeb and Nine Stories, and Woodstock, by Crosby, Stills, Nash and Young. And over on Q92.9, you just heard Blinding Lights, by The Weeknd; Rude, by MAGIC!; and Dracula, by Tame Impala. And Memories, by Maroon 5, and I Had Some Help (feat. Morgan Wallen), by Post Malone. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798321080,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tonight's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798321037,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of late this afternoon. This morning at seven ten — At least 14 elderly people killed in retirement home fire in Brazil. A number of others were rescued from the facility in the southern Santa Catarina state, officials say. This morning at eight oh-five — Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire. His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. This morning at eleven forty-eight — Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched. This afternoon at two oh-three — Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC. The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. This afternoon at twelve thirteen — Israeli fire kills at least 4 people in Gaza, and other Mideast news. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. This morning at ten ten — From flying docs to studious shepherds: 12 of our favorite Global South photos. In this age of video, the still photograph still exerts tremendous power. This morning at eight o'clock — Perspective: Another year, another chat with the man in the big red suit. Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. This morning at six thirty-two — Boko Haram attack kills dozens of Chadian soldiers. Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks. Here at home. This morning at eight o'clock — Year end A look back at the top Westmoreland County news stories of 2026. That's the latest."
   }
  ]
 }
