@@ -1,8 +1,43 @@
 {
- "updated": 1798348540,
- "lead": "Hezbollah's top military commander targeted in air strike, Israel says.",
- "weather": "Clear and 37 degrees",
+ "updated": 1798350316,
+ "lead": "Hezbollah's top military commander killed in Israeli air strike.",
+ "weather": "Clear and 36 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798350316,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798349902,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Make a Little Magic, by Nitty Gritty Dirt Band; I Could Never Take The Place Of Your Man (2020 Remaster), by Prince; and Biggest Part of Me, by Ambrosia. And Goodbye to You, by Scandal, and I Just Might, by Bruno Mars. And over on Q92.9, you just heard A Thousand Miles, by Vanessa Carlton; So Easy (To Fall In Love), by Olivia Dean; and Ocean, by The Goo Goo Dolls. And Heat Waves, by Glass Animals, and I Knew You Were Trouble, by Taylor Swift. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798349873,
+   "text": "One that could touch your week. Family displaced after fire damages home in Arnold. An adult and several children got out of a house in Arnold safely on Saturday after fire broke out."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798349863,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798349819,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. This morning at twelve seventeen — Hezbollah's top military commander killed in Israeli air strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. Yesterday at three forty-five — Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria. The incident comes a day after at least 19 people died in similar incidents in southern Nigeria. Yesterday at seven forty — Scores injured as Pro-Netanyahu protesters clash with Israeli police. Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway. Yesterday at two oh-three — Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC. The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. Yesterday at eleven twenty-five — Israeli protest against new government turns violent as Eisenkot warns against incitement. The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat Yesterday at six thirty — Nor'easter could disrupt travel as millions head home after Christmas. The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country. Here at home. Yesterday at eight o'clock — Year end A look back at the top Westmoreland County news stories of 2026. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798349698,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. The Pittsburgh Pirates of hockey joined the NHL in nineteen twenty-five, decades before the Penguins. The Steelers host Carolina today, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland is on the road against Baltimore today, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Chicago today, at three. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798349633,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around one mile an hour. Tonight's low, thirty; tomorrow's high reaches forty-seven. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798348540,
@@ -1552,36 +1587,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798263919,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798263514,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Everlong, by Foo Fighters; Dance Hall Days, by Wang Chung; and We Don't Have to Take Our Clothes Off, by Jermaine Stewart. And Spirit In the Sky, by Norman Greenbaum, and Ah! Leah!, by Donnie Iris. And over on Q92.9, you just heard Counting Stars, by OneRepublic; Midnight Sun, by Zara Larsson; and Coming Up Roses, by Harry Styles. And Whatever It Takes, by Imagine Dragons, and Cruel Summer, by Taylor Swift. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798263488,
-   "text": "One that could touch your week. Volunteers share warmth, holiday meals at Christmas Day at Pitt. For Merecedes Howze, volunteering on Christmas Day was about more than winter coats."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798263477,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were thirteen, seventeen, twenty, thirty-two, and fifty. The Mega Ball was twenty. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tonight's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798263417,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at nine forty-six — Cockroaches, memes and cricket: What got India talking in 2026. Here are some of the memes, personalities and moments that defined the Indian internet this year. Yesterday at eleven fifty-nine — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor. At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital. Yesterday at four fifteen — US storms leave thousands without power and travel disrupted on Christmas Day. The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far. Yesterday at two twenty-six — South African influencer Sbahle Mpisane, 33, found dead in Johannesburg. Police say Mpisane, a fitness influencer and reality TV star, had been stabbed. Yesterday at five twenty-three — Faith leaders warn AI personhood would harm society. Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter. Yesterday at one fifty — Storms continue to disrupt travel as the holidays provide no break from winter's grasp. Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend. Here at home. This morning at twelve oh-one — Trafford man sentenced for assault on sex worker. A Trafford man convicted of assaulting a sex worker in Penn Township was paroled after being sentenced Thursday to a short jail term. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798263290,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis today, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina tonight, at seven. New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo tonight, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston tonight, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus tonight, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison today, at two. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798263229,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Tonight's low, twenty-nine; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
