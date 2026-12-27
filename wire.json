@@ -1,8 +1,38 @@
 {
- "updated": 1798344899,
- "lead": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria.",
+ "updated": 1798346736,
+ "lead": "Beirut suspends all flights as protests block roads again after Christmas pause.",
  "weather": "Clear and 37 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798346736,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798346305,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Heart Hotels, by Dan Fogelberg; Cool, by Gwen Stefani; and Endless Nights, by Eddie Money. And Takin' Care of Business, by Bachman-Turner Overdrive, and Cradle of Love, by Billy Idol. And over on Q92.9, you just heard Give Your Heart a Break, by Demi Lovato; Dracula, by Tame Impala; and Make Me Love You, by Nickelback. And Memories, by Maroon 5, and Earrings, by Malcolm Todd. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798346279,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798346237,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This evening at six oh-three — Beirut suspends all flights as protests block roads again after Christmas pause. Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years. Tonight at eleven twelve — People killed in crush at Cameroon stadium before Tiakola concert. A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say. This evening at seven thirty-eight — Hezbollah's top military commander targeted in air strike, Israel says. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This evening at seven forty — Scores injured as Pro-Netanyahu protesters clash with Israeli police. Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway. Tonight at eleven twenty-five — Israeli protest against new government turns violent as Eisenkot warns against incitement. The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat This evening at six thirty — Nor'easter could disrupt travel as millions head home after Christmas. The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country. This afternoon at twelve thirteen — Israeli fire kills at least 4 people in Gaza, and other Mideast news. Health officials say Israeli fire has killed at least four people in Gaza. Here at home. This morning at eight oh-one — Pittsburgh wine experts offer tips on Champagne and sparkling wine for New Year’s Eve. For many adults, raising a glass of bubbly at midnight is a New Year’s tradition. But choosing the right bottle of sparkling wine — and knowing how to store, open and serve it — can be intimidating. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798346096,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Swin Cash of McKeesport won two Olympic gold medals, three WNBA championships, and a place in the Hall of Fame. The Steelers host Carolina Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston Sunday evening, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa Sunday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton Sunday evening, at six. Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798346025,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, thirty; tomorrow's high reaches forty-seven. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798344899,
@@ -1552,41 +1582,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798261424,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around ten miles an hour. Tonight's low, twenty-nine; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798260327,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798259913,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Tender Is the Night, by Jackson Browne; Jamie's Cryin', by Van Halen; and When Smokey Sings, by ABC. And Scar Tissue, by Red Hot Chili Peppers, and True Faith, by New Order. And over on Q92.9, you just heard A Bar Song (Tipsy), by Shaboozey; Say My Name, by Destiny's Child; and Ordinary, by Alex Warren. And Bad at Love, by Halsey, and Just A Kid, by Sara Bareilles. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798259888,
-   "text": "One that could touch your week. Dreaming of a white Christmas? Keep dreaming, Pittsburgh. Does the dusting of snow that greeted Pittsburghers Friday morning as they nursed their morning coffee mean southwestern Pennsylvania got a White Christmas?"
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798259876,
-   "text": "In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tomorrow night's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798259839,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. Tonight at eleven fourteen — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor. At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital. This afternoon at four fifteen — US storms leave thousands without power and travel disrupted on Christmas Day. The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far. This afternoon at two twenty-six — South African influencer Sbahle Mpisane, 33, found dead in Johannesburg. Police say Mpisane, a fitness influencer and reality TV star, had been stabbed. Tonight at ten fifty — Rescuers search for survivors after deadly Ecuador landslides. At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says. This evening at five twenty-three — Faith leaders warn AI personhood would harm society. Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter. This afternoon at one fifty — Storms continue to disrupt travel as the holidays provide no break from winter's grasp. Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend. This afternoon at twelve thirty-three — Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult. New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. Here at home. This afternoon at four oh-one — Greensburg church, volunteers serve more than 600 Christmas meals to community. Jan Cigich of Murrysville spent the early hours of Christmas morning volunteering to help pack and deliver meals to families across Westmoreland County. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798259692,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis Saturday afternoon, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina Saturday evening, at seven. New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo Saturday evening, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston Saturday evening, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus Saturday evening, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison Saturday afternoon, at two. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798259625,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around one mile an hour. Tonight's low, twenty-nine; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
