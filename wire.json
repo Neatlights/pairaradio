@@ -1,8 +1,43 @@
 {
- "updated": 1798391781,
- "lead": "More than 20 killed in crush at Cameroon stadium before Tiakola concert.",
+ "updated": 1798393611,
+ "lead": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say.",
  "weather": "Clear and 45 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798393611,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798393154,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Don't Mean Nothing, by Richard Marx; Rebel Rebel, by David Bowie; and Under the Bridge, by Red Hot Chili Peppers. And Running Up That Hill (A Deal With God) [2018 Remaster], by Kate Bush, and Celebration, by Kool and The Gang. And over on Q92.9, you just heard Unstoppable, by Sia; Ordinary, by Alex Warren; and Talk (feat. Disclosure), by Khalid. And Calm Down, by Rema and Selena Gomez, and Daylight, by Maroon 5. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798393123,
+   "text": "One that could touch your week. Pittsburgh Media Partnership series: The Conversation. Editor’s note: TribLive profiles members of the Pittsburgh Media Partnership in this weekly series to spotlight the robust media landscape in Western Pennsylvania."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798393108,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798393056,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at seven oh-one — Two women killed by intercepted Houthi missile debris in Riyadh, officials say. The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October. This morning at eleven twenty-eight — Funeral taking place for Hezbollah commander killed in Israeli strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This morning at three thirty-three — US ambassador says Cuba's regime is 'shaky' as military activity draws attention. UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour. This morning at eight thirty-four — El Niño-linked heatwave in Bolivia kills 13, president says. President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C. This morning at five o'clock — The president is now in charge of picking the head of the Copyright Office. Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI. This morning at nine fifty-six — Israel kills Hezbollah military chief in major attack in Lebanon. The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. This morning at seven o'clock — Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared. Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. This morning at five oh-one — Get stronger in 2027. Sign up for our 5-day Guide to Building Strength. Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Here at home. This morning at ten fifty-five — Morning Roundup: Man charged with handgun at Pittsburgh International, Police seek man missing from Upper Hill. Here are some of the latest news items from Sunday, Dec. 27: That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798392891,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Aliquippa High School produced three Pro Football Hall of Famers, Mike Ditka, Ty Law and Darrelle Revis, more than any other high school in America. The Steelers host Carolina today, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland is on the road against Baltimore today, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Chicago today, at three. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798392823,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh. Today's high reaches forty-seven; tonight's low, thirty-four. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798391781,
@@ -1521,41 +1556,6 @@
   {
    "voice": "PAIRA — Weather",
    "ts": 1798308225,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around twelve miles an hour. Today's high reaches forty-five; tonight's low, thirty. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798307189,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798306755,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard All I Want, by Toad the Wet Sprocket; Roll With the Changes, by REO Speedwagon; and One Night in Bangkok (Radio Edit / From “Chess” / Remastered 2016), by Murray Head. And Man I Need, by Olivia Dean, and The Flame, by Cheap Trick. And over on Q92.9, you just heard Use Somebody, by Kings of Leon; Opalite, by Taylor Swift; and Bad at Love, by Halsey. And Die For You, by The Weeknd, and Stay With Me, by Sam Smith. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798306727,
-   "text": "One that could touch your week. Raising minimum wage in Pa. could have wide-ranging impacts, both good and bad. Pennsylvania lawmakers appear poised to raise the state’s hourly minimum wage from $7.25 to up to $15 when they reconvene next year, as Democrats control the governor’s mansion and both legislative chambers for the first time in decades."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798306709,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Wednesday night's Powerball drawing, the winning numbers were thirty-one, forty-one, forty-six, fifty-five, and sixty-four. The Powerball was nineteen. The jackpot for tonight's drawing is an estimated one hundred thirteen million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798306668,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at eight oh-five — Russia resumes strikes across Ukraine after ceasefire ends. One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. This morning at eleven forty-eight — Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched. This morning at ten nineteen — Boko Haram kills 56 Chad soldiers near Niger border, army says. The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. This morning at eleven fourteen — Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return. Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return. This afternoon at twelve thirteen — Israeli fire kills at least 4 people in Gaza, and other Mideast news. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. This morning at ten ten — From flying docs to studious shepherds: 12 of our favorite Global South photos. In this age of video, the still photograph still exerts tremendous power. This morning at eight o'clock — Perspective: Another year, another chat with the man in the big red suit. Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. This morning at six thirty-two — Boko Haram attack kills dozens of Chadian soldiers. Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks. Here at home. This morning at nine forty-eight — Morning Roundup: Fire in East Liberty, rollover crash in North Fayette. Here are some of the latest news items from Saturday, Dec. 26: That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798306500,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Donora, Pennsylvania produced Stan Musial and Ken Griffey Junior, two of the greatest hitters who ever lived. The Steelers host Carolina Sunday afternoon, at one. Cincinnati is on the road against Indianapolis today, at four thirty. Cleveland is on the road against Baltimore Sunday afternoon, at one. In the AFC North: Cincinnati nine and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Buffalo, three to four, The Penguins are on the road against Carolina tonight, at seven. New Jersey fell to the New York Rangers, two to three, New Jersey is on the road against Buffalo tonight, at seven. The New York Islanders beat Boston, five to two, The New York Islanders are on the road against Boston tonight, at seven. The New York Rangers are on the road against St. Louis Sunday evening, at five. Washington hosts Columbus tonight, at eight. Columbus beat Montreal, four to three, Philadelphia is on the road against Chicago Sunday afternoon, at three. In the Metropolitan Division: Carolina fifty-seven points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington thirty-eight, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football hosts James Madison today, at two. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798306424,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around twelve miles an hour. Today's high reaches forty-five; tonight's low, thirty. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
