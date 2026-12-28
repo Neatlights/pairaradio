@@ -1,8 +1,43 @@
 {
- "updated": 1798479980,
- "lead": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh.",
+ "updated": 1798481828,
+ "lead": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'.",
  "weather": "Cloudy and 39 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798481828,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798481338,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Crazy On You, by Heart; Never Surrender, by Corey Hart; and These Are Days, by 10,000 Maniacs. And Pour Some Sugar On Me, by Def Leppard, and The Bitch Is Back, by Elton John. And over on Q92.9, you just heard Last Night, by Morgan Wallen; Dance, Dance, by Fall Out Boy; and Espresso, by Sabrina Carpenter. And Don't Let Me Down (feat. Daya), by The Chainsmokers, and Rude, by MAGIC!. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798481312,
+   "text": "One that could touch your week. Salt and Steel restaurant eyeing February opening in Harrison. The long-awaited opening of Harrison’s newest restaurant finally has a projected date."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798481301,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798481276,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at four thirty-five — Frank Gardner: Cuba strike 'hasn't come out of nowhere'. In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat. This morning at five fifty-eight — Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh. Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile. This morning at three twenty-nine — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. This morning at two fifteen — Japan executes man who stabbed 19 people in a care home. Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings. This morning at five o'clock — Crime keeps falling. Researchers are studying ways to keep it that way. It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This morning at ten o'clock — World leaders react to U.S. attack on Cuba, predominantly with condemnation. From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight. This morning at seven twenty-four — U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers. President Trump said the military strike against Cuba eliminated its drone and missile program. Here at home. This morning at ten thirty-five — Polar bear on loan at Heinz History Center. A polar bear that was on display for 40 years at the Carnegie Museum of Natural History is now on loan to the Heinz History Center, where visitors can see the iconic taxidermy specimen in the Planet Ice: Mysteries of the Ice Ages exhibition . That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798481107,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. George Blanda of Youngwood played twenty-six seasons in pro football, longer than anybody before him. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798481030,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around thirteen miles an hour. Today's high reaches forty-three; tonight's low, thirty-one. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798479980,
@@ -1451,41 +1486,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798395450,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798394939,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Say Say Say, by Paul McCartney and Michael Jackson; Double Vision, by Foreigner; and Five O'Clock World, by The Vogues. And You Might Think, by Cars, and Sentimental Street, by Night Ranger. And over on Q92.9, you just heard Anti-Hero, by Taylor Swift; 7 Years, by Lukas Graham; and DAISIES, by Justin Bieber. And Enemy (From Arcane: League of Legends), by Imagine Dragons and JID, and drop dead, by Olivia Rodrigo. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798394912,
-   "text": "One that could touch your week. Which wellness trends are worth trying in 2027? Pittsburgh experts weigh in. As the new year approaches, social media is awash in wellness advice promising everything from better brain health to improved sleep and weight loss."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798394898,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798394856,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This afternoon at twelve fifty-one — Funeral held for Hezbollah commander killed in Israeli strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This morning at eleven o'clock — Record Himalayan snow and rain raises threat of avalanches and landslides. At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation. This morning at four thirteen — Scores injured as pro-Netanyahu protesters clash with Israeli police. Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway. This morning at three thirty-three — US ambassador says Cuba's regime is 'shaky' as military activity draws attention. UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour. This morning at nine fifty-six — Israel kills Hezbollah military chief in major attack in Lebanon. The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. This morning at seven o'clock — Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared. Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. This morning at five oh-one — Get stronger in 2027. Sign up for our 5-day Guide to Building Strength. Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. This morning at five o'clock — Quiz: It's our good news in global health exam! Please, no peeking at your phone! It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. Here at home. This morning at five oh-one — Jeannette property owner vows to continue 3-year fight for water service. Jorge Martinez can’t understand why the home he bought three years ago in Jeannette is still without water service. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798394694,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. New Eagle, Pennsylvania is the hometown of Joe Montana, four-time Super Bowl champion. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Chicago today, at three. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798394625,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-eight; tonight's low, thirty-four. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798393611,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
