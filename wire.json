@@ -1,8 +1,38 @@
 {
- "updated": 1798494405,
+ "updated": 1798496137,
  "lead": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh.",
- "weather": "Cloudy and 41 degrees",
+ "weather": "Cloudy and 39 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798496137,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798495714,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard When I Come Around, by Green Day; Rock and Roll Never Forgets, by Bob Seger and The Silver Bullet Band; and A Bar Song (Tipsy), by Shaboozey. And Do You Love Me (Now That I Can Dance), by The Contours, and Love Song (Radio Edit), by Tesla. And over on Q92.9, you just heard Rehab, by Amy Winehouse; Unstoppable, by Sia; and Dance With Me, by Bruno Mars. And Never Be the Same, by Camila Cabello, and Fast Car, by Luke Combs. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798495686,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798495663,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at five fifty-eight — Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh. Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile. This morning at nine forty-seven — Cuban drone pictures shared by US 'underwhelming' - analyst. The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared. This morning at seven oh-seven — 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions. Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country. This morning at six forty-eight — Singapore charges Megaspeed for alleged transfers of Nvidia AI chips. Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal. This afternoon at two thirty-four — Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history. Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This morning at ten o'clock — World leaders react to U.S. attack on Cuba, predominantly with condemnation. From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight. Here at home. This afternoon at twelve sixteen — Building the Valley: Pgh Makers Consignment Shop grows into New Ken space, collecting more artists along the way. There are only two requirements for artists looking to sell their products at Pgh Makers Consignment Shop in New Kensington: make your art by hand and live in South Western Pennsylvania. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798495501,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. The Pittsburgh Pirates of hockey joined the NHL in nineteen twenty-five, decades before the Penguins. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798495426,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around fourteen miles an hour. Today's high reaches forty-three; tonight's low, thirty-one. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798494405,
@@ -1456,41 +1486,6 @@
   {
    "voice": "PAIRA — Weather",
    "ts": 1798410826,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-eight; tonight's low, thirty-four. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798409442,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on I-79 South at Route 910, Exit 73. Left lane blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798409412,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard You Didn't Have to Be So Nice, by The Lovin' Spoonful; Hanging By a Moment, by Lifehouse; and Time After Time, by Cyndi Lauper. And You're a God (Pop Mix), by Vertical Horizon, and Love Is the Answer, by England Dan and John Ford Coley and John Ford Coley. And over on Q92.9, you just heard Bad at Love, by Halsey; A Bar Song (Tipsy), by Shaboozey; and Stereo Hearts (feat. Adam Levine), by Gym Class Heroes. And Dance With Me, by Bruno Mars, and Circles, by Post Malone. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798409380,
-   "text": "One that could touch your week. Pittsburgh Media Partnership series: The Conversation. Editor’s note: TribLive profiles members of the Pittsburgh Media Partnership in this weekly series to spotlight the robust media landscape in Western Pennsylvania."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798409366,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798409298,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at four fifty-five — More than 20 killed in crush at Cameroon stadium before Tiakola concert. People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say. This afternoon at two oh-seven — Astronauts complete six-hour spacewalk to fix faulty pump on ISS. Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station. This morning at eleven forty — 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession. The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut. This afternoon at twelve fifty-one — Funeral held for Hezbollah commander killed in Israeli strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This afternoon at four twelve — Lawmakers warn Trump not to attack Cuba as US flexes its muscle. The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports. This afternoon at two oh-seven — The number of confirmed Ebola cases in Congo tops 14,000, government says. On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. This morning at nine fifty-six — Israel kills Hezbollah military chief in major attack in Lebanon. The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. This morning at seven o'clock — Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared. Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Here at home. This morning at ten fifty-five — Morning Roundup: Man charged with handgun at Pittsburgh International, Police seek man missing from Upper Hill. Here are some of the latest news items from Sunday, Dec. 27: That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798409096,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Mazeroski's home run won the nineteen sixty World Series for Pittsburgh, still the only walk-off homer in a Game Seven. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798409025,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-eight; tonight's low, thirty-four. Currently in downtown Pittsburgh, it's forty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
