@@ -1,8 +1,38 @@
 {
- "updated": 1798456581,
- "lead": "Trump says he will not sign bill that puts tight limits on AI chip exports.",
+ "updated": 1798458398,
+ "lead": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh.",
  "weather": "Fog/Mist and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798458398,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions are possible — use caution. Roads are wet, and with temperatures near freezing, watch for icy spots, especially on bridges. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on Parkway East westbound at Route 885, Exit 73A, Exit 73B, backed up to Greenfield Bridge Overpass. Two right lanes blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798457954,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Eyes Without a Face, by Billy Idol; Gimme Three Steps, by Lynyrd Skynyrd; and Take On Me, by a-ha. And Semi-Charmed Life, by Third Eye Blind, and Kiss Me Deadly, by Lita Ford. And over on Q92.9, you just heard DAISIES, by Justin Bieber; Sucker, by Jonas Brothers; and Bad Habits, by Ed Sheeran. And Give Me Everything (feat. Ne-Yo, Afrojack & Nayer), by Pitbull, and back to friends, by sombr. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798457926,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798457904,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at five fifty-eight — Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh. Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile. Yesterday at eight thirteen — Organisers detained after 21 die at Tiakola concert crush in Cameroon. Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says. This morning at three twenty-nine — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. Yesterday at ten thirty-seven — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang. This morning at six o'clock — Remembering the actors, writers and artists we lost in 2026. As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking. This morning at five o'clock — How botched executions and a firing squad defined the death penalty in 2026. Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows. This morning at five o'clock — Doctors describe their own distress trying to treat immigrant patients fearful of ICE. ICE raids on immigrant communities have disrupted healthcare. This morning at five o'clock — Crime keeps falling. Researchers are studying ways to keep it that way. It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Here at home. This morning at five oh-one — The 10 most-clicked stories on TribLive in 2026. There are 2026’s biggest news stories. And then there are the stories readers are most interested in. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798457723,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Pie Traynor hit over three twenty for his career and led the Pirates to the nineteen twenty-five World Series title. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798457627,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Fog/Mist over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-seven; tonight's low, thirty-two. There's a thirty-one percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798456581,
@@ -1517,36 +1547,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798372027,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798371567,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Jet Airliner, by Steve Miller Band; Tom Sawyer, by Rush; and Emotions, by Mariah Carey. And Daydream Believer, by The Monkees, and Magic, by Cars. And over on Q92.9, you just heard I Don't Care, by Ed Sheeran and Justin Bieber; Somebody Told Me, by The Killers; and Fast Car, by Luke Combs. And Believer, by Imagine Dragons, and Please Please Please, by Sabrina Carpenter and Dolly Parton. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798371541,
-   "text": "One that could touch your week. Family displaced after fire damages home in Arnold. An adult and several children got out of a house in Arnold safely on Saturday after fire broke out."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798371530,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798371489,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at two twenty-six — Nine people killed in crush at Cameroon stadium before Tiakola concert. People started pushing at the entrance of the venue, resulting in some falling and being trampled on. This morning at one forty-eight — Hezbollah's top military commander killed in Israeli air strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This morning at four thirteen — Scores injured as pro-Netanyahu protesters clash with Israeli police. Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway. This morning at three thirty-three — US ambassador says Cuba's regime is 'shaky' as military activity draws attention. UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour. This morning at five oh-one — Get stronger in 2027. Sign up for our 5-day Guide to Building Strength. Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here. This morning at five o'clock — Quiz: It's our good news in global health exam! Please, no peeking at your phone! It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. This morning at five o'clock — The president is now in charge of picking the head of the Copyright Office. Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI. This morning at two thirty-one — Serbia votes in presidential election in the wake of deadly factory blasts. The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule. Here at home. This morning at six oh-one — Pittsburgh Media Partnership series: The Conversation. Editor’s note: TribLive profiles members of the Pittsburgh Media Partnership in this weekly series to spotlight the robust media landscape in Western Pennsylvania. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798371318,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Donora, Pennsylvania produced Stan Musial and Ken Griffey Junior, two of the greatest hitters who ever lived. The Steelers host Carolina today, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland is on the road against Baltimore today, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and five and one, Cleveland eight and six, Baltimore four and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey hosts Boston tonight, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Ottawa tonight, at seven. The New York Rangers are on the road against St. Louis tonight, at five. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus hosts Edmonton tonight, at six. Philadelphia is on the road against Chicago today, at three. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-three, New York Rangers forty-one, Washington forty, Columbus thirty-seven, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798371225,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Tonight's low, thirty; tomorrow's high reaches forty-eight. Currently in downtown Pittsburgh, it's thirty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
