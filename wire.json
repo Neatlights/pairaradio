@@ -1,8 +1,38 @@
 {
- "updated": 1798569981,
- "lead": "Ukrainian pilot among four killed in plane crash near Nigerian airport.",
- "weather": "Mostly Cloudy and 38 degrees",
+ "updated": 1798571727,
+ "lead": "Pope welcomes Chow Chow puppy Max to Vatican.",
+ "weather": "Cloudy and 39 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798571727,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798571294,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Give a Little Bit, by The Goo Goo Dolls; Everybody Have Fun Tonight, by Wang Chung; and Baby Hold On, by Eddie Money. And Shock the Monkey, by Peter Gabriel, and So Easy (To Fall In Love), by Olivia Dean. And over on Q92.9, you just heard Choosin' Texas, by Ella Langley; So Easy (To Fall In Love), by Olivia Dean; and High Hopes, by Panic! At the Disco. And Late Night Talking, by Harry Styles, and She Will Be Loved, by Maroon 5. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798571266,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798571247,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at six nineteen — Pope welcomes Chow Chow puppy Max to Vatican. The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift. This morning at ten oh-two — How the rivalry between the US and Cuba began. The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades. This morning at eight thirty-four — US strike on Havana in maps and images. Satellite images showed at least one building had been almost entirely destroyed. This morning at nine twenty-seven — One dead and five injured after California Sikh temple shooting. Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted. This morning at five o'clock — Red Cross deal renews scrutiny over Trump's presidential library foundation donations. This morning at five o'clock — Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading. New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says This afternoon at twelve thirty-six — Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism. The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other. This morning at ten fifty-two — 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race. Scholars and Mississippi natives Eddie Glaude Jr. Here at home. This morning at six forty-five — 1 dead in shooting on Pittsburgh’s North Side. A man is dead after a shooting inside a home Tuesday morning in Pittsburgh’s Marshall-Shadeland neighborhood, according to Pittsburgh Public Safety. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798571098,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Aliquippa High School produced three Pro Football Hall of Famers, Mike Ditka, Ty Law and Darrelle Revis, more than any other high school in America. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina tonight, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah tonight, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit tonight, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal tonight, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle tonight, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798571023,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh. Today's high reaches forty-one; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798569981,
@@ -1491,41 +1521,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798485389,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798484942,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Roni, by Bobby Brown; Lady, by Styx; and Let's Go, by Cars. And Tell It to My Heart, by Taylor Dayne, and Ordinary, by Alex Warren. And over on Q92.9, you just heard A Bar Song (Tipsy), by Shaboozey; Eastside, by Benny Blanco, Halsey, and Khalid; and Latch, by Disclosure and Sam Smith. And Midnight Sun, by Zara Larsson, and Beautiful Mistakes, by Maroon 5 and Megan Thee Stallion. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798484916,
-   "text": "A neighbor worth knowing. Where to recycle your live Christmas tree in Westmoreland County. If you’re ready to say goodbye to your live Christmas tree, Westmoreland Cleanways and Recycling wants it."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798484905,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798484883,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this afternoon. This morning at five fifty-eight — Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh. Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile. This morning at three twenty-nine — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. This morning at two fifteen — Japan executes man who stabbed 19 people in a care home. Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings. This morning at nine forty-seven — Cuban drone pictures shared by US 'underwhelming' - analyst. The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This morning at ten o'clock — World leaders react to U.S. attack on Cuba, predominantly with condemnation. From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight. This morning at seven twenty-four — U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers. President Trump said the military strike against Cuba eliminated its drone and missile program. This morning at six forty-eight — Singapore charges Megaspeed for alleged transfers of Nvidia AI chips. Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal. Here at home. This afternoon at twelve sixteen — Building the Valley: Pgh Makers Consignment Shop grows into New Ken space, collecting more artists along the way. There are only two requirements for artists looking to sell their products at Pgh Makers Consignment Shop in New Kensington: make your art by hand and live in South Western Pennsylvania. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798484711,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Donora, Pennsylvania produced Stan Musial and Ken Griffey Junior, two of the greatest hitters who ever lived. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798484637,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around fourteen miles an hour. Today's high reaches forty-three; tonight's low, thirty-one. Currently in downtown Pittsburgh, it's forty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798483594,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
