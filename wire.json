@@ -1,8 +1,38 @@
 {
- "updated": 1798514130,
+ "updated": 1798515922,
  "lead": "Hasina's foiled homecoming tests India's gamble on Bangladesh.",
- "weather": "Cloudy and 36 degrees",
+ "weather": "Cloudy and 35 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798515922,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798515508,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Heartbreaker, by Pat Benatar; Gettin' Jiggy Wit It, by Will Smith; and Back In Time, by Huey Lewis and The News. And Two Princes, by Spin Doctors, and This Is It, by Kenny Loggins. And over on Q92.9, you just heard Ordinary, by Alex Warren; Just A Kid, by Sara Bareilles; and Sorry Not Sorry, by Demi Lovato. And Golden, by Hunter X, Ejay, Audrey Nuna, and Hanging By a Moment, by Lifehouse. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798515481,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798515459,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This evening at seven oh-two — Hasina's foiled homecoming tests India's gamble on Bangladesh. Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka. This evening at seven oh-eight — How Canada is turning its cultural hits into a soft power play. From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This evening at six twelve — Cubans in Florida rejoice, see glimmer of hope in US strike. Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. This afternoon at four fifty-nine — Cuba vows defiance after U.S. military strikes. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. This afternoon at four fifty-six — Military analyst calls U.S. strikes on Cuba 'reckless'. NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow and director of military analysis at Defense Priorities, about the U.S. strikes on Cuba. Here at home. This afternoon at three twenty-five — 2 Ross volunteer firefighters with a combined 117 years of service honored as township’s citizens of the year. Since John Reubi’s father was one of the founders of the Keating Fire Company in Ross, it may have been only fitting that he and his seven siblings were all involved in the fire department in some way. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798515313,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Cowher was born in Crafton and coached the Steelers to a Super Bowl championship. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798515230,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around eight miles an hour. Tonight's low, thirty-one; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798514130,
@@ -1482,31 +1512,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798429555,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798429132,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Straight from the Heart, by Bryan Adams; Thank You for Being a Friend, by Andrew Gold; and Don't Go Away Mad (Just Go Away), by Mötley Crüe. And The Middle, by Jimmy Eat World, and Kids in America (feat. Charlotte Hatherley), by Kim Wilde. And over on Q92.9, you just heard Ordinary, by Alex Warren; Say So, by Doja Cat; and Kings & Queens, by Ava Max. And Loser, by Tame Impala, and Style, by Taylor Swift. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798429098,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798429048,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This afternoon at two oh-seven — Astronauts complete six-hour spacewalk to fix faulty pump on ISS. Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station. This evening at five fifty-seven — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature. Tonight at nine forty-seven — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang. This evening at six oh-five — Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles. Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year. This afternoon at four twelve — Lawmakers warn Trump not to attack Cuba as US flexes its muscle. The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports. This afternoon at two oh-seven — The number of confirmed Ebola cases in Congo tops 14,000, government says. On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Here at home. This morning at five oh-one — Duquesne Light, West Penn Power customers projected to pay $20 more per month following energy shortfall at PJM auction. Commonwealth Foundation, a think tank and advocacy nonprofit based in Harrisburg, said Duquesne Light and West Penn Power customers could be on the hook for an extra $23.40 and $20.19 per month, respectively, starting in June 2029. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798428897,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798428826,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around three miles an hour. Tonight's low, thirty-four; tomorrow's high reaches forty-eight. There's a thirty-six percent chance of rain today. Currently in downtown Pittsburgh, it's forty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
