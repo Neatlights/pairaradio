@@ -1,8 +1,38 @@
 {
- "updated": 1798521323,
- "lead": "Hasina's foiled homecoming tests India's gamble on Bangladesh.",
- "weather": "Cloudy and 36 degrees",
+ "updated": 1798523193,
+ "lead": "Democrats push war powers measure after Trump's strikes on Cuba.",
+ "weather": "Cloudy and 35 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798523193,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Stall. Two left lanes blocked. on Parkway East westbound at Beechwood Boulevard, Exit 74. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798522735,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Every Little Kiss, by Bruce Hornsby and The Range; You Oughta Know, by Alanis Morissette; and Tin Man, by America. And I Don't Want to Live Without You, by Foreigner, and Band Of Gold, by Freda Payne. And over on Q92.9, you just heard I Just Might, by Bruno Mars; Treat You Better, by Shawn Mendes; and Beautiful Things, by Benson Boone. And Ho Hey, by The Lumineers, and So Easy (To Fall In Love), by Olivia Dean. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798522705,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798522678,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at eight forty-one — Democrats push war powers measure after Trump's strikes on Cuba. Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding. Yesterday at three oh-three — Putin admits Russian cruise missile entered Finnish airspace. The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb. This morning at twelve eleven — UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict. UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border. Yesterday at two o'clock — How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly. David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner. Yesterday at six twelve — Cubans in Florida rejoice, see glimmer of hope in US strike. Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government. Yesterday at four fifty-nine — Cuba vows defiance after U.S. military strikes. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Yesterday at four fifty-six — Military analyst calls U.S. strikes on Cuba 'reckless'. NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow and director of military analysis at Defense Priorities, about the U.S. strikes on Cuba. Yesterday at two thirty-four — Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history. Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. Here at home. Yesterday at three nineteen — Fort Pitt Museum to temporarily close. The Fort Pitt Museum will close for a month beginning on Friday while staff conducts “routine exhibition and facility maintenance.” That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798522498,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Pie Traynor hit over three twenty for his career and led the Pirates to the nineteen twenty-five World Series title. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina tonight, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah tonight, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit tonight, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal tonight, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle tonight, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798522425,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around six miles an hour. Tonight's low, thirty-one; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798521323,
@@ -1476,41 +1506,6 @@
   {
    "voice": "PAIRA — Weather",
    "ts": 1798437826,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Rain over Pittsburgh, with winds around three miles an hour. Tonight's low, thirty-four; tomorrow's high reaches forty-eight. There's a forty-four percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798436749,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798436330,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard I Know What Boys Like, by The Waitresses; I Ain't Worried, by OneRepublic; and Bye Bye Love, by The Cars. And Wasted On the Way, by Crosby, Stills and Nash, and Silly Love Songs (Demo), by Paul McCartney and Wings. And over on Q92.9, you just heard Where Have You Been, by Rihanna; BIRDS OF A FEATHER, by Billie Eilish; and EMERALD EYES, by Alex Warren. And Intentions (feat. Quavo), by Justin Bieber, and I Am Not Okay, by Jelly Roll. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798436299,
-   "text": "A neighbor worth knowing. Longtime Sprankle’s butcher takes over Leechburg market. Gilpin resident Roger Fouse began wielding a butcher’s knife as a teen."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798436289,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798436265,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at eleven fifty-two — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. Yesterday at ten thirty-seven — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang. Yesterday at six oh-five — Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles. Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year. Yesterday at ten ten — Serbia's student-led movement declares victory in presidential election. Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA. Yesterday at four twelve — Lawmakers warn Trump not to attack Cuba as US flexes its muscle. The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports. Yesterday at two oh-seven — The number of confirmed Ebola cases in Congo tops 14,000, government says. On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Here at home. Yesterday at five twenty-eight — Plum Community Center celebrates ‘a remarkable year’. This year, the Plum Community Center measured its success in meals served and hearts warmed. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798436103,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Duquesne basketball won the nineteen fifty-five NIT championship, back when the NIT crowned a true national power. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798436026,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Rain over Pittsburgh, with winds around three miles an hour. Tonight's low, thirty-four; tomorrow's high reaches forty-eight. There's a forty-four percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
