@@ -1,8 +1,38 @@
 {
- "updated": 1798555558,
- "lead": "One dead and five injured after California Sikh temple shooting.",
+ "updated": 1798557384,
+ "lead": "Pope welcomes Chow Chow puppy Max to Vatican.",
  "weather": "Mostly Cloudy and 31 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798557384,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798556922,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Brandy (You're A Fine Girl), by Looking Glass; What About Love?, by Heart; and Santa Monica, by Everclear. And Another One Bites The Dust, by Queen, and Spirits in the Material World (Remastered 2003), by The Police. And over on Q92.9, you just heard Sunroof, by Nicky Youre and Dazy; Stay With Me, by Sam Smith; and My Body Isn't Ready, by sombr. And Want to Want Me, by Jason Derulo, and Good Luck, Babe!, by Chappell Roan. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798556887,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798556868,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at six nineteen — Pope welcomes Chow Chow puppy Max to Vatican. The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift. This morning at eight fifty-two — Ukrainian pilot among four killed in plane crash near Nigerian airport. One survivor was recovered after the plane came down on Monday, authorities say. This morning at nine twenty-seven — One dead and five injured after California Sikh temple shooting. Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted. This morning at six twenty-two — UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict. UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border. This morning at five o'clock — What the first Muslim U.S. senator will mean to these American Muslims. When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate. This morning at five o'clock — Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading. New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says This morning at seven twenty-eight — U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down. Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. This morning at six twenty — U.N. Security Council to hold emergency meeting on Trump's Cuba attack. U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill. Here at home. This morning at six oh-one — How Pittsburgh’s PPG Place ice rink stays frozen in warm weather. For Pittsburghers wondering how the Downtown ice rink stays frozen despite fluctuating temperatures during the holiday season, the answer lies in a network of pipes beneath the ice. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798556704,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Swin Cash of McKeesport won two Olympic gold medals, three WNBA championships, and a place in the Hall of Fame. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina tonight, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah tonight, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit tonight, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal tonight, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle tonight, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798556628,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around two miles an hour. Today's high reaches forty-one; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty-one degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798555558,
@@ -1492,41 +1522,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798472028,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around nine miles an hour. Today's high reaches forty-seven; tonight's low, thirty-two. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798470980,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798470524,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard I Want It That Way, by Backstreet Boys; Listen To What The Man Said, by Paul McCartney and Wings; and Rio, by Duran Duran. And Blinded By the Light, by Manfred Mann's Earth Band, and Runnin' Down a Dream, by Tom Petty. And over on Q92.9, you just heard Dracula, by Tame Impala; Flowers, by Miley Cyrus; and everybody talks (revisited version), by Neon Trees. And DAISIES, by Justin Bieber, and This Is What You Came For, by Calvin Harris and Rihanna. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798470487,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798470461,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of mid-morning. This morning at two fifteen — Japan executes man who stabbed 19 people in a care home. Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings. This morning at nine forty-seven — Cuban drone pictures shared by US 'underwhelming' - analyst. The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared. This morning at five fifty-eight — Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh. Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile. This morning at three twenty-nine — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. This morning at ten o'clock — World leaders react to U.S. attack on Cuba, predominantly with condemnation. From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight. This morning at five o'clock — How botched executions and a firing squad defined the death penalty in 2026. Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows. This morning at five o'clock — Crime keeps falling. Researchers are studying ways to keep it that way. It's the fourth straight year of declining crime rates, following an uptick during the pandemic. This morning at seven twenty-four — U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers. President Trump said the military strike against Cuba eliminated its drone and missile program. Here at home. This morning at five oh-one — The 10 most-clicked stories on TribLive in 2026. There are 2026’s biggest news stories. And then there are the stories readers are most interested in. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798470300,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Forbes Field in Pittsburgh hosted the only tripleheader in modern baseball history, in nineteen twenty. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798470225,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around nine miles an hour. Today's high reaches forty-seven; tonight's low, thirty-two. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798469187,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
