@@ -1,8 +1,38 @@
 {
- "updated": 1798508814,
+ "updated": 1798510545,
  "lead": "Hasina's foiled homecoming tests India's gamble on Bangladesh.",
- "weather": "Cloudy and 37 degrees",
+ "weather": "Mostly Cloudy and 37 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798510545,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798510088,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Heat of the Moment, by Asia; (Your Love Has Lifted Me) Higher And Higher, by Rita Coolidge; and Let 'Em In, by Paul McCartney and Wings. And Smells Like Teen Spirit, by Nirvana, and Sad Songs (Say So Much), by Elton John. And over on Q92.9, you just heard Too Sweet, by Hozier; Try, by P!nk; and The Game Of Love, by Michelle Branch and New Radicals. And Midnight Sun, by Zara Larsson, and Stressed Out, by twenty one pilots. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798510058,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798510036,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This evening at seven oh-two — Hasina's foiled homecoming tests India's gamble on Bangladesh. Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka. This morning at nine forty-seven — Cuban drone pictures shared by US 'underwhelming' - analyst. The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared. This evening at seven oh-eight — How Canada is turning its cultural hits into a soft power play. From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This morning at ten o'clock — World leaders react to U.S. attack on Cuba, predominantly with condemnation. From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight. This evening at six twelve — Cubans in Florida rejoice, see glimmer of hope in US strike. Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. This afternoon at four fifty-nine — Cuba vows defiance after U.S. military strikes. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Here at home. This afternoon at three nineteen — Fort Pitt Museum to temporarily close. The Fort Pitt Museum will close for a month beginning on Friday while staff conducts “routine exhibition and facility maintenance.” That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798509897,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Dan Marino was born in Pittsburgh, starred at Pitt, and rewrote the NFL passing record book. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798509825,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around nine miles an hour. Tonight's low, thirty-one; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798508814,
@@ -1481,36 +1511,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798424187,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798423733,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Jane, by Jefferson Starship; Come Out and Play (Keep 'Em Separated), by The Offspring; and Maneater, by Daryl Hall and John Oates. And Hey Nineteen, by Steely Dan, and Automatic, by The Pointer Sisters. And over on Q92.9, you just heard Chandelier, by Sia; Midnight Sun, by Zara Larsson; and EMERALD EYES, by Alex Warren. And Beautiful Things, by Benson Boone, and All About That Bass, by Meghan Trainor. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798423700,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for Tuesday night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798423651,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This afternoon at two oh-seven — Astronauts complete six-hour spacewalk to fix faulty pump on ISS. Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station. This afternoon at twelve fifty-one — Funeral held for Hezbollah commander killed in Israeli strike. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. This afternoon at four oh-eight — Serbia's student-led movement declares victory in presidential election. Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA. This evening at five thirty-seven — Record Himalayan snow and rain raises threat of avalanches and landslides. At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation. This afternoon at four twelve — Lawmakers warn Trump not to attack Cuba as US flexes its muscle. The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports. This afternoon at two oh-seven — The number of confirmed Ebola cases in Congo tops 14,000, government says. On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. This morning at nine fifty-six — Israel kills Hezbollah military chief in major attack in Lebanon. The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. Here at home. This morning at five twenty-eight — Plum Community Center celebrates ‘a remarkable year’. This year, the Plum Community Center measured its success in meals served and hearts warmed. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798423497,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game, The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay Monday evening, at seven. New Jersey fell to Buffalo, one to five, New Jersey is on the road against Utah Tuesday night, at nine. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. The New York Islanders fell to Boston, two to five, The New York Islanders host Washington Wednesday afternoon, at four. Washington beat Columbus, six to four, Washington hosts Edmonton Monday evening, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Rangers forty-three, New York Islanders forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798423426,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Tonight's low, thirty-four; tomorrow's high reaches forty-eight. There's a forty-eight percent chance of rain today. Currently in downtown Pittsburgh, it's forty-three degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798422426,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
