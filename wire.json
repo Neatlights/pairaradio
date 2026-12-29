@@ -1,8 +1,43 @@
 {
- "updated": 1798523193,
+ "updated": 1798525013,
  "lead": "Democrats push war powers measure after Trump's strikes on Cuba.",
- "weather": "Cloudy and 35 degrees",
+ "weather": "Mostly Cloudy and 34 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798525013,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798524543,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Time for Me to Fly, by REO Speedwagon; Love Shack, by The B-52's; and No Excuses, by Alice In Chains. And The Love In Your Eyes, by Eddie Money, and Get Down Tonight, by KC and the Sunshine Band. And over on Q92.9, you just heard we can't be friends (wait for your love), by Ariana Grande; Just Dance (feat. Colby O'Donis), by Lady Gaga; and Ordinary, by Alex Warren. And Say So, by Doja Cat, and WITHOUT YOU, by The Kid LAROI. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798524506,
+   "text": "A neighbor worth knowing. Jeannette strangulation sentencing ends in deal after defense says risk wasn’t explained. A former Jeannette man convicted of strangling and assaulting a former girlfriend agreed Monday to a sentencing deal that waives his appeal."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798524489,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798524467,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at eight forty-one — Democrats push war powers measure after Trump's strikes on Cuba. Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding. Yesterday at seven oh-two — Hasina's foiled homecoming tests India's gamble on Bangladesh. Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka. Yesterday at three oh-three — Putin admits Russian cruise missile entered Finnish airspace. The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb. This morning at twelve eleven — UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict. UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border. Yesterday at six twelve — Cubans in Florida rejoice, see glimmer of hope in US strike. Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government. Yesterday at four fifty-nine — Cuba vows defiance after U.S. military strikes. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Yesterday at four fifty-six — Military analyst calls U.S. strikes on Cuba 'reckless'. NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow and director of military analysis at Defense Priorities, about the U.S. strikes on Cuba. Yesterday at two thirty-four — Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history. Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. Here at home. Yesterday at ten fifty-four — Protesters gather in East Liberty to denounce U.S. strikes in Cuba. About 100 people gathered Monday night in Pittsburgh’s East Liberty to protest the U.S. military strike on Cuba. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798524298,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Swin Cash of McKeesport won two Olympic gold medals, three WNBA championships, and a place in the Hall of Fame. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina tonight, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah tonight, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit tonight, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal tonight, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle tonight, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798524225,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around six miles an hour. Tonight's low, thirty; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798523193,
@@ -1477,36 +1512,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798439627,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Unknown Precipitation over Pittsburgh, with winds around three miles an hour. Tonight's low, thirty-four; tomorrow's high reaches forty-seven. There's a sixty-six percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798438543,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are wet across the area — use caution. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Right lane closed on Parkway East westbound between Route 791, Exit 81 and US-22-BR, Exit 80. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798438105,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Shooting Star, by Bad Company; Choosin' Texas, by Ella Langley; and Forever Young (1996), by Rod Stewart. And Let's Get Rocked, by Def Leppard, and Walking On Sunshine, by Katrina and the Waves. And over on Q92.9, you just heard My Body Isn't Ready, by sombr; Eastside, by Benny Blanco, Halsey, and Khalid; and Die With A Smile, by Lady Gaga and Bruno Mars. And Make Me Love You, by Nickelback, and Airplanes (feat. Hayley Williams), by B.o.B feat. Hayley Williams. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798438066,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798438040,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at eleven fifty-two — Trump says he will not sign bill that puts tight limits on AI chip exports. Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. Yesterday at ten thirty-seven — Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang. Yesterday at six oh-five — Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles. Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year. Yesterday at ten ten — Serbia's student-led movement declares victory in presidential election. Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA. Yesterday at four twelve — Lawmakers warn Trump not to attack Cuba as US flexes its muscle. The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports. Yesterday at two oh-seven — The number of confirmed Ebola cases in Congo tops 14,000, government says. On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Here at home. Yesterday at five o'clock — Film photography joins renewed popularity of analog hobbies. In a digital world, John Broyles prefers analog pursuits. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798437901,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Forbes Field in Pittsburgh hosted the only tripleheader in modern baseball history, in nineteen twenty. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798437826,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Light Rain over Pittsburgh, with winds around three miles an hour. Tonight's low, thirty-four; tomorrow's high reaches forty-eight. There's a forty-four percent chance of rain today. Currently in downtown Pittsburgh, it's thirty-eight degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
