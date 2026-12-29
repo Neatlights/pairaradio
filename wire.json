@@ -1,8 +1,38 @@
 {
- "updated": 1798584403,
- "lead": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict.",
+ "updated": 1798586189,
+ "lead": "Hawaii volcano breaks record with 59th eruption since 2024.",
  "weather": "Cloudy and 37 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798586189,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. An accident on Route 28 South at 40th Street Brg, Exit 2, backed up to Grant Avenue, Exit 3. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798585736,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard I Found Someone, by Cher; Policy of Truth, by Depeche Mode; and Vogue (Bette Davis Dub), by Madonna. And Where the Streets Have No Name, by U2, and Something to Talk About, by Bonnie Raitt. And over on Q92.9, you just heard Cruel Summer, by Taylor Swift; Bye Bye Bye, by *NSYNC; and back to friends, by sombr. And Beautiful Mistakes, by Maroon 5 and Megan Thee Stallion, and Bad Habits, by Ed Sheeran. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798585708,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798585688,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at twelve forty-eight — Hawaii volcano breaks record with 59th eruption since 2024. Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours. This afternoon at three forty — US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting. UN Secretary General António Guterres accused the US of breaching international law with the strike. This afternoon at four thirty-four — Cubans tell of anxiety and fears over what could follow US strikes. The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next. This morning at nine twenty-seven — One dead and five injured after California Sikh temple shooting. Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted. This morning at six twenty — U.S. defends Cuba strikes during U.N. Security Council emergency meeting. The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism. This evening at five oh-eight — Report says New Jersey organ transplant organization's practices put patients at risk. According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions. This afternoon at four forty-one — Life goes on in Havana the day after. Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities. This afternoon at three forty — Spacewalk to replace faulty pump on ISS successful. Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station. Here at home. This morning at eleven fifty — ‘Hidden gem’ no longer: Chatham University’s entire campus listed on National Register of Historic Places. Most college campuses have a building or two recognized for its historical impact. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798585504,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Mazeroski's home run won the nineteen sixty World Series for Pittsburgh, still the only walk-off homer in a Game Seven. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina tonight, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah tonight, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit tonight, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal tonight, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle tonight, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798585425,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around six miles an hour. Today's high reaches forty-one; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798584403,
@@ -1472,36 +1502,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798500826,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around fourteen miles an hour. Tonight's low, thirty-one; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798499732,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. An accident on Route 28 North at 31st Street Brg, backed up to Chestnut Street. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798499296,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard You're My Best Friend, by Queen; Little Red Corvette, by Prince; and It Ain't Over 'Til It's Over, by Lenny Kravitz. And Poor, Poor Pitiful Me, by Linda Ronstadt, and Paper In Fire (Live), by John Mellencamp. And over on Q92.9, you just heard High Hopes, by Panic! At the Disco; Opalite, by Taylor Swift; and Happy (From \"Despicable Me 2\"), by Pharrell Williams. And My Body Isn't Ready, by sombr, and Sunflower (Spider-Man: Into the Spider-Verse), by Post Malone and Swae Lee. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798499263,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798499241,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at nine forty-seven — Cuban drone pictures shared by US 'underwhelming' - analyst. The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared. This morning at seven oh-seven — 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions. Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country. This afternoon at two thirty-four — Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history. Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This morning at ten o'clock — World leaders react to U.S. attack on Cuba, predominantly with condemnation. From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight. This morning at seven twenty-four — U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers. President Trump said the military strike against Cuba eliminated its drone and missile program. Here at home. This morning at ten oh-one — What’s new on Pittsburgh’s dining scene heading into 2027. From coffee shops and cheesesteaks to vegan takeout and seafood on the horizon, a fresh crop of restaurants has opened across the Pittsburgh region in recent weeks, with more on the way in 2027. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798499102,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Kurt Angle of Pittsburgh won Olympic wrestling gold in nineteen ninety-six, with a broken neck. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina hosts Tampa Bay tonight, at seven. New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Columbus, six to four, Washington hosts Edmonton tonight, at seven. Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina fifty-nine points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798499026,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around fourteen miles an hour. Today's high reaches forty-three; tonight's low, thirty-one. Currently in downtown Pittsburgh, it's thirty-nine degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
