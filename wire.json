@@ -1,8 +1,43 @@
 {
- "updated": 1798600545,
- "lead": "Google says cutting-edge AI code stolen in Christmas hack.",
+ "updated": 1798602406,
+ "lead": "Eleven-year-old becomes Mongolia's top Buddhist leader.",
  "weather": "Cloudy and 36 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798602406,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Winter conditions across the area — use caution. Snow is falling and roads may be hazardous, so slow down and leave extra room. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798601959,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard It Don't Come Easy, by Ringo Starr; Roll to Me, by Del Amitri; and You Got It, by Roy Orbison with the Royal Philharmonic Orchestra. And Groove Is In the Heart, by Deee-Lite, and Just What I Needed, by The Cars. And over on Q92.9, you just heard Dangerous Woman, by Ariana Grande; Heat Waves, by Glass Animals; and Paparazzi (Demolition Crew Remix), by Lady Gaga. And Man I Need, by Olivia Dean, and Coming Up Roses, by Harry Styles. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798601921,
+   "text": "One that could touch your week. Sean Meloy enters County Council District 13 race with focus on property-tax impact. Political consultant Sean Meloy is running for the District 13 seat in Allegheny County Council, seeking the Democratic nomination in the May 18 primary."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798601905,
+   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798601886,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. Tonight at nine oh-seven — Eleven-year-old becomes Mongolia's top Buddhist leader. The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023. Tonight at ten thirty-one — 'Rig and die': Nigeria's controversial campaign against voter fraud. A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat. This evening at eight twenty-one — US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting. UN Secretary General António Guterres accused the US of breaching international law with the strike. This evening at eight thirty-three — Cuba backlash puts distance between US and European allies. The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies. This afternoon at four forty-six — The last working day for Link, the hospital dog. It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri This evening at five eleven — UN Condemns U.S. Strikes while Miami cheers. International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions. This evening at five oh-eight — Report says New Jersey organ transplant organization's practices put patients at risk. According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions. This afternoon at four forty-six — Texas Landowners push back against the Trump administration's border wall plans. Here at home. This afternoon at four thirty-five — Waymo snares 1st of 2 state approvals to operate in Allegheny County. The Pennsylvania Department of Transportation this week gave autonomous rideshare company Waymo the green light to operate in Allegheny County. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798601701,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. The Pittsburgh Pirates of hockey joined the NHL in nineteen twenty-five, decades before the Penguins. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, four to seven, The Penguins are on the road against Ottawa Thursday afternoon, at two. Carolina is on the road against Detroit Thursday afternoon, at two. New Jersey fell to Boston, one to four, New Jersey is on the road against Anaheim Friday afternoon, at four. The New York Rangers beat Detroit, five to four, The New York Rangers are on the road against Dallas Thursday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. Washington beat Edmonton, four to two, Columbus beat Montreal, four to three, Columbus hosts Washington Thursday afternoon, at two. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against San Jose Friday afternoon, at four. In the Metropolitan Division: Carolina sixty-three points, New Jersey fifty-four, New York Rangers forty-five, New York Islanders forty-five, Washington forty-two, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798601625,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around seven miles an hour. Tonight's low, twenty-eight; tomorrow's high reaches forty-two. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798600545,
@@ -1476,36 +1511,6 @@
   {
    "voice": "PAIRA — Weather",
    "ts": 1798517027,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around eight miles an hour. Tonight's low, thirty-one; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798515922,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798515508,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Heartbreaker, by Pat Benatar; Gettin' Jiggy Wit It, by Will Smith; and Back In Time, by Huey Lewis and The News. And Two Princes, by Spin Doctors, and This Is It, by Kenny Loggins. And over on Q92.9, you just heard Ordinary, by Alex Warren; Just A Kid, by Sara Bareilles; and Sorry Not Sorry, by Demi Lovato. And Golden, by Hunter X, Ejay, Audrey Nuna, and Hanging By a Moment, by Lifehouse. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798515481,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tomorrow night's drawing is an estimated one hundred million dollars. In Saturday night's Powerball drawing, the winning numbers were twenty-seven, forty, fifty-two, sixty-five, and sixty-six. The Powerball was three. The jackpot for tonight's drawing is an estimated one hundred twenty-eight million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798515459,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This evening at seven oh-two — Hasina's foiled homecoming tests India's gamble on Bangladesh. Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka. This evening at seven oh-eight — How Canada is turning its cultural hits into a soft power play. From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty. This morning at eleven forty-two — Photos: See the aftermath and reaction to U.S. strikes on Cuba. President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana. This evening at six twelve — Cubans in Florida rejoice, see glimmer of hope in US strike. Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. This afternoon at four fifty-nine — Cuba vows defiance after U.S. military strikes. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. This afternoon at four fifty-six — Military analyst calls U.S. strikes on Cuba 'reckless'. NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow and director of military analysis at Defense Priorities, about the U.S. strikes on Cuba. Here at home. This afternoon at three twenty-five — 2 Ross volunteer firefighters with a combined 117 years of service honored as township’s citizens of the year. Since John Reubi’s father was one of the founders of the Keating Fire Company in Ross, it may have been only fitting that he and his seven siblings were all involved in the fire department in some way. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798515313,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Cowher was born in Crafton and coached the Steelers to a Super Bowl championship. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina Tuesday evening, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah Tuesday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit Tuesday evening, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal Tuesday evening, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle Tuesday night, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798515230,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around eight miles an hour. Tonight's low, thirty-one; tomorrow's high reaches forty-one. Currently in downtown Pittsburgh, it's thirty-five degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
