@@ -1,8 +1,38 @@
 {
- "updated": 1798632994,
- "lead": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire.",
+ "updated": 1798634786,
+ "lead": "Google says cutting-edge AI code stolen in Christmas hack.",
  "weather": "Mostly Cloudy and 30 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798634786,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798634361,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Jumper, by Third Eye Blind; Tush, by ZZ Top; and Harden My Heart, by Quarterflash. And Ordinary, by Alex Warren, and Last Train to Clarksville, by The Monkees. And over on Q92.9, you just heard I Like You (A Happier Song) [feat. Doja Cat], by Post Malone; Leave (Get Out), by JoJo; and Good Luck, Babe!, by Chappell Roan. And CAN'T STOP THE FEELING!, by Justin Timberlake, and Mood (feat. iann dior), by 24kGoldn. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798634330,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for Friday night's drawing is an estimated one hundred ten million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tonight's drawing is an estimated one hundred forty-six million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798634313,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. This morning at five forty-seven — Google says cutting-edge AI code stolen in Christmas hack. The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems. This morning at three twenty-five — South Korea set to end year with no foreign adoptions, for first time in 70 years. Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption. This morning at five twenty-eight — Co-pilot who survived Nigeria plane crash dies in hospital. All five crew members are now dead - investigators are trying to determine the cause of the crash. This morning at two thirty-four — Trump says US talking to Cuba 'on daily basis' after strikes. The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\". This morning at seven nineteen — Trump promises a 'free Cuba' at meeting of Latin American allies. This morning at seven o'clock — In 2026, filmmaking turned to the artifice of storytelling. As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. This morning at five forty-five — Five moments that defined the U.S.-Cuba relationship. Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says This morning at five o'clock — Fish, post offices and DIY fertilizer are part of the solution in 2026. Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. Here at home. Yesterday at eight twenty-seven — Springdale passes 2027 budget with 10.3% property tax increase. Springdale property owners will see a tax increase in 2027. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798634121,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. The Pittsburgh Pirates of hockey joined the NHL in nineteen twenty-five, decades before the Penguins. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, four to seven, The Penguins are on the road against Ottawa Thursday afternoon, at two. Carolina is on the road against Detroit Thursday afternoon, at two. New Jersey fell to Utah, two to five, New Jersey is on the road against Anaheim Friday afternoon, at four. The New York Rangers beat Detroit, five to four, The New York Rangers are on the road against Dallas Thursday night, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington today, at four. Washington beat Edmonton, four to two, Columbus beat Montreal, four to three, Columbus hosts Washington Thursday afternoon, at two. Philadelphia fell to Seattle, one to three, Philadelphia is on the road against San Jose Friday afternoon, at four. In the Metropolitan Division: Carolina sixty-three points, New Jersey fifty-four, New York Rangers forty-five, New York Islanders forty-five, Washington forty-two, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798634025,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-two; tonight's low, twenty-five. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798632994,
@@ -1492,36 +1522,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798549425,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Mostly Cloudy over Pittsburgh, with winds around one mile an hour. Today's high reaches forty-one; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798548369,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Roadway reduced to one lane on I-376 West between Route 18, Exit 39 and Route 68, Exit 38. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798547927,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Up Around the Bend, by Creedence Clearwater Revival; Second Chance, by Shinedown; and The Promise, by When In Rome. And After the Rain, by Nelson, and American Girl, by Tom Petty and The Heartbreakers. And over on Q92.9, you just heard I Just Might, by Bruno Mars; Break My Heart, by Dua Lipa; and Nice To Meet You, by Myles Smith. And Ride Wit Me (feat. City Spud), by Nelly featuring City Spud, and So Easy (To Fall In Love), by Olivia Dean. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798547898,
-   "text": "In Friday night's Mega Millions drawing, the winning numbers were three, eighteen, thirty, forty-two, and sixty-five. The Mega Ball was six. The jackpot for tonight's drawing is an estimated one hundred million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tomorrow night's drawing is an estimated one hundred forty-six million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798547880,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of early this morning. Yesterday at eight forty-one — Democrats push war powers measure after Trump's strikes on Cuba. Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding. This morning at six nineteen — Pope welcomes Chow Chow puppy Max to Vatican. The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift. This morning at four thirteen — Ukrainian pilot among four killed in plane crash near Nigerian airport. One survivor was recovered after the plane came down on Monday, authorities say. This morning at six twenty-two — UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict. UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border. This morning at four forty-four — With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS. This morning at one twenty-nine — Putin admits Russian missile crossed into Finland in an 'unintentional' incident. Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader. This morning at six twenty — U.N. Security Council to hold emergency meeting on Trump's Cuba attack. U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill. This morning at five o'clock — Red Cross deal renews scrutiny over Trump's presidential library foundation donations. Here at home. Yesterday at six thirty-nine — CCAC hires California marketing veteran to reach a changing student pool. When Elizabeth Johnston set out to hire a new marketing manager for the Community College of Allegheny County, she left higher education experience off the list of requirements. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798547719,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Cowher was born in Crafton and coached the Steelers to a Super Bowl championship. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Indianapolis, forty-one to twenty-three, Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, two to eight, The Penguins host Carolina tonight, at seven. Carolina beat Tampa Bay, six to two, New Jersey fell to Boston, one to four, New Jersey is on the road against Utah tonight, at nine. The New York Islanders beat Ottawa, two to one, The New York Islanders host Washington Wednesday afternoon, at four. The New York Rangers beat St. Louis, four to two, The New York Rangers host Detroit tonight, at seven. Washington beat Edmonton, four to two, Columbus fell to Edmonton, three to four, Columbus is on the road against Montreal tonight, at seven. Philadelphia fell to Chicago, one to three, Philadelphia is on the road against Seattle tonight, at nine forty. In the Metropolitan Division: Carolina sixty-one points, New Jersey fifty-four, New York Islanders forty-five, New York Rangers forty-three, Washington forty-two, Columbus thirty-eight, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt football fell to James Madison, seventeen to thirty-one, Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798547631,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around three miles an hour. Today's high reaches forty-one; tonight's low, twenty-eight. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
