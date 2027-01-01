@@ -1,8 +1,43 @@
 {
- "updated": 1798773391,
- "lead": "'The toughest year for Cubans' - BBC reports from Havana.",
- "weather": "Partly Cloudy and 33 degrees",
+ "updated": 1798775191,
+ "lead": "California's Rose Parade postponed for first time ever over relentless storm.",
+ "weather": "Clear and 30 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798775191,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Construction: Reduced to one lane on I-376 East between Route 68, Exit 38 and Route 18, Exit 39. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798774748,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Crazy, by Seal; Renegade, by Styx; and No One Is To Blame, by Howard Jones. And A Bar Song (Tipsy), by Shaboozey, and Five O'Clock World, by The Vogues. And over on Q92.9, you just heard DAISIES, by Justin Bieber; Watermelon Sugar, by Harry Styles; and Espresso, by Sabrina Carpenter. And Rude Boy, by Rihanna, and back to friends, by sombr. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798774723,
+   "text": "One that could touch your week. Pittsburgh will see increased police presence for safety at First Night. A combination of city, county and state police will be on duty Thursday night for New Year’s Eve festivities in Downtown Pittsburgh, according to city police Chief Jason Lando — as well as drones and a mounted patrol."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798774707,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for tomorrow night's drawing is an estimated one hundred ten million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for Saturday night's drawing is an estimated one hundred sixty-five million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798774690,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. Tonight at nine forty-three — California's Rose Parade postponed for first time ever over relentless storm. More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning. This evening at five oh-one — Fireworks, drones and bell tolling at new year celebrations across the world. Asia, Middle East, Africa and large parts of Europe have welcomed 2027. This evening at eight forty-three — At least 60 dead after avalanche buries Kashmir village. The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said. This evening at six forty-nine — Trump raises US auto tariffs on Canada in trade war escalation. Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China. This evening at six sixteen — Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain. A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge. This evening at five fifty-two — A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects. The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. This evening at five fifty — The U.S. raises tariffs on vehicles and auto parts from Canada to 35%. What the latest tariffs on Canadian imports will mean for the American car industry. This afternoon at twelve thirty-one — 2026 was the year that AI became impossible to ignore. From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern. Here at home. This afternoon at four thirty-nine — Allegheny County’s taxable property value shrank by $156M in ’26 due to appeals. Allegheny County’s assessed property values have fallen by an estimated $156 million through assessment appeals in 2026, according to a year-end report from the county’s Board of Property Assessment Appeals and Review. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798774508,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Aliquippa High School produced three Pro Football Hall of Famers, Mike Ditka, Ty Law and Darrelle Revis, more than any other high school in America. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Ottawa, three to six, The Penguins host Minnesota Friday evening, at six. Carolina beat Detroit, five to three, Carolina hosts Nashville Saturday evening, at seven. New Jersey fell to Utah, two to five, New Jersey is on the road against Anaheim Friday afternoon, at four. Washington beat Columbus, eight to three, Washington hosts Ottawa Saturday evening, at seven. The New York Rangers beat Detroit, five to four, The New York Rangers host Columbus Sunday evening, at six. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Columbus hosts Boston Saturday evening, at seven. Philadelphia fell to Seattle, one to three, Philadelphia is on the road against San Jose Friday afternoon, at four. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, Washington forty-six, New York Rangers forty-five, New York Islanders forty-five, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798774429,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh. Tonight's low, twenty-six; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798773391,
@@ -1457,41 +1492,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798689825,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, twenty-four; tomorrow's high reaches forty-three. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798688787,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798688342,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Good Lovin', by The Rascals; Late Night Talking, by Harry Styles; and In Your Eyes, by Peter Gabriel. And I Heard a Rumour, by Bananarama, and The Boys Are Back In Town, by Thin Lizzy. And over on Q92.9, you just heard Royals, by Lorde; Housewife, by Tate McRae; and Girls Like You, by Maroon 5. And Loser, by Tame Impala, and Stargazing, by Myles Smith. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798688315,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for Friday night's drawing is an estimated one hundred ten million dollars. In Monday night's Powerball drawing, the winning numbers were twelve, thirty-nine, forty, forty-three, and fifty-three. The Powerball was eighteen. The jackpot for tonight's drawing is an estimated one hundred forty-six million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798688296,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of tonight. This afternoon at one forty-nine — Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack. The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base. This afternoon at one oh-two — Snapchat owner agrees to pay up to $500m in US child safety settlement. The firm said it would introduce features such as daily screen-time limits to teens in some US states. This afternoon at four oh-three — Second 48-hour ceasefire between Ukraine and Russia takes effect. The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides. This morning at eleven twelve — Cuba 'will not kneel before the empire', President Díaz-Canel says. The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana. This evening at five forty-four — Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows. A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why. This afternoon at two fifty-seven — California will ring in the New Year with heavy rain and snow. A massive winter storm is pounding California with high winds and powerful coastal surf. This afternoon at twelve thirty-one — Greetings from Iraq's central marshes, where water is returning after drought. After five years of drought, water is returning now, and families and their water buffalo have started to return as well. This afternoon at twelve sixteen — Hacker steals Google's powerful AI code, feds search for attacker. Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack Here at home. This afternoon at three sixteen — Man who died while excavating in Indiana Township identified. A man who died while clearing trees on his property in Indiana Township has been identified. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798688108,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Donora, Pennsylvania produced Stan Musial and Ken Griffey Junior, two of the greatest hitters who ever lived. The Steelers fell to Carolina, six to sixteen, The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati hosts Baltimore Thursday evening, at eight fifteen. Cleveland fell to Baltimore, twenty to twenty-three, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Carolina, four to seven, The Penguins are on the road against Ottawa Thursday afternoon, at two. Carolina is on the road against Detroit Thursday afternoon, at two. New Jersey fell to Utah, two to five, New Jersey is on the road against Anaheim Friday afternoon, at four. The New York Rangers beat Detroit, five to four, The New York Rangers are on the road against Dallas Thursday night, at nine. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Washington is on the road against Columbus Thursday afternoon, at two. Columbus beat Montreal, four to three, Philadelphia fell to Seattle, one to three, Philadelphia is on the road against San Jose Friday afternoon, at four. In the Metropolitan Division: Carolina sixty-three points, New Jersey fifty-four, New York Rangers forty-five, New York Islanders forty-five, Washington forty-four, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798688026,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Tonight's low, twenty-four; tomorrow's high reaches forty-three. Currently in downtown Pittsburgh, it's thirty-two degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798687016,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
 }
