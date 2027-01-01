@@ -1,8 +1,43 @@
 {
- "updated": 1798839994,
- "lead": "In pictures: World rings in new year with spectacular celebrations.",
+ "updated": 1798841797,
+ "lead": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office.",
  "weather": "Cloudy and 37 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798841797,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Road construction. Left lane closed on Parkway East westbound between Grant Street, Exit 71A and Stanwix Street, Exit 70D. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798841327,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Jane, by Jefferson Starship; Harden My Heart, by Quarterflash; and One Way or Another, by Blondie. And She Wants to Dance with Me, by Rick Astley, and Don't Get Me Wrong, by Pretenders. And over on Q92.9, you just heard bad guy, by Billie Eilish; Lose Control, by Teddy Swims; and Good Life, by OneRepublic. And So Easy (To Fall In Love), by Olivia Dean, and I Hope, by Gabby Barrett. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798841300,
+   "text": "One that could touch your week. 7 people shot outside of hookah lounge in Marshall-Shadeland. Seven people were shot Friday morning in the city’s Marshall-Shadeland neighborhood, Pittsburgh police said."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798841289,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for tonight's drawing is an estimated one hundred ten million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for tomorrow night's drawing is an estimated one hundred sixty-five million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798841271,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at three fifty-two — Staff temporarily pulled out of UK embassy in Iran, says Foreign Office. US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country. This afternoon at three thirty-eight — Truck explosion in New York City injures eight people. The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday. This afternoon at four forty-eight — Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles. Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history. This afternoon at twelve thirty-seven — Kashmir villagers tell BBC they dug for avalanche survivors for days. Local people were left to search for survivors on their own as mobile networks were down and roads blocked. This afternoon at twelve twenty-four — New Year's storm batters California with more drenching rains and a blizzard in the mountains. Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches. This morning at nine forty-four — Reporter's Notebook: Looking back at the year that upended the Kennedy Center. A year ago, the Kennedy Center was still hosting some performances. This morning at seven twenty-three — Trump weighs new attacks on Iran. And, what the world can expect for the year ahead. There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year. This morning at six fifty — Pope urges peace and salvation for world dominated by 'worship of power'. Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress. Here at home. This morning at eight twenty-eight — Woman shot at New Year’s Eve gathering in Harrison, police say. A woman was hospitalized in stable condition Friday morning after being shot one time in her right during a New Year’s Eve gathering in Harrison, police said. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798841095,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. New Eagle, Pennsylvania is the hometown of Joe Montana, four-time Super Bowl champion. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Baltimore, thirty-seven to thirty, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati eleven and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and ten and one. The Penguins fell to Ottawa, three to six, The Penguins host Minnesota tonight, at six. Carolina beat Detroit, five to three, Carolina hosts Nashville Saturday evening, at seven. New Jersey fell to Utah, two to five, New Jersey is on the road against Los Angeles Saturday night, at nine. The New York Rangers beat Dallas, five to four, The New York Rangers host Columbus Sunday evening, at six. Washington beat Columbus, eight to three, Washington hosts Ottawa Saturday evening, at seven. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Columbus hosts Boston Saturday evening, at seven. Philadelphia fell to Seattle, one to three, Philadelphia is on the road against Anaheim Sunday evening, at eight. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, New York Rangers forty-seven, Washington forty-six, New York Islanders forty-five, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798841023,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh. Today's high reaches forty-four; tonight's low, thirty-three. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798839994,
@@ -1467,31 +1502,6 @@
    "voice": "Steve Racer — Traffic",
    "ts": 1798755402,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Ramp restrictions on Parkway East westbound at US-30, Route 8, Exit 78A, Exit 78B. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798754918,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Tom Sawyer, by Rush; How Sweet It Is (To Be Loved by You), by James Taylor; and I Could Never Take The Place Of Your Man (2020 Remaster), by Prince. And Walking On Broken Glass, by Annie Lennox, and Point of Know Return, by Kansas. And over on Q92.9, you just heard We Found Love (feat. Calvin Harris), by Rihanna; Midnight Sun, by Zara Larsson; and Treat You Better, by Shawn Mendes. And Stargazing, by Myles Smith, and Rolling in the Deep, by Adele. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798754888,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for tomorrow night's drawing is an estimated one hundred ten million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for Saturday night's drawing is an estimated one hundred sixty-five million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798754870,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This morning at five twenty-six — Nigerian singer surrenders to police after concert no-show sparks deadly rampage. There have been several deadly crowd-related incidents in Nigeria during the festive season. This afternoon at twelve fifty-three — At least 31 dead and dozens missing after avalanche buries Kashmir village. Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley. This morning at seven thirty-three — Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes. Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday. This afternoon at three fifteen — Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations. The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. This afternoon at twelve thirty-one — 2026 was the year that AI became impossible to ignore. From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern. This afternoon at twelve twenty-four — In Greece, efforts grow to revive the craft of traditional wooden boat-building. The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. This morning at seven twenty-three — California storm disrupts New Year's plans. And, missed chances to investigate Epstein. A powerful storm is upending New Year's plans across California. This morning at six thirteen — India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir. At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday. Here at home. This morning at six oh-one — 27 local mocktails to compete in Pittsburgh fundraiser for sobriety. A mocktail competition between Pittsburgh restaurants, bars and breweries will kick off 2027 to raise money for sobriety. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798754702,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Cum Posey of Homestead built the Grays into a Negro Leagues dynasty and sits in both the Baseball and Basketball Halls of Fame. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati hosts Baltimore tonight, at eight fifteen. Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Ottawa, three to six, The Penguins host Minnesota Friday evening, at six. Carolina beat Detroit, five to three, Carolina hosts Nashville Saturday evening, at seven. New Jersey fell to Utah, two to five, New Jersey is on the road against Anaheim Friday afternoon, at four. Washington beat Columbus, eight to three, Washington hosts Ottawa Saturday evening, at seven. The New York Rangers beat Detroit, five to four, The New York Rangers are on the road against Dallas tonight, at nine. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Columbus hosts Boston Saturday evening, at seven. Philadelphia fell to Seattle, one to three, Philadelphia is on the road against San Jose Friday afternoon, at four. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, Washington forty-six, New York Rangers forty-five, New York Islanders forty-five, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798754627,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Clear over Pittsburgh, with winds around two miles an hour. Today's high reaches forty-three; tonight's low, twenty-six. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
