@@ -1,8 +1,43 @@
 {
- "updated": 1798847208,
- "lead": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire.",
+ "updated": 1798849190,
+ "lead": "Burnham urged alternative to Iran strikes in Trump call, No 10 says.",
  "weather": "Cloudy and 37 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798849190,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Construction: Reduced to one lane on I-376 East between Route 68, Exit 38 and Route 18, Exit 39. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798848604,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Mysterious Ways, by U2; Your Love, by The Outfield; and Hey Nineteen, by Steely Dan. And Tainted Love, by Soft Cell, and Been Caught Stealing, by Jane's Addiction. And over on Q92.9, you just heard Dancing With A Stranger, by Sam Smith and Normani; everybody talks (revisited version), by Neon Trees; and Babydoll, by Dominic Fike. And Don't Let Me Down (feat. Daya), by The Chainsmokers, and Stargazing, by Myles Smith. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Community",
+   "ts": 1798848567,
+   "text": "One that could touch your week. Double delivery: Twins welcome 2027 at UPMC Magee-Womens Hospital. Pittsburgh rang in 2027 with a double dose of joy at UPMC Magee-Womens Hospital, where twin sisters arrived just five minutes apart to kick off the new year."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798848547,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for tonight's drawing is an estimated one hundred ten million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for tomorrow night's drawing is an estimated one hundred sixty-five million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798848528,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This evening at six forty-two — Burnham urged alternative to Iran strikes in Trump call, No 10 says. BBC News has been told British bases were not used in the US strikes on Friday evening. This afternoon at twelve thirty-seven — Kashmir villagers tell BBC they dug for avalanche survivors for days. Local people were left to search for survivors on their own as mobile networks were down and roads blocked. This afternoon at twelve twelve — Inside Havana shipyard targeted by US strikes. BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike. This afternoon at one eighteen — Cuba says drones targeted in US strikes were for 'defensive' use. The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use. This evening at six forty-eight — The U.S. and Israel have launched new strikes against Iran. The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response. This afternoon at twelve twenty-four — New Year's storm batters California with more drenching rains and a blizzard in the mountains. Downpours flooded streets and caused mudslides across southern California. This morning at nine forty-four — Reporter's Notebook: Looking back at the year that upended the Kennedy Center. A year ago, the Kennedy Center was still hosting some performances. This morning at seven twenty-three — Trump weighs new attacks on Iran. And, what the world can expect for the year ahead. There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year. Here at home. This evening at six thirteen — Lower Burrell WWII vet toasts 100th birthday with a cold Coors Light. Francis “Frank” Kaluzny had one thing on his mind when he woke Friday to a new year and a milestone birthday: a sip of cold Coors Light. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798848320,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Now here's something about our local sports yinzers. Bill Cowher was born in Crafton and coached the Steelers to a Super Bowl championship. And now for the scoreboard. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Baltimore, thirty-seven to thirty, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati eleven and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and ten and one. The Penguins fell to Ottawa, three to six, The Penguins host Edmonton Sunday afternoon, at three. Carolina beat Detroit, five to three, Carolina hosts Nashville Saturday evening, at seven. New Jersey fell to Anaheim, one to three, New Jersey is on the road against Los Angeles Saturday night, at nine. The New York Rangers beat Dallas, five to four, The New York Rangers host Columbus Sunday evening, at six. Washington beat Columbus, eight to three, Washington hosts Ottawa Saturday evening, at seven. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Columbus hosts Boston Saturday evening, at seven. Philadelphia beat San Jose, two to one, Philadelphia is on the road against Anaheim Sunday evening, at eight. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, New York Rangers forty-seven, Washington forty-six, New York Islanders forty-five, Columbus forty, Philadelphia thirty-nine, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798848225,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around one mile an hour. Tonight's low, thirty-three; tomorrow's high reaches forty-three. Currently in downtown Pittsburgh, it's thirty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798847208,
@@ -1462,41 +1497,6 @@
    "voice": "PAIRA — Weather",
    "ts": 1798763625,
    "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Partly Cloudy over Pittsburgh. Tonight's low, twenty-six; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798762653,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. An accident on Parkway West eastbound at Route 837, Carson Street, Exit 69C, backed up to Parkway Center Drive, Exit 68. Left lane blocked. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798762127,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard What I Like About You, by The Romantics; Brandy (You're A Fine Girl), by Looking Glass; and Spirits in the Material World (Remastered 2003), by The Police. And Sometimes She Cries, by Warrant, and Adventure of a Lifetime, by Coldplay. And over on Q92.9, you just heard Only Human, by Jonas Brothers; As It Was, by Harry Styles; and Miss Independent, by Kelly Clarkson. And drop dead, by Olivia Rodrigo, and bad guy, by Billie Eilish. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798762099,
-   "text": "One that could touch your week. Owners of A and B Pizza announce retirement after 33 years of business in Harrison. Harrison staple A and B Pizza is temporarily closed following a sale of the business."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798762086,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for tomorrow night's drawing is an estimated one hundred ten million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for Saturday night's drawing is an estimated one hundred sixty-five million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798762069,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of this evening. This afternoon at twelve fifty-one — 'This is no way to live': Cubans call for change after US strikes. Cubans in Havana tell the BBC about what change they wish to see in their country. This afternoon at four twelve — Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help. Following the US airstrikes on Cuba, people on the island worry about what may lie in store. This evening at six forty-nine — Trump raises US auto tariffs on Canada in trade war escalation. Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China. This afternoon at four oh-nine — 'The toughest year for Cubans' - BBC reports from Havana. The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes. This evening at six sixteen — Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain. A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge. This evening at five fifty — The U.S. raises tariffs on vehicles and auto parts from Canada to 35%. What the latest tariffs on Canadian imports will mean for the American car industry. This afternoon at twelve thirty-one — 2026 was the year that AI became impossible to ignore. From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern. This afternoon at twelve twenty-four — In Greece, efforts grow to revive the craft of traditional wooden boat-building. The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. Here at home. This evening at five thirteen — Crisis Center North gets federal grant to study devices aiding domestic abuse survivors. Domestic violence survivors in Allegheny County will be among those receiving personal safety devices that allow police to track their whereabouts when they are in danger. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798761900,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Pittsburgh had a founding team in what became the NBA, the Ironmen, back in nineteen forty-six. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati hosts Baltimore tonight, at eight fifteen. Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati ten and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and nine and one. The Penguins fell to Ottawa, three to six, The Penguins host Minnesota Friday evening, at six. Carolina beat Detroit, five to three, Carolina hosts Nashville Saturday evening, at seven. New Jersey fell to Utah, two to five, New Jersey is on the road against Anaheim Friday afternoon, at four. Washington beat Columbus, eight to three, Washington hosts Ottawa Saturday evening, at seven. The New York Rangers beat Detroit, five to four, The New York Rangers are on the road against Dallas tonight, at nine. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Columbus hosts Boston Saturday evening, at seven. Philadelphia fell to Seattle, one to three, Philadelphia is on the road against San Jose Friday afternoon, at four. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, Washington forty-six, New York Rangers forty-five, New York Islanders forty-five, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798761827,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Partly Cloudy over Pittsburgh, with winds around two miles an hour. Tonight's low, twenty-six; tomorrow's high reaches forty-five. Currently in downtown Pittsburgh, it's thirty-four degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
   }
  ]
 }
