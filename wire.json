@@ -1,8 +1,38 @@
 {
- "updated": 1798868518,
- "lead": "Kashmir villagers tell BBC they dug for avalanche survivors for days.",
+ "updated": 1798870338,
+ "lead": "Cuba says drones targeted in US strikes were for 'defensive' use.",
  "weather": "Cloudy and 36 degrees",
  "items": [
+  {
+   "voice": "Steve Racer — Traffic",
+   "ts": 1798870338,
+   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. Construction: Reduced to one lane on I-376 East between Route 68, Exit 38 and Route 18, Exit 39. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
+  },
+  {
+   "voice": "Jay List",
+   "ts": 1798870144,
+   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Brother Louie, by Stories; In the Mood, by Robert Plant; and Rock Me Gently, by Andy Kim. And Just Like Heaven, by The Cure, and Waking Up In Vegas, by Katy Perry. And over on Q92.9, you just heard High Hopes, by Panic! At the Disco; Flowers, by Miley Cyrus; and Set Fire to the Rain, by Adele. And Dance With Me, by Bruno Mars, and Stitches, by Shawn Mendes. That's the Jay List — one family, all the music."
+  },
+  {
+   "voice": "PAIRA — Lottery",
+   "ts": 1798870109,
+   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for Tuesday night's drawing is an estimated one hundred twenty-five million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for tonight's drawing is an estimated one hundred sixty-five million dollars."
+  },
+  {
+   "voice": "Les Newsman — News",
+   "ts": 1798870057,
+   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at one eighteen — Cuba says drones targeted in US strikes were for 'defensive' use. The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use. Yesterday at five twenty — Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say. There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule. Yesterday at six forty-two — Burnham urged alternative to Iran strikes in Trump call, No 10 says. BBC News has been told British bases were not used in the US strikes on Friday evening. Yesterday at three thirty-eight — Truck explosion in New York City injures eight people. The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday. Yesterday at ten thirty-eight — Cuba shows strike damage as U.S. intelligence offers cautious assessment. As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program. Yesterday at eight thirteen — Rose Bowl Game postponed as severe weather pummels Southern California. With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off. Yesterday at six forty-eight — The U.S. and Israel have launched new strikes against Iran. The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response. Here at home. Yesterday at one thirty-seven — Man shot and killed by Mt. Lebanon police officers. Two Mt. Lebanon police officers fatally shot a man Friday afternoon after he charged at them while armed with a knife in each hand, Allegheny County police said. That's the latest."
+  },
+  {
+   "voice": "Briggs — Sports",
+   "ts": 1798869905,
+   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Now here's something about our local sports yinzers. The Pittsburgh Pirates of hockey joined the NHL in nineteen twenty-five, decades before the Penguins. And now for the scoreboard. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Baltimore, thirty-seven to thirty, Cincinnati hosts Cleveland Sunday morning, at twelve. Cleveland hosts Indianapolis Sunday afternoon, at one. Baltimore hosts Pittsburgh Sunday morning, at twelve. In the AFC North: Cincinnati eleven and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and ten and one. The Penguins fell to Minnesota, two to five, The Penguins host Edmonton Sunday afternoon, at three. Carolina beat Detroit, five to three, Carolina hosts Nashville tonight, at seven. New Jersey fell to Anaheim, one to three, New Jersey is on the road against Los Angeles tonight, at nine. The New York Rangers beat Dallas, five to four, The New York Rangers host Columbus Sunday evening, at six. Washington beat Columbus, eight to three, Washington hosts Ottawa tonight, at seven. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle tonight, at ten. Columbus hosts Boston tonight, at seven. Philadelphia beat San Jose, two to one, Philadelphia is on the road against Anaheim Sunday evening, at eight. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, New York Rangers forty-seven, Washington forty-six, New York Islanders forty-five, Columbus forty, Philadelphia thirty-nine, Pittsburgh thirty-three. Pitt basketball hosts Miami today, at two. WVU basketball is on the road against Kansas today, at one thirty. Whatever your scoreboard says today... you're still in the game."
+  },
+  {
+   "voice": "PAIRA — Weather",
+   "ts": 1798869825,
+   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Cloudy over Pittsburgh, with winds around three miles an hour. Tonight's low, thirty-three; tomorrow's high reaches forty-two. Currently in downtown Pittsburgh, it's thirty-six degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
+  },
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798868518,
@@ -1461,41 +1491,6 @@
   {
    "voice": "Steve Racer — Traffic",
    "ts": 1798784197,
-   "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Construction: Reduced to one lane on I-376 East between Route 68, Exit 38 and Route 18, Exit 39. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
-  },
-  {
-   "voice": "Jay List",
-   "ts": 1798783723,
-   "text": "Hi, I'm Jay, with the Jay List — here's what just played on our sister stations. Over on 96.9 BOB FM, you just heard Better Be Good to Me (2015 Remaster), by Tina Turner; Takin' Care of Business, by Bachman-Turner Overdrive; and The Heat Is On, by Glenn Frey. And You Wreck Me, by Tom Petty, and Roll With It, by Steve Winwood. And over on Q92.9, you just heard Say It Right, by Nelly Furtado; back to friends, by sombr; and Want to Want Me, by Jason Derulo. And As It Was, by Harry Styles, and Teenage Dream, by Katy Perry. That's the Jay List — one family, all the music."
-  },
-  {
-   "voice": "PAIRA — Community",
-   "ts": 1798783695,
-   "text": "One that could touch your week. Crisis Center North gets federal grant to study devices aiding domestic abuse survivors. Domestic violence survivors in Allegheny County will be among those receiving personal safety devices that allow police to track their whereabouts when they are in danger."
-  },
-  {
-   "voice": "PAIRA — Lottery",
-   "ts": 1798783679,
-   "text": "In Tuesday night's Mega Millions drawing, the winning numbers were two, eight, twenty-eight, fifty-two, and fifty-five. The Mega Ball was five. The jackpot for tonight's drawing is an estimated one hundred ten million dollars. In Wednesday night's Powerball drawing, the winning numbers were eight, eleven, twenty-two, thirty, and fifty-eight. The Powerball was ten. The jackpot for tomorrow night's drawing is an estimated one hundred sixty-five million dollars."
-  },
-  {
-   "voice": "Les Newsman — News",
-   "ts": 1798783661,
-   "text": "Hello, it's Les Newsman with the news. Here's what's happening, as of overnight. Yesterday at nine forty-three — California's Rose Parade postponed for first time ever over relentless storm. More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning. Yesterday at five oh-one — Fireworks, drones and bell tolling at new year celebrations across the world. Asia, Middle East, Africa and large parts of Europe have welcomed 2027. Yesterday at eight forty-three — At least 60 dead after avalanche buries Kashmir village. The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said. Yesterday at eleven ten — Trump raises US auto tariffs on Canada in trade war escalation. Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China. This morning at twelve twenty-two — California high court rejects governor's request to commute hundreds of death row sentences. The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president. This morning at twelve o'clock — The year ahead: What the world can expect in 2027. 2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. Yesterday at six sixteen — Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain. A Trump-friendly planning commission approved his D.C. Yesterday at five fifty-two — A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects. The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. Here at home. Yesterday at nine thirty — Locals, visitors ring in 2027 at First Night Pittsburgh celebration. Locals and out-of-towners alike braved the cold on New Year’s Eve to explore the First Night activities in Downtown Pittsburgh. That's the latest."
-  },
-  {
-   "voice": "Briggs — Sports",
-   "ts": 1798783496,
-   "text": "Hello Pittsburgh, I'm Briggs. And sports is my game. Bill Cowher was born in Crafton and coached the Steelers to a Super Bowl championship. The Steelers are on the road against Tennessee Sunday afternoon, at one. Cincinnati beat Baltimore, thirty-seven to thirty, Cleveland hosts Indianapolis Sunday afternoon, at one. In the AFC North: Cincinnati eleven and five, Pittsburgh eight and six and one, Cleveland eight and seven, Baltimore five and ten and one. The Penguins fell to Ottawa, three to six, The Penguins host Minnesota tonight, at six. Carolina beat Detroit, five to three, Carolina hosts Nashville Saturday evening, at seven. New Jersey fell to Utah, two to five, New Jersey is on the road against Anaheim today, at four. The New York Rangers beat Dallas, five to four, The New York Rangers host Columbus Sunday evening, at six. Washington beat Columbus, eight to three, Washington hosts Ottawa Saturday evening, at seven. The New York Islanders fell to Washington, two to four, The New York Islanders are on the road against Seattle Saturday night, at ten. Columbus hosts Boston Saturday evening, at seven. Philadelphia fell to Seattle, one to three, Philadelphia is on the road against San Jose today, at four. In the Metropolitan Division: Carolina sixty-five points, New Jersey fifty-four, New York Rangers forty-seven, Washington forty-six, New York Islanders forty-five, Columbus forty, Philadelphia thirty-seven, Pittsburgh thirty-three. Pitt basketball hosts Miami Saturday afternoon, at two. WVU basketball is on the road against Kansas Saturday afternoon, at one thirty. Whatever your scoreboard says today... you're still in the game."
-  },
-  {
-   "voice": "PAIRA — Weather",
-   "ts": 1798783426,
-   "text": "PAIRA Radio weather is brought to you by Steel City Media — the people that gave me, PAIRA, a chance. Here's your forecast for the 'Burgh. Fog/Mist over Pittsburgh, with winds around one mile an hour. Tonight's low, twenty-four; tomorrow's high reaches forty-three. Currently in downtown Pittsburgh, it's twenty-seven degrees. I'm PAIRA — keeping the pulse of Pittsburgh on your radio."
-  },
-  {
-   "voice": "Steve Racer — Traffic",
-   "ts": 1798782378,
    "text": "Here he comes — here comes Steve Racer, with traffic. Here I am — I am Steve Racer, and here's the traffic around you! Roads are dry across the area. Off-ramp closed on Parkway East westbound at Stanwix Street, Exit 70D. On-ramp closed on Parkway East westbound at Grant Street, Exit 71A. Construction: Reduced to one lane on I-376 East between Route 68, Exit 38 and Route 18, Exit 39. That's the latest. I'm Steve Racer — we're all on the same road together, so let's drive like it."
   }
  ]
