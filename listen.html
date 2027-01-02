@@ -102,7 +102,7 @@
         <input type="range" id="vol" min="0" max="100" value="90" aria-label="Volume">
       </div>
       <p class="hint">Leave this tab open and browse the rest of pairaradio.com in another — the audio keeps playing.</p>
-      <p class="hint">Player won't start? <a href="http://listen.pairaradio.com:9690/paira" target="_blank" rel="noopener">Open the stream directly</a> — same audio, plain page.</p>
+      <p class="hint">Player won't start? <a href="https://listen.pairaradio.com/paira" target="_blank" rel="noopener">Open the stream directly</a> — same audio, plain page.</p>
     </div>
 
     <!-- Sponsor seat: static banner only, no popups, ever.
@@ -125,12 +125,11 @@
 <audio id="stream" preload="none"></audio>
 <script>
 (function(){
-  /* NOTE Dec 18, 2026: this page is HTTPS, the stream is plain HTTP.
-     Browsers auto-upgrade/block insecure audio on a secure page
-     (mixed content), so embedded play fails until the stream has an
-     HTTPS endpoint. Direct-link fallback below works meanwhile.
-     When HTTPS stream exists, point STREAM at it and drop fallback. */
-  var STREAM = "http://listen.pairaradio.com:9690/paira";
+  /* HTTPS endpoint live since Dec 18, 2026 (Caddy). Jan 1, 2027:
+     restored after a later site upload overwrote this page with the
+     pre-HTTPS http://...:9690 version — browsers block that as mixed
+     content on this HTTPS page, so Listen Live sat silent. */
+  var STREAM = "https://listen.pairaradio.com/paira";
   var audio = document.getElementById("stream");
   var btn = document.getElementById("playBtn");
   var label = document.getElementById("playLabel");
@@ -152,7 +151,7 @@
         status.innerHTML = "<b>On the air.</b> All AI, your Pittformation Station.";
       }).catch(function(){
         setPlaying(false);
-        status.innerHTML = "The embedded player was blocked — use <b>Open the stream directly</b> below, she's on the air there.";
+        status.innerHTML = "The embedded player would not start — use <b>Open the stream directly</b> below, she's on the air there.";
       });
     } else {
       audio.pause();
